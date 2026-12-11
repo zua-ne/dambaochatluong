@@ -1,0 +1,196 @@
+% 5
+o Chương hướng dẫn **làm** tự đánh giá (TĐG): ai làm, theo quy trình nào, thu thập minh chứng ra sao, viết phiếu và báo cáo thế nào, và quan trọng nhất là **cải tiến sau TĐG**. Câu hỏi vận dụng thường cho một tình huống sai quy trình rồi hỏi cách xử lý.
+k TĐG cơ sở GDĐH theo **TT 20/2026**, TĐG CTĐT theo **TT 04/2025** (S2, S15)
+k Quy trình **7 bước**; Hội đồng số **lẻ, ≥ 9** (S6, S19)
+k Ba tầng bằng chứng: **Approach → Implementation & Results → Improvement** (S10)
+k Phiếu TĐG **5 thành phần**; mức **Đạt / Không đạt** (S12, S30)
+k Minh chứng **ĐÚNG** (sát, tin cậy, hiện hành) và **ĐỦ** (trọn chu kỳ, vòng đời) (S25)
+k Dự thảo CTĐT công bố nội bộ **≥ 10 ngày** (S35)
+# 5.1 | Khái niệm, vai trò của tự đánh giá và PDCA | 4–6, 17–19
+p **Tự đánh giá** là quá trình cơ sở/chương trình tự xem xét, đánh giá thực trạng theo bộ tiêu chuẩn, có sự tham gia của các bên liên quan, để **điều chỉnh nguồn lực, hoàn thiện quy trình, cải tiến chất lượng**, công khai và giải trình.
+h Hai loại tự đánh giá {S2, S15}
+| | Cơ sở GDĐH | Chương trình đào tạo
+| Văn bản | **TT 20/2026** (trước đó TT 12/2017) | **TT 04/2025**
+| Hội đồng | Số lẻ, ≥ 9 | Số lẻ, ≥ 9
+| Công bố dự thảo | ≥ 10 ngày **làm việc** (S13) | ≥ 10 ngày (S35)
+h PDCA và TĐG {S5}
++ Plan – lập kế hoạch
++ Do – thực hiện
++ Check – kiểm tra
++ Act – cải tiến
+p Sau mỗi vòng, kết quả được **củng cố bằng tiêu chuẩn** rồi bắt đầu vòng mới ở mức cao hơn. TĐG cung cấp căn cứ cho **Check** và **Act**.
+h Quy trình 7 bước {S6, S19}
++ Thành lập Hội đồng TĐG
++ Lập kế hoạch
++ Thu thập, phân tích, xử lý thông tin, minh chứng
++ Tự đánh giá mức đạt của tiêu chí
++ Viết báo cáo TĐG
++ Lưu trữ và sử dụng báo cáo
++ Triển khai hoạt động sau TĐG
+? Thứ tự PDCA; số bước của quy trình (**7**)
+? TĐG khác “viết báo cáo” ở chỗ **dùng kết quả để cải tiến**
+! TT **20** cho **cơ sở**, TT **04** cho **chương trình**
+! TĐG không kết thúc chu trình mà mở vòng cải tiến mới
+$ “**Hội – Kế – Thu – Đánh – Viết – Lưu – Sau**”.
+# 5.2 | Hội đồng tự đánh giá và kế hoạch | 7–8, 20–22
+h Hội đồng TĐG {S7, S20–21}
+| | Cơ sở giáo dục (S7) | Chương trình đào tạo (S20–22)
+| Quyết định thành lập | Hiệu trưởng/Giám đốc | Hiệu trưởng/Giám đốc
+| Số lượng | Lẻ, ≥ 9 | Lẻ, ≥ 9
+| Chủ tịch | Hiệu trưởng/Giám đốc | Hiệu trưởng hoặc Phó Hiệu trưởng
+| Phó Chủ tịch | Một Phó Hiệu trưởng | Phó Hiệu trưởng, trưởng đơn vị chuyên môn
+| Nhóm chuyên trách | ≥ 3 người, phụ trách một hoặc một số TC | ≥ **3 người**, phụ trách **1–2 tiêu chuẩn**
+- **Ban Thư ký**: giúp việc, phối hợp các đơn vị
+- Làm việc theo nguyên tắc **tập trung dân chủ**
+- Có **đại diện người học** trong Hội đồng TĐG CTĐT
+- **Tất cả** thành viên phải được **tập huấn** nghiệp vụ
+- Trưởng nhóm chuyên trách là thành viên Hội đồng **không phải người học**
+h Kế hoạch TĐG: ít nhất 6 nhóm nội dung {S8}
+- Mục đích và phạm vi
+- Thành phần Hội đồng
+- **Phân công nhiệm vụ** (rõ ai làm gì)
+- Công cụ TĐG
+- Nguồn lực
+- Tiến độ, thời gian
+? Hội đồng 10 người → sửa thành **9 hoặc 11**
+? Kế hoạch ghi “các khoa phối hợp” → thiếu **phân công cụ thể**
+! **9** là của Hội đồng, **3** là của nhóm
+! Ban Thư ký không thay Chủ tịch chịu trách nhiệm
+$ “**Lẻ – 9 – 3**”: Hội đồng lẻ, từ 9; nhóm từ 3.
+# 5.3 | Thông tin, minh chứng và ba tầng bằng chứng | 9–11, 23–29, 33
+h Thông tin và minh chứng {S24}
+| | Thông tin | Minh chứng
+| Là gì | Tư liệu **hỗ trợ**, minh họa nhận định | Thông tin **gắn chặt với tiêu chí**
+| Vai trò | Tham khảo | **Căn cứ** xác định mức đạt
+h Minh chứng ĐÚNG và ĐỦ {S25}
+| ĐÚNG | ĐỦ
+| Sát yêu cầu, nội hàm tiêu chí | Bao quát **toàn bộ chu kỳ** kiểm định
+| **Tin cậy** (người khác thu thập cũng ra tương tự) | Có cả **văn bản cấp trên**
+| **Hiện hành**, còn giá trị | Trọn **vòng đời** của hoạt động
+p Ba yêu cầu chung: **nguồn gốc rõ ràng – chính xác – mã hóa, số hóa** (S9).
+h Ba tầng bằng chứng {S10}
+^ Tầng 1 – Approach :: Có chính sách, cơ chế, quy trình, trách nhiệm, nguồn lực
+^ Tầng 2 – Implementation & Results :: Đã triển khai, có dữ liệu, kết quả
+^ Tầng 3 – Improvement :: Dùng kết quả để cải tiến và đánh giá lại hiệu quả
+h Năm bước thu thập {S27}
++ Phân tích nội hàm tiêu chí
++ Xác định dạng thức minh chứng
++ Xét tính khả thi
++ Tổ chức thu thập
++ Xử lý và kiểm tra
+p Nếu **không khả thi** thì quay lại **bước 2**.
+h Chọn phương pháp {S23, S28–29}
+| Cần biết | Phương pháp
+| Quy định, kế hoạch, biên bản | **Nghiên cứu hồ sơ**
+| Phòng học, thiết bị, cách dùng thực tế | **Quan sát**
+| Nguyên nhân, ý kiến sâu | **Phỏng vấn** (câu hỏi mở)
+| Mức hài lòng của số đông | **Khảo sát**
+| Xu hướng qua các năm | **Thống kê**
+? Có dữ liệu, báo cáo nhưng chưa cải tiến → **tầng 2**
+? Chỉ có năm cuối → **chưa đủ**; sai nội dung → **chưa đúng**
+? Hai số liệu khác nhau → kiểm tra **định nghĩa, nguồn, mẫu số**
+! **Biên bản họp cải tiến** chưa phải bằng chứng đã cải tiến
+! **Mã hóa** không chứng minh được mức đạt
+! Cột **minh chứng gợi ý** chỉ để định hướng
+$ “**Có – Làm – Sửa**”: Approach – Implementation – Improvement.
+# 5.4 | Phiếu tự đánh giá tiêu chí và mức đạt | 12, 30–31
+h Năm thành phần của phiếu {S12}
+* Mô tả hiện trạng :: Thực trạng theo từng yêu cầu của tiêu chí
+* Điểm mạnh :: Nhận định **nổi bật** rút ra từ phân tích
+* Điểm tồn tại :: Vấn đề chưa đạt và **nguyên nhân**
+* Kế hoạch hành động :: **Mục tiêu, biện pháp, đơn vị, thời gian**
+* Tự đánh giá mức đạt :: **Đạt / Không đạt**
+h Logic viết phiếu {S12}
++ Minh chứng
++ Mô tả
++ Phân tích
++ Điểm mạnh
++ Tồn tại
++ Hành động
++ Đạt / Không đạt
+p Không được đi thẳng từ **Minh chứng → Đạt**.
+h Chuỗi lập luận của mức “Đạt” {S12}
++ Approach
++ System
++ Implementation
++ Consistency
++ Evidence
++ Improvement
+h Cách làm {S30}
+- **Mỗi tiêu chí một phiếu** riêng; cá nhân hoặc nhóm soạn, Hội đồng góp ý và thống nhất
+? Số thành phần của phiếu: **5**
+? “Hỗ trợ rất tốt” mà chỉ có quyết định thành lập → cần dữ liệu sử dụng, phản hồi, kết quả
+! **Điểm tồn tại** nói nguyên nhân, **kế hoạch** nói hành động
+! Triển khai nhất quán nhưng không cải tiến → **chưa đủ căn cứ** kết luận đạt
+$ “**Tả – Mạnh – Tồn – Hành – Mức**”.
+# 5.5 | Báo cáo tự đánh giá | 13–14, 32–36
+h Cấu trúc báo cáo {S13, S34}
++ Phần 1: Khái quát
++ Phần 2: TĐG theo tiêu chuẩn, tiêu chí
++ Phần 3: Kết luận
++ Phụ lục
+h Yêu cầu {S13, S35}
+- **Cô đọng, rõ ràng, chính xác, khách quan**, đầy đủ theo tiêu chuẩn
+- Báo cáo CSGD không quá **150 trang A4** (không tính phụ lục)
+h Quy trình hoàn thiện {S32, S35}
++ Soạn dự thảo
++ Công bố nội bộ lấy ý kiến
++ Tiếp thu, hoàn thiện
++ Chủ tịch Hội đồng phê duyệt
++ Hiệu trưởng ban hành
+h Kỹ thuật viết {S34}
+* PDCA :: Plan – Do – Check – Act
+* 5W1H :: **Why, What, When, Where, Who, How**
+* So sánh :: Với yêu cầu tiêu chí, với chính mình các năm trước, với quy định
+n Thời hạn công bố nội bộ ghi khác nhau: S13 (cơ sở GDĐH) là “10 ngày làm việc”, S32 và S35 (CTĐT) là “10 ngày”. Câu 14 trong ngân hàng hỏi đích danh slide 35.
+? Mới công bố 5 ngày → **tiếp tục đủ 10 ngày** rồi tiếp thu
+? Góp ý có căn cứ → kiểm chứng, cập nhật **trước khi phê duyệt**
+! **Which, How much** không thuộc 5W1H
+! **Chủ tịch Hội đồng** phê duyệt, **Hiệu trưởng** ban hành
+$ “**Soạn – Công – Tiếp – Duyệt – Ban**”.
+# 5.6 | Sau tự đánh giá và cải tiến chất lượng | 14, 31, 34, 36–37
+h Lưu trữ và công khai {S36}
+- Lưu: quyết định Hội đồng, kế hoạch, báo cáo đã duyệt, minh chứng, văn bản liên quan
+- Thời hạn theo **Luật Lưu trữ** và quy định hiện hành
+- Đăng báo cáo trên **website**; phần bảo mật xử lý theo pháp luật
+h Hoạt động sau TĐG {S37}
+* Cơ sở đào tạo :: Gửi báo cáo, **thực hiện kế hoạch cải tiến**, cập nhật website và phần mềm của Bộ
+* Cơ quan quản lý :: Cập nhật danh sách, giám sát, hỗ trợ
+* Mục tiêu chung :: Cải tiến **liên tục**
+h Close gaps – thu hẹp khoảng cách {S31}
++ Nhận diện tồn tại
++ Phân tích nguyên nhân gốc
++ Hành động khắc phục
+h Kế hoạch cải tiến (CQI) {S34}
+- Phân loại tồn tại **ngắn hạn / dài hạn**, nguyên nhân **chủ quan / khách quan**
+- Giải pháp cụ thể, **phân công nhân sự, nguồn lực, mốc thời gian**
+- **Đối sánh thực hành tốt** có chọn lọc, phù hợp bối cảnh
+? Kế hoạch chỉ ghi “nâng cao chất lượng” → cần **giải pháp, người, nguồn lực, thời hạn**
+? Bằng chứng cải tiến bền vững: **kế hoạch + triển khai + trước/sau + rà soát**
+! Mua thiết bị ngay khi chưa tìm **nguyên nhân** là sai
+! Sao chép nguyên mẫu trường khác không phải là đối sánh tốt
+$ “**Tìm lỗ – Đào gốc – Vá lỗ – Đo lại**”.
+M Chương 5: Tự đánh giá & cải tiến
+M1 Khái niệm
+M2 CSGD: TT 20/2026
+M2 CTĐT: TT 04/2025
+M2 Căn cứ cho Check & Act
+M1 Quy trình 7 bước
+M2 Hội đồng → Kế hoạch → Minh chứng
+M2 Mức đạt → Báo cáo → Lưu → Sau TĐG
+M1 Hội đồng
+M2 Lẻ, ≥ 9; nhóm ≥ 3
+M2 Kế hoạch 6 nội dung
+M1 Minh chứng
+M2 Đúng: sát, tin cậy, hiện hành
+M2 Đủ: trọn chu kỳ, vòng đời
+M2 3 tầng: Có – Làm – Sửa
+M1 Phiếu TĐG
+M2 5 thành phần
+M2 Đạt / Không đạt
+M1 Báo cáo
+M2 3 phần + phụ lục
+M2 Công bố nội bộ ≥ 10 ngày
+M1 Cải tiến
+M2 Close gaps 3 tầng
+M2 CQI + đối sánh thực hành tốt

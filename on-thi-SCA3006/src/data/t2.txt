@@ -1,0 +1,218 @@
+% 2
+o Chương trả lời ba câu hỏi: hệ thống ĐBCL **là gì**, hệ thống bên trong (IQA) **vận hành ra sao**, và đích đến **văn hóa chất lượng** được xây dựng thế nào. Mạch nhớ: **IQA là nền tảng → EQA phản hồi khách quan → kiểm định công nhận → cải tiến → văn hóa chất lượng**.
+k Woodhouse (1999): **đạt được – duy trì – giám sát – củng cố** chất lượng (S7)
+k Năm thành phần cốt lõi hướng tới **văn hóa chất lượng** (S9)
+k **Kiểm định** là hình thức EQA chính thức, có **quyết định công nhận** (S6)
+k Kiến trúc **6 lớp**, hệ thống **8 thành phần**, chu trình cải tiến **7 bước**, chu trình triển khai **8 bước** (S14–16, S26)
+k Bốn mức kết quả: **Feedback → Outputs → Outcomes → Impacts** (S17)
+k Văn hóa CL là **mục tiêu**, ĐBCL là **nền tảng**, ĐBCL và KĐCL là **phương tiện** (S38)
+# 2.1 | Khái niệm, vị trí, bản chất và 5 thành phần cốt lõi | 4–9
+h Khái niệm – Woodhouse (1999) {S7}
+p BĐCL là “các hệ thống, chính sách, thủ tục, quy trình, hành động và thái độ… nhằm **đạt được, duy trì, giám sát và củng cố** chất lượng”.
+h Vị trí trong mô hình tổng thể {S4–5}
++ QC
++ QA
++ QM / TQM
++ CQI + PDCA
++ ĐBCL GDĐH
+- ĐBCL giáo dục đại học nằm ở **tầng 7** của mô hình 8 tầng
+- **CQI và PDCA** là cơ chế cải tiến xuyên suốt
+h Bản chất {S8}
+* Quá trình liên tục :: Đánh giá, giám sát, bảo đảm, duy trì, cải tiến
+* Cơ chế pháp lý :: Trọng tâm là **giải trình** và **cải tiến**, không phải xếp hạng
+* Quy trình nhất quán :: Dựa trên tiêu chí tốt
+* Văn hóa chất lượng :: Đích mà hệ thống hướng tới
+* Không phải kiểm định :: ĐBCL là **điều kiện cần** của kiểm định (Tuyên ngôn thế giới về GDĐH 1998, Điều 11)
+h Năm thành phần cốt lõi – Wilger (1997) {S9}
+- **Tập trung vào quy trình**
+- **Trách nhiệm giải trình**: rõ ràng ở nhiều cấp
+- **Cải tiến liên tục**
+- **Trách nhiệm rộng rãi**: mọi người đều có vai trò
+- **Giao tiếp rõ ràng**
+p Cả năm hướng tới mục tiêu cao nhất: **văn hóa chất lượng**.
+? Bốn động từ của Woodhouse: đạt được – duy trì – giám sát – củng cố
+? Tình huống: không rõ ai chịu trách nhiệm → **giải trình**; không được thông báo → **giao tiếp rõ ràng**
+! **Trách nhiệm rộng rãi** (ai cũng tham gia) khác **trách nhiệm giải trình** (rõ ai chịu trách nhiệm)
+! ĐBCL **không** nhằm xếp hạng
+$ 5 thành phần: “**Quy – Giải – Cải – Rộng – Giao**”.
+# 2.2 | IQA, EQA và Kiểm định | 6–8
+| | **IQA** | **EQA** | **Accreditation**
+| Chủ thể | Nhà trường | Bên ngoài, độc lập | Tổ chức kiểm định có thẩm quyền
+| Tính chất | Nội bộ, **liên tục**, phát triển | Khách quan, **định kỳ** | EQA chính thức, theo **chu kỳ**
+| Mục đích | Cải tiến từ bên trong | Niềm tin, giải trình | **Công nhận** mức đạt chuẩn
+| Công cụ | TĐG, khảo sát, chỉ số, benchmarking, CQI | ĐGN, audit, peer review | Self-study → review → decision → follow-up
+h Quan hệ {S6–7}
++ IQA: tự phân tích, kế hoạch CL, giám sát, đánh giá
++ EQA: đối sánh, audit, assessment, review
++ Accreditation
++ Accountability
++ Continuous improvement
+? **Có quyết định công nhận** → Accreditation; **chỉ khuyến nghị** → EQA; **tự làm** → IQA
+? Đạt kiểm định rồi vẫn phải duy trì IQA và thực hiện khuyến nghị
+! Mọi kiểm định đều là EQA, nhưng **không phải EQA nào cũng là kiểm định**
+! Đánh giá ngoài **không thay** tự đánh giá
+$ Hỏi hai câu: “**Ai làm?**” rồi “**Có công nhận không?**”.
+# 2.3 | Kiến trúc, thành phần và chu trình hệ thống IQA | 12–16
+h Quan niệm về IQA theo thời gian {S12}
+~ 2010 :: **Dill** – chính sách và thực hành (cơ chế)
+~ 2017 :: **Martin & Parikh** – hệ thống đa lĩnh vực (quản trị, văn hóa)
+~ 2018 :: **Sánchez-Puchol** – work system
+~ 2024 :: **Krooi** – mô hình tích hợp **3P: Purpose – People – Process**, hướng CQI
+h Kiến trúc 6 lớp {S14}
+^ Lớp 1 :: **Chiến lược**
+^ Lớp 2 :: **Chính sách và quy định**
+^ Lớp 3 :: **Quy trình và cơ cấu**
+^ Lớp 4 :: **Dữ liệu và hệ thống thông tin**
+^ Lớp 5 :: **Ra quyết định và cải tiến**
+^ Lớp 6 :: **Giá trị và tác động**
+p Ba cấp được liên kết: **QA chiến lược – QA chức năng – QA học thuật**.
+h Tám thành phần của hệ thống {S15}
+- Chính sách
+- Quy trình
+- Cơ cấu tổ chức
+- Dữ liệu và minh chứng
+- Công nghệ và công cụ
+- Con người
+- Kiểm soát và giám sát
+- Cải tiến liên tục
+p Bốn tính chất: **Liên kết – Đồng bộ – Minh bạch – Linh hoạt**.
+h Chu trình cải tiến 7 bước (PDCA mở rộng) {S16}
++ Thiết kế hệ thống
++ Triển khai
++ Theo dõi và thu thập
++ Đánh giá
++ Điều chỉnh
++ Chuẩn hóa
++ Thiết kế mới
+h Nguyên tắc vận hành {S16}
+- Người học là trung tâm; dựa trên dữ liệu, minh chứng; có sự tham gia của các bên liên quan; minh bạch – giải trình; liên tục – hệ thống – bền vững
+? Thiếu một chiều của **3P**: người chưa được đào tạo → People
+? Vừa triển khai xong → bước **theo dõi và thu thập**
+? Chồng chéo nhiệm vụ → **cơ cấu tổ chức**; dữ liệu phân tán → **công nghệ và công cụ**
+! **6 lớp** là logic từ chiến lược đến tác động; **8 thành phần** là các bộ phận vận hành
+! **Linh hoạt** là thích ứng, không phải bỏ chuẩn chung
+$ 6 lớp: “**Chiến – Chính – Quy – Dữ – Quyết – Giá**”.
+# 2.4 | IQA theo AUN-QA và bốn mức kết quả | 17–18
+h Bốn mức kết quả {S17}
+| Mức | Bản chất | Thời gian | Ví dụ
+| **Feedback** | Mức hài lòng, phản hồi | Ngắn hạn, hằng kỳ | Khảo sát, focus group
+| **Outputs** | Sản phẩm **trực tiếp** | Ngắn – trung hạn | Tỷ lệ tốt nghiệp/bỏ học, đạt CĐR, kết quả kiểm định
+| **Outcomes** | **Thay đổi, tiến bộ** thực tế | 1–5 năm | Việc làm, năng lực, công bố
+| **Impacts** | **Tác động** rộng | Từ 5 năm | Uy tín, xếp hạng, đóng góp cộng đồng
+h Cấu trúc IQA theo AUN-QA {S18}
+| Nhóm | Nội dung
+| **Công cụ giám sát** | Tiến bộ người học; tỷ lệ tốt nghiệp/thôi học; phản hồi TTLĐ và cựu SV; hiệu quả nghiên cứu
+| **Công cụ đánh giá** | Đánh giá người học; học phần và CTĐT; NCKH; dịch vụ
+| **Quá trình ĐBCL đặc thù** | ĐBCL đánh giá người học; đội ngũ; trang thiết bị; hỗ trợ người học
+| **Công cụ ĐBCL đặc thù** | SWOT; kiểm toán/đánh giá đồng cấp; HTTT; sổ tay chất lượng
+p Cuối cùng là **đối sánh, cải tiến và hoạt động tiếp theo**.
+? Khảo sát hài lòng → Feedback; việc làm sau tốt nghiệp → Outcomes; thay đổi địa phương nhiều năm → Impacts
+? **SWOT** → công cụ đặc thù; **tỷ lệ thôi học** → giám sát; **đánh giá học phần** → đánh giá
+! **Outputs** là sản phẩm trực tiếp; **Outcomes** là thay đổi thực tế
+! Khảo sát chỉ là cách thu thập: nếu nội dung là **việc làm** thì vẫn là Outcomes
+! Feedback tăng không chứng minh Outputs hay Outcomes tăng
+$ “**Cảm – Sản – Đổi – Tác**”: cảm nhận → sản phẩm → thay đổi → tác động.
+# 2.5 | Lãnh đạo và triển khai IQA (Toolkit V1.3) | 19–26
+h Toolkit là gì {S20–21}
+- **AUN-QA IQA Management Toolkit V1.3 (2025)** là **công cụ quản trị**, không phải công cụ kiểm định
+- Trung tâm là **cam kết của lãnh đạo**
+h Các trụ cột bao quanh cam kết lãnh đạo {S21}
+- Kiểm soát nguồn lực; tác động giáo dục chất lượng cao; quản lý CTĐT; quản lý dạy và học
+- Đánh giá người học; quản lý nghiên cứu và đổi mới; dịch vụ hỗ trợ người học; kết quả hoạt động
+n S19, S21 và S22 liệt kê các trụ cột của Toolkit khác nhau; bảng trên ghi theo S21. Câu hỏi chỉ hỏi yếu tố trung tâm nên không bị ảnh hưởng.
+h Cam kết của lãnh đạo {S23–24}
+- Tích hợp chất lượng vào **chiến lược**, phân bổ **nguồn lực**, giám sát, gắn với đánh giá hiệu quả, trao quyền, xây văn hóa CL
+h Triển khai cân bằng {S25}
+* Tập trung (cấp trường) :: Thống nhất, kiểm soát: chuẩn chung, giải trình chung
+* Phân quyền (khoa, bộ môn) :: Linh hoạt, đổi mới: tự chọn cách làm phù hợp
+h Chu trình triển khai IQA 8 bước {S26}
++ Chính sách và định hướng
++ Khung hướng dẫn và quy trình
++ Triển khai
++ Theo dõi và giám sát
++ Đánh giá kết quả
++ Điều chỉnh và cải tiến
++ Đổi mới sáng tạo
++ Chuẩn hóa và nhân rộng
+? Bước cuối của 8 bước: **chuẩn hóa và nhân rộng**
+? Chuẩn chung + khoa tự chọn cách làm → **triển khai cân bằng**
+! Chu trình **7 bước** (S16) kết thúc bằng **thiết kế mới**; chu trình **8 bước** (S26) kết thúc bằng **chuẩn hóa và nhân rộng**
+! Thí điểm thành công ở một khoa chưa đủ để nhân rộng ngay
+$ Giữ **cái gì** (mục tiêu, chuẩn) thì chung; **làm thế nào** thì trao quyền.
+# 2.6 | Đội ngũ QA và quyết định dựa trên dữ liệu | 27–28
+h Đội ngũ QA {S27}
+- Gồm: cán bộ chuyên trách, giảng viên, nhân viên hỗ trợ, đơn vị liên quan
+- **4 trụ cột**: tuyển chọn phù hợp – đào tạo bài bản – bồi dưỡng chuyên môn – phát triển năng lực lãnh đạo
+- **6 năng lực**: hiểu QA/IQA; phân tích dữ liệu; lập kế hoạch; giao tiếp; tư duy cải tiến; chính trực, khách quan
+h 7 bước quyết định dựa trên dữ liệu {S28}
++ Thu thập
++ Làm sạch và tổng hợp
++ Phân tích
++ Trực quan hóa
++ Phát hiện vấn đề, cơ hội
++ Ra quyết định
++ Hành động và cải tiến
+p Nguồn dữ liệu: KPI, người học, giảng viên, CTĐT, tài chính, đối sánh và xếp hạng.
+? Bản ghi trùng, mã không thống nhất → **làm sạch và tổng hợp**
+? Cách tính khác nhau → chuẩn hóa định nghĩa trước khi so sánh
+! Tỷ lệ phản hồi thấp mà điểm cao: phải xét **tính đại diện**
+$ “**Thu – Sạch – Tích – Trực – Phát – Quyết – Hành**”.
+# 2.7 | Văn hóa chất lượng | 31–38
+h Khái niệm – EUA (2006) {S31–32}
+p Văn hóa tổ chức hướng tới nâng cao chất lượng lâu dài, gồm hai yếu tố:
+* Văn hóa / tâm lý :: Giá trị, niềm tin, kỳ vọng và cam kết chung
+* Cấu trúc / quản lý :: Quy trình xác định, phối hợp nỗ lực cá nhân
+h Bốn vai trò {S32}
+- Thúc đẩy **hiệu quả công việc** (bỏ thủ tục hình thức)
+- Mang lại **sự hài lòng** của các bên liên quan
+- Tạo **lợi thế cạnh tranh**
+- Hỗ trợ **hội nhập** (khung chung, chuyển tiếp, trao đổi)
+h Cấu trúc của văn hóa chất lượng {S33}
+- **Cấu trúc – hình thức**: quy định, chiến lược, vận hành
+- **Tổ chức – tâm lý**: tập thể (niềm tin, giá trị) và cá nhân (cam kết, trách nhiệm, gắn kết)
+- Nối hai phần: **lãnh đạo, truyền thông, sự tham gia**
+h Năm đặc điểm {S34}
+* Lãnh đạo :: Người đứng đầu dẫn dắt
+* Hệ thống :: Có quy trình, cơ chế
+* Gắn kết :: Các đơn vị, cá nhân phối hợp
+* Thấu hiểu :: **Hiểu** yêu cầu chất lượng
+* Tự giác :: **Chủ động làm** không cần nhắc
+h Năm công cụ duy trì sự tham gia {S37}
+- Công nhận và khen thưởng; phát triển năng lực; hợp tác và chia sẻ; **phản hồi và đối thoại**; đo lường và cải tiến
+h Quan hệ {S38}
+| Khái niệm | Vai trò
+| Văn hóa chất lượng | **Mục tiêu**
+| Đảm bảo chất lượng | **Nền tảng**
+| ĐBCL và KĐCL | **Phương tiện** để đạt văn hóa chất lượng
+? Hồ sơ đủ nhưng chỉ làm khi bị kiểm tra → có **cấu trúc**, thiếu **tâm lý**
+? Tự phát hiện, tự sửa lỗi → **tự giác**
+! **Thấu hiểu** là biết, **tự giác** là làm
+! Bỏ báo cáo trùng lặp → vai trò **hiệu quả công việc**, không phải lợi thế cạnh tranh
+$ 5 đặc điểm: “**Lãnh – Hệ – Gắn – Thấu – Tự**”.
+M Chương 2: Hệ thống ĐBCL
+M1 Khái niệm & bản chất
+M2 Woodhouse: đạt – duy trì – giám sát – củng cố
+M2 Giải trình + cải tiến
+M2 5 thành phần (Wilger 1997)
+M1 IQA – EQA – Kiểm định
+M2 IQA: trong, liên tục
+M2 EQA: ngoài, định kỳ
+M2 Kiểm định: có công nhận
+M1 Kiến trúc IQA
+M2 3P: Purpose–People–Process
+M2 6 lớp, 8 thành phần
+M2 Chu trình 7 bước
+M1 Kết quả
+M2 Feedback → Outputs
+M2 → Outcomes → Impacts
+M1 Triển khai
+M2 Trung tâm: cam kết lãnh đạo
+M2 Cân bằng tập trung – phân quyền
+M2 Chu trình 8 bước
+M1 Con người & dữ liệu
+M2 4 trụ cột đội ngũ
+M2 7 bước dữ liệu
+M1 Văn hóa chất lượng
+M2 Tâm lý + cấu trúc (EUA 2006)
+M2 5 đặc điểm, 4 vai trò
+M2 Là mục tiêu của ĐBCL

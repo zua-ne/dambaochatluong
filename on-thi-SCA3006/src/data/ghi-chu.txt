@@ -1,0 +1,15 @@
+- **Không sửa đáp án nào.** Đã đối chiếu từng đáp án với bảng đáp án cuối tệp và slide được dẫn; không phát hiện đáp án mâu thuẫn với bài giảng. Phần giải thích do web biên soạn dựa trên slide, không có sẵn trong tệp câu hỏi.
+- **Câu gần giống nhưng giữ lại:** C2-013 và C3-016 (SWOT), C12-037 và C3-007 (APQN). Hai câu trong mỗi cặp thuộc hai ngân hàng khác nhau, web tránh đưa cả hai vào cùng một đề khi còn câu khác thay thế.
+- **Slide không đọc được:** Chương 4, slide 99 (TT 12/2017, tiêu chuẩn 22 Kết quả đào tạo) bị hỏng ảnh ngay trong tệp PDF. Chỉ đọc được tên tiêu chuẩn và “gồm 04 tiêu chí”. Không có câu hỏi nào dựa vào phần bị hỏng.
+- **Thời hạn công bố dự thảo báo cáo TĐG:** slide 13 Chương 5 ghi “10 ngày làm việc” (cơ sở GDĐH), slide 32 và 35 ghi “10 ngày” (CTĐT). Câu C5-014 hỏi theo slide 35.
+- **Thứ tự tiêu chí AUN-QA v4.0:** slide 53 và slide 54–55 Chương 3 đánh số khác nhau. Ngân hàng câu hỏi ghi rõ dùng slide 53.
+- **TT 20/2026:** bảng tổng hợp (Chương 4, slide 103–105) và một số slide chi tiết không khớp: tiêu chuẩn 9 ghi 4 tiêu chí nhưng slide 115 chỉ có 9.1 và 9.2; slide 119 lặp mã 13.3; slide 120 lặp 14.2; slide 121 có thêm 15.3; tên tiêu chuẩn 1 và 11 khác nhau giữa các slide. Web dùng bảng tổng hợp.
+- **Số thành viên AUN-QA:** slide 34, 35 Chương 3 và slide 40 Chương 4 ghi khác nhau (240 trường liên kết; 245 trường, Việt Nam 64; 152 trường, Việt Nam 45). Không có câu hỏi về các số này.
+- **Tên đầy đủ của ISG và AQAF** được viết khác nhau giữa các slide (Chương 1 slide 62, Chương 3 slide 8, 10, 29). Web giữ tên viết tắt và ghi chú trong lý thuyết.
+- **AQF bậc 6:** sơ đồ slide 26 Chương 3 in “Level 6: Diploma” ở nhánh đại học, trong khi Diploma đã ở bậc 5. Không ảnh hưởng câu hỏi.
+- **Các trụ cột của AUN-QA Toolkit:** slide 19, 21, 22 Chương 2 liệt kê khác nhau; Chương 3 slide 39 ghi năm 2024 còn Chương 2 ghi bản V1.3 năm 2025.
+- **Tám nguyên tắc quản lý chất lượng:** slide 42 Chương 1 có tiêu đề ô số 7 trùng ô số 8, phần mô tả nói về quyết định dựa trên dữ liệu. Web ghi theo phần mô tả.
+- **Vị trí của Lean:** các slide 25, 47, 48, 53, 57 Chương 1 xếp Lean vào các nhóm khác nhau. Câu hỏi dùng cách hiểu ở slide 25 và 48.
+- **Tiêu chí 9.1 và 9.2 của TT 12/2017** bị lặp nhãn ở slide 86 Chương 4.
+- **Hiệu lực văn bản:** ngày hiệu lực và tình trạng thông tư ghi đúng như bài giảng, chưa đối chiếu với văn bản gốc hay pháp luật hiện hành.
+- **Phương án phụ thuộc vị trí** (kiểu “Cả A và B”): đã quét cả 402 câu, không có câu nào, nên mọi câu đều đảo phương án được.

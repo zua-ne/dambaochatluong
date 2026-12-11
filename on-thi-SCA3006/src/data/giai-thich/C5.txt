@@ -1,0 +1,300 @@
+@1 5.1 | TĐG CSGD ĐH ↔ TT 20/2026
+= Phần 1 của chương trình bày TĐG cơ sở GDĐH theo TT 20/2026/TT-BGDĐT (slide có đối chiếu TT 12/2017).
+A TT 04/2025 dùng cho chương trình đào tạo.
+C TT 83/2026 là chuẩn cơ sở GDĐH, không phải quy trình TĐG.
+D TT 02/2020 dùng cho CTĐT giáo viên trình độ CĐSP, TCSP.
+@2 5.1 | TĐG CTĐT ↔ TT 04/2025
+= Phần 2 của chương: TĐG chất lượng CTĐT theo TT 04/2025, áp dụng các trình độ của GDĐH.
+A Tổ chức kiểm định là bên đánh giá ngoài, không phải đối tượng TĐG ở đây.
+C Cơ sở GDĐH tự đánh giá theo TT 20/2026.
+D Quản lý nhà nước không phải đối tượng tự đánh giá của thông tư này.
+@3 5.1 | PDCA: Plan – Do – Check – Act
+= Chu trình Deming: Plan (lập kế hoạch) → Do (thực hiện) → Check (kiểm tra) → Act (cải tiến), lặp lại qua các chuẩn cao hơn.
+A Act phải đứng cuối, sau Check.
+B Phải có Plan trước khi Do.
+D Chưa thực hiện (Do) thì không có gì để kiểm tra (Check).
+@4 5.1 | TĐG CTĐT: 7 bước
+= Bảy bước: lập Hội đồng → lập kế hoạch → thu thập, xử lý minh chứng → tự đánh giá mức đạt tiêu chí → viết báo cáo → lưu trữ và sử dụng → hoạt động sau TĐG.
+A Số 6 là số nhóm nội dung tối thiểu của kế hoạch TĐG CSGD.
+B Số 5 là số thành phần của phiếu TĐG tiêu chí.
+D Số 8 là số bước của đánh giá ngoài hoặc số tiêu chuẩn TT 04/2025.
+@5 5.2 | Hội đồng TĐG CTĐT: số lẻ, ≥ 9
+= Slide 19–20: Hội đồng có số thành viên lẻ, tối thiểu 9.
+A Phải là số lẻ và không dưới 9.
+B Số lẻ là đúng nhưng 7 chưa đủ mức tối thiểu.
+C Số thành viên phải lẻ, không phải chẵn.
+@6 5.2 | Hiệu trưởng/Giám đốc ký quyết định
+= Hội đồng TĐG do Hiệu trưởng/Giám đốc cơ sở đào tạo quyết định thành lập.
+A Ban thư ký chỉ giúp việc cho Hội đồng.
+B TĐG là việc nội bộ, cơ quan kiểm định không lập hội đồng này.
+D Trưởng đơn vị BĐCL thường là Trưởng Ban thư ký, không có thẩm quyền thành lập.
+@7 5.2 | nhóm chuyên trách ≥ 3 người, 1–2 tiêu chuẩn
+= Mỗi nhóm tối thiểu 3 người, phụ trách 1–2 tiêu chuẩn, do thành viên Hội đồng không phải người học đứng đầu.
+A Số 5 không phải mức quy định cho nhóm.
+B 2 người chưa đủ mức tối thiểu.
+C Số 9 là mức tối thiểu của cả Hội đồng.
+@8 5.2 | 6 nhóm nội dung kế hoạch TĐG
+= Sáu nhóm: mục đích và phạm vi; thành phần Hội đồng; phân công nhiệm vụ; công cụ; nguồn lực; tiến độ.
+A Số 4 là số phần của báo cáo TĐG CSGD.
+C Số 7 là số bước của quy trình TĐG.
+D Số 5 là số thành phần của phiếu TĐG tiêu chí.
+@9 5.3 | tầng 1 Approach: có chính sách, cơ chế, nguồn lực
+= Tầng 1 – Evidence of Approach: có chính sách, cơ chế, quy trình, trách nhiệm, nguồn lực.
+B Bằng chứng cải tiến là tầng 3 – Improvement.
+C Kết quả triển khai là tầng 2 – Implementation & Results.
+D Kết quả kiểm định bên ngoài không phải một tầng bằng chứng.
+@10 5.3 | 3 tầng: Approach → Implementation & Results → Improvement
+= Tầng 2 – Implementation & Results: đã triển khai thực tế và có kết quả, dữ liệu chứng minh.
+B Improvement là tầng 3.
+C Approach là tầng 1.
+D Accreditation là kiểm định, không phải tầng bằng chứng.
+@11 5.4 | phiếu 5 phần: mô tả, điểm mạnh, tồn tại, KHHĐ, mức đạt
+= Phiếu gồm: Mô tả hiện trạng; Điểm mạnh; Điểm tồn tại; Kế hoạch hành động; Tự đánh giá mức đạt.
+A Thiếu một thành phần (thường quên phần tự đánh giá mức đạt).
+B Số 7 là số bước của quy trình TĐG.
+C Số 6 là số nhóm nội dung của kế hoạch TĐG, hoặc số mắt xích của chuỗi “Đạt”.
+@12 5.4 | mức: Đạt / Không đạt
+= Phiếu đánh giá kết luận mức đạt theo hai mức: Đạt hoặc Không đạt.
+A Bài giảng về TT 04/2025 không dùng thang 7 mức.
+C Thang 5 mức không được nêu trong bài giảng.
+D Đây là kiểu xếp loại thành tích, không phải mức đạt tiêu chí.
+@13 5.5 | báo cáo: Khái quát – TĐG – Kết luận – Phụ lục
+= Cấu trúc: Phần 1 Khái quát; Phần 2 TĐG theo tiêu chuẩn, tiêu chí; Phần 3 Kết luận; Phụ lục.
+B Kế hoạch và kiểm định không phải các phần chính của báo cáo.
+C Đánh giá ngoài, công nhận là bước sau, không nằm trong báo cáo TĐG.
+D Thiếu phần trọng tâm là TĐG theo tiêu chuẩn, tiêu chí và phụ lục.
+@14 5.5 | công bố dự thảo ≥ 10 ngày (slide 35)
+= Slide 35 ghi “công bố nội bộ (tối thiểu 10 ngày)” để lấy ý kiến.
+A 7 ngày chưa đủ mức tối thiểu.
+B “10 ngày làm việc” là mức nêu ở slide 13 cho báo cáo TĐG cơ sở giáo dục (TT 20/2026), không phải CTĐT ở slide 35.
+C Mức 15 ngày không được nêu ở slide này.
+@15 5.5 | 5W1H: Why What When Where Who + How
+= 5W1H = 5 chữ W (Why, What, When, Where, Who) và 1 chữ H (How).
+A Thiếu What và thừa How much.
+B Which không thuộc bộ này; thiếu Where.
+C Thiếu Why, When; thừa How much, How many.
+@16 5.3 | 5 phương pháp: hồ sơ, quan sát, phỏng vấn, khảo sát, thống kê
+= Slide 23: nghiên cứu văn bản, quan sát, phỏng vấn, điều tra – khảo sát, thống kê số liệu.
+A Cấp chứng nhận, xếp hạng, thanh tra không phải cách thu thập minh chứng.
+B Đây là các bước quản lý, kiểm định.
+D PDCA là chu trình cải tiến; phê duyệt, công bố là thủ tục.
+@17 5.1 | TĐG = đánh giá để cải tiến
+= Kết quả TĐG được dùng để điều chỉnh nguồn lực, hoàn thiện quy trình, cải tiến chất lượng, công khai và giải trình.
+A Gom hồ sơ lưu trữ chỉ là một phần việc.
+B Hình thức trình bày không phải mục đích của TĐG.
+D Mức đạt dựa trên sự phù hợp với tiêu chí, không dựa trên số lượng minh chứng.
+@18 5.1 | TĐG ↔ Check & Act → vòng PDCA mới
+= TĐG đối chiếu thực trạng với chuẩn (Check), làm căn cứ điều chỉnh (Act) và mở vòng cải tiến mới.
+B Chu trình lặp lại, TĐG cũng làm định kỳ.
+C Do và Act vẫn phải thực hiện trong thực tế.
+D TĐG cần dữ liệu hoạt động nên không thể chỉ nằm ở Plan.
+@19 5.3 | thông tin = hỗ trợ; minh chứng = gắn với tiêu chí
+= Thông tin là tư liệu hỗ trợ, minh họa; minh chứng là thông tin gắn chặt với tiêu chí, làm căn cứ xác định mức đạt.
+A Minh chứng có nhiều dạng: số liệu, khảo sát, biên bản, quan sát…
+B Minh chứng dùng ngay trong TĐG, không riêng đánh giá ngoài.
+D Cả hai đều có thể định tính hoặc định lượng.
+@20 5.3 | đúng = sát, tin cậy, hiện hành; đủ = trọn chu kỳ, vòng đời
+= Đúng: sát yêu cầu tiêu chí, tin cậy, hiện hành. Đủ: bao quát cả chu kỳ, có văn bản cấp trên, trọn vòng đời hoạt động.
+B Bao quát chu kỳ là “đủ”; nguồn rõ ràng thuộc yêu cầu độ tin cậy.
+C Đúng hay đủ không phụ thuộc dữ liệu định lượng hay phỏng vấn.
+D Mã hóa và chữ ký là yêu cầu quản lý hồ sơ.
+@21 5.3 | mã hóa, số hóa → kiểm tra, lưu trữ, truy xuất
+= Mã hóa, số hóa giúp kiểm tra, cập nhật, lưu trữ, đối chiếu và truy xuất thuận tiện.
+A Vẫn phải xác minh tính xác thực.
+C Minh chứng vẫn cần bao quát cả chu kỳ.
+D Mã hóa chỉ là cách quản lý, không chứng minh mức đạt.
+@22 5.4 | điểm mạnh = nhận định rút ra từ phân tích
+= Mô tả hiện trạng làm rõ thực trạng; điểm mạnh là nhận định nổi bật rút ra khi phân tích thực trạng đó.
+B Mục tiêu chưa thực hiện gần với điểm tồn tại.
+C Kết luận đạt/không đạt là phần tự đánh giá mức đạt.
+D Danh sách hồ sơ nằm ở phụ lục minh chứng.
+@23 5.4 | KHHĐ: mục tiêu, biện pháp, đơn vị, thời gian
+= Điểm tồn tại nêu vấn đề và nguyên nhân; kế hoạch hành động nêu mục tiêu, biện pháp, đơn vị, thời gian hoàn thành.
+B Nguyên nhân thuộc phần điểm tồn tại.
+C Mức đạt thuộc phần tự đánh giá.
+D Liệt kê minh chứng thiếu chưa phải hành động.
+@24 5.5 | công bố nội bộ = minh bạch, góp ý (peer review nội bộ)
+= Lấy ý kiến nội bộ tăng minh bạch, huy động góp ý và giúp hoàn thiện nhận định trước khi phê duyệt.
+A Công nhận là việc của tổ chức kiểm định.
+C Chủ tịch Hội đồng vẫn là người phê duyệt.
+D Hội đồng vẫn phải xem xét, tiếp thu góp ý.
+@25 5.2 | Ban thư ký: giúp việc, phối hợp
+= Hội đồng có Ban thư ký giúp việc, gồm nhân sự đơn vị BĐCL và các đơn vị liên quan.
+B Chủ tịch chịu trách nhiệm về hoạt động và kết quả TĐG.
+C Quyết định thành lập do Hiệu trưởng/Giám đốc ban hành.
+D Đánh giá ngoài do đoàn độc lập thực hiện.
+@26 5.2 | tất cả thành viên phải được tập huấn
+= Slide 21 ghi yêu cầu bắt buộc: tất cả thành viên hội đồng phải được tập huấn nghiệp vụ TĐG.
+A Nhóm chuyên trách chỉ là một phần.
+B Không chỉ lãnh đạo Hội đồng.
+C Không chỉ Ban thư ký.
+@27 5.3 | kiểm chứng chéo → tin cậy, phát hiện mâu thuẫn
+= Đối chiếu văn bản với thực tế, đối chiếu nhiều nguồn giúp tăng độ tin cậy và phát hiện mâu thuẫn trước khi nhận định.
+B Phân tích nội hàm tiêu chí là bước đầu, không thay được.
+C Phải xem xét cả nguồn không thuận lợi.
+D Số lượng hồ sơ không quyết định mức đạt.
+@28 5.4 | minh chứng → mô tả → phân tích → mạnh/tồn tại → hành động → mức đạt
+= Slide 12: Minh chứng → Mô tả → Phân tích → Điểm mạnh → Tồn tại → Hành động → Đạt/Không đạt.
+B Mức đạt phải ở cuối, sau phân tích.
+C Bắt đầu bằng mức đạt là kết luận trước, tìm bằng chứng sau.
+D Hành động chỉ xác định được khi đã biết tồn tại.
+@29 5.3 | minh chứng gợi ý = định hướng
+= Cột “Minh chứng gợi ý” trong phụ lục giúp định hướng tìm bằng chứng phù hợp yêu cầu tiêu chí.
+A Gợi ý không phải danh mục bắt buộc hay duy nhất.
+B Cột yêu cầu tiêu chí mới là căn cứ chính.
+C Đếm số hồ sơ không xác định được mức đạt.
+@30 5.6 | close gaps: nhận diện → nguyên nhân gốc → hành động
+= Close gaps gồm ba tầng: nhận diện khuyết điểm → phân tích lỗi, nguyên nhân gốc → hành động khắc phục triệt để.
+B Xóa điểm tồn tại khỏi báo cáo là che giấu khoảng cách.
+C Bổ sung văn bản không chắc giải quyết được nguyên nhân.
+D Tiêu chí là chuẩn cố định, không sửa theo thực trạng.
+@31 5.3 | bước 1: phân tích nội hàm tiêu chí
+= Năm bước thu thập bắt đầu bằng phân tích nội hàm tiêu chí để biết cần chứng minh điều gì.
+A Chưa rõ nội hàm thì danh sách hồ sơ chưa có ý nghĩa.
+C Mã hóa hồ sơ chưa chắc phù hợp sẽ mất công.
+D Kết luận mức đạt là bước cuối.
+@32 5.3 | chỉ có quy định = Approach
+= Mới có quy định, chưa triển khai: minh chứng tầng 1 – Approach.
+A Improvement cần bằng chứng đã điều chỉnh và đánh giá lại.
+B Chưa triển khai thì không có tầng 2 và 3.
+D Implementation & Results cần dữ liệu triển khai thực tế.
+@33 5.3 | có dữ liệu, kết quả = tầng 2
+= Có quy định (tầng 1), có triển khai, dữ liệu và kết quả (tầng 2) nhưng chưa dùng để cải tiến nên dừng ở tầng 2.
+A Đã có ít nhất tầng 1 và 2.
+B Chưa có điều chỉnh, cải tiến.
+C Có dữ liệu và báo cáo kết quả nên đã vượt Approach.
+@34 5.3 | dùng kết quả để sửa và đo lại = Improvement
+= Sửa quy trình dựa trên phản hồi và đo lại hiệu quả là bằng chứng tầng 3 – Improvement.
+A Approach chỉ là chính sách, quy trình ban đầu.
+C Đã đi xa hơn triển khai vì có cải tiến và đánh giá lại.
+D Nguồn lực ban đầu thuộc Approach.
+@35 5.3 | thiếu các năm trong chu kỳ = chưa đủ
+= Minh chứng đã đúng nhưng chỉ có năm cuối nên chưa bao quát toàn bộ chu kỳ, tức chưa đủ.
+A Không có yêu cầu mọi người học phải ký.
+B Minh chứng không bắt buộc là văn bản cấp trên.
+D Khảo sát là một phương pháp thu thập minh chứng hợp lệ.
+@36 5.3 | sai nội hàm = chưa đúng
+= Tuyển sinh không chứng minh được kết quả nghiên cứu: minh chứng không sát nội hàm tiêu chí, tức chưa đúng.
+A Đã có đủ hồ sơ từng năm.
+B Đủ chu kỳ, vấn đề nằm ở nội dung.
+C Công bố nội bộ áp dụng cho dự thảo báo cáo.
+@37 5.3 | hiện trường → quan sát
+= Muốn biết phòng thí nghiệm được dùng ra sao thì quan sát trực tiếp theo tiêu chí rồi đối chiếu hồ sơ.
+A Cựu sinh viên khó phản ánh tình trạng sử dụng hiện tại.
+B Thống kê tuyển sinh không liên quan.
+D Quyết định mua chỉ chứng minh có thiết bị, không chứng minh được sử dụng.
+@38 5.3 | tìm hiểu sâu nguyên nhân → phỏng vấn câu hỏi mở
+= Phỏng vấn bằng câu hỏi mở giúp khai thác nguyên nhân sâu, sau đó đối chiếu với nguồn khác.
+A Số tài liệu mã hóa không nói lên lý do sinh viên không dùng dịch vụ.
+B Quan sát phòng học mà không hỏi thì không biết nguyên nhân.
+C Số văn bản ban hành không phản ánh hành vi sinh viên.
+@39 5.3 | đo số đông → khảo sát
+= Số lượng lớn cần phiếu khảo sát có đối tượng rõ ràng và độ tin cậy cao.
+A Quy chế không cho biết mức hài lòng.
+C Dự giờ một lớp không đại diện.
+D Một ý kiến cán bộ không thể suy rộng cho sinh viên.
+@40 5.3 | xu hướng nhiều năm → thống kê
+= Xu hướng qua các năm cần thống kê, phân tích chuỗi dữ liệu.
+A Một quyết định hành chính không có dữ liệu nhiều năm.
+C Ý kiến một sinh viên không cho thấy xu hướng.
+D Cơ sở vật chất không liên quan tỷ lệ tốt nghiệp.
+@41 5.2 | trưởng nhóm ≠ người học
+= Nhóm phải do thành viên Hội đồng không phải người học đứng đầu, nên chỉ cần đổi trưởng nhóm.
+A Đủ số lượng nhưng sai điều kiện về người đứng đầu.
+B Ban thư ký không thay nhóm chuyên trách.
+C Thêm người học không sửa được lỗi trưởng nhóm.
+@42 5.2 | số lẻ, ≥ 9 → 9 hoặc 11
+= 10 đủ mức tối thiểu nhưng là số chẵn; chỉ cần bớt hoặc thêm 1 để có 9 hoặc 11.
+A 8 vừa chẵn vừa dưới mức 9.
+B 12 vẫn là số chẵn.
+D Đạt số lượng nhưng chưa đạt yêu cầu số lẻ.
+@43 5.2 | phân công: rõ ai làm gì
+= Kế hoạch phải nêu rõ ai làm gì, không ghi chung chung, tức thiếu phân công nhiệm vụ cụ thể.
+A Tình huống không nói phạm vi bị thiếu.
+C Mục đích không phải điểm bị thiếu.
+D Công cụ TĐG là nội dung khác.
+@44 5.3 | không khả thi → quay lại bước 2
+= Bước 3 xét tính khả thi; nếu không khả thi thì bắt buộc quay lại bước 2 để thảo luận lại phương án.
+A Nhận định cá nhân không thay được minh chứng.
+B Kết luận trước rồi tìm hồ sơ là ngược quy trình.
+C Không được bỏ qua tiêu chí.
+@45 5.5 | đủ 10 ngày → tiếp thu → hoàn thiện → phê duyệt
+= Mới 5 ngày, chưa đủ tối thiểu 10 ngày; cần tiếp tục lấy ý kiến, tiếp thu và hoàn thiện rồi mới trình.
+A Công bố chưa đủ thời gian.
+C Đăng website là công khai báo cáo sau phê duyệt, không thay lấy ý kiến.
+D Góp ý nội bộ phải xong trước đánh giá ngoài.
+@46 5.6 | kế hoạch cụ thể: giải pháp, nhân sự, nguồn lực, thời hạn
+= Kế hoạch cải tiến phải có giải pháp cụ thể, phân công nhân sự, nguồn lực và mốc thời gian hoàn thành.
+A Danh sách hội đồng không làm kế hoạch rõ hơn.
+B Thêm minh chứng không thay cho hành động.
+D Nhắc lại mức đạt không giúp khắc phục.
+@47 5.6 | bước 7: cải tiến, cập nhật, theo dõi
+= Sau TĐG phải thực hiện kế hoạch cải tiến, cập nhật báo cáo trên website và phần mềm của Bộ, theo dõi kết quả.
+A Chưa có chứng nhận, và công bố không thay cho cải tiến.
+B Lập lại hội đồng mà không cải tiến thì không có kết quả.
+C Lưu rồi chờ là làm đứt chu trình cải tiến liên tục.
+@48 5.6 | công khai, trừ phần bảo mật
+= Báo cáo phải đăng website; thông tin bảo mật được xử lý theo quy định của pháp luật.
+B Minh bạch vẫn phải tuân thủ quy định về thông tin không được công khai.
+C Giấu toàn bộ là trái yêu cầu công khai.
+D Minh chứng phải được lưu trữ đầy đủ theo quy định.
+@49 5.3 | biên bản họp ≠ bằng chứng cải tiến đã thực hiện
+= Quy chế là Approach, bảng điểm là Implementation & Results. Biên bản họp mới là dự định; cần xác minh cải tiến đã làm và được đánh giá.
+A Ba tầng bằng chứng không phụ thuộc kiểm định.
+B Tầng 3 cần bằng chứng cải tiến đã thực hiện, đánh giá.
+C Họp chưa phải đã cải tiến; hai tầng đầu lại đang có.
+@50 5.3 | cùng định nghĩa, nguồn, mẫu số
+= Khác mẫu số thì tỷ lệ không so được; phải kiểm tra định nghĩa, nguồn, mẫu số rồi thống nhất cách tính.
+A Chọn số đẹp là thiếu trung thực.
+B Lấy trung bình hai cách tính khác nhau không có ý nghĩa.
+D Số mới nhất vẫn cần được xác minh.
+@51 5.3 | đủ các bên liên quan; ghi rõ giới hạn
+= Tiêu chí yêu cầu nhiều bên liên quan nên phải bổ sung nhà tuyển dụng, đối chiếu và nêu rõ giới hạn của dữ liệu.
+A Dữ liệu người học tin cậy nhưng không thay cho bên khác.
+C Giảng viên không nói thay nhà tuyển dụng được.
+D Tăng phiếu người học không bù được nhóm còn thiếu.
+@52 5.4 | chuỗi Đạt: Approach–System–Implementation–Consistency–Evidence–Improvement
+= Mức Đạt đòi cả bằng chứng cải tiến thường xuyên, có hệ thống (Improvement). Thiếu mắt xích này thì chưa đủ căn cứ kết luận đạt.
+A Chứng nhận bên ngoài không phải điều kiện của tự đánh giá.
+C Chính sách chỉ là mắt xích đầu tiên.
+D Triển khai nhất quán vẫn thiếu cải tiến.
+@53 5.6 | hài lòng tăng, bỏ học tăng → tìm nguyên nhân
+= Hai chỉ số trái chiều nên cần phân tích xu hướng, đối chiếu nguồn, tìm nguyên nhân, thử giải pháp rồi đo lại (PDCA).
+B Hài lòng không giải thích được tỷ lệ bỏ học tăng.
+C Thêm khảo sát mà không phân tích thì vấn đề còn nguyên.
+D Sửa mục tiêu theo số liệu là né tránh khắc phục.
+@54 5.4 | nhận định phải có dữ liệu so với yêu cầu
+= Quyết định thành lập chỉ là Approach; muốn kết luận “rất tốt” cần dữ liệu sử dụng, phản hồi, kết quả, cải tiến và so với yêu cầu.
+A Thêm số hiệu không chứng minh chất lượng hỗ trợ.
+B Quyết định vẫn là minh chứng tầng 1, không phải vô giá trị.
+C Điểm mạnh cũng phải dựa trên phân tích.
+@55 5.6 | nguyên nhân gốc trước, giải pháp sau
+= Phải tìm nguyên nhân (lịch dùng, quan sát, phản hồi) rồi mới chọn giải pháp và chỉ số theo dõi.
+B Sao chép mức đầu tư của trường khác bỏ qua bối cảnh riêng.
+C Sửa quy chế khi chưa biết nguyên nhân có thể không trúng.
+D Ít thực hành có thể do lịch học, tổ chức, không chỉ do thiếu thiết bị.
+@56 5.6 | CQI: đối sánh có chọn lọc, hợp bối cảnh
+= Thực hành tốt cần được chọn lọc, điều chỉnh theo bối cảnh và kiểm tra hiệu quả, rồi tiếp tục cải tiến.
+B Đối sánh vẫn có ích, cần đổi cách áp dụng.
+C Thực hành tốt ở nơi khác không chắc hợp với khoa.
+D Báo cáo đã học hỏi không phải bằng chứng cải tiến.
+@57 5.5 | tiếp thu góp ý có căn cứ trước phê duyệt
+= Lấy ý kiến là để hoàn thiện; góp ý có căn cứ phải được kiểm chứng, cập nhật nhận định, kế hoạch và thống nhất trước khi phê duyệt.
+A Ghi vào phụ lục mà không xét lại kết luận là làm hình thức.
+B Nhất quán hình thức không quan trọng bằng tính chính xác.
+D Để sang kỳ sau thì báo cáo hiện tại vẫn sai.
+@58 5.4 | minh chứng → Đạt là sai logic
+= Slide 12 chỉ rõ không được đi thẳng “Minh chứng → Đạt”; phải có mô tả, phân tích, điểm mạnh, tồn tại, hành động.
+A Minh chứng tốt vẫn cần phân tích để kết luận.
+B Rút gọn danh mục không tạo ra phân tích.
+D Mã minh chứng chỉ giúp tra cứu.
+@59 5.6 | kế hoạch → triển khai → trước/sau → rà soát
+= Tổ hợp này có đủ kế hoạch, thực hiện, kết quả so sánh và theo dõi tiếp, chứng minh được cải tiến bền vững.
+A Một lần khảo sát và ảnh không cho thấy sự thay đổi bền vững.
+C Cam kết năm sau chưa phải cải tiến đã làm.
+D Kế hoạch, dự toán mới là tầng Approach.
+@60 5.6 | thiếu nhất quán → nguyên nhân → chuẩn hóa → đo lại
+= Áp dụng không đồng đều là vướng tính nhất quán (Consistency); cần xác minh từng học phần, tìm nguyên nhân, chuẩn hóa và đo lại.
+A Chính sách chung chưa chứng minh triển khai nhất quán.
+B Sửa câu chữ không sửa được thực tế.
+D Loại học phần yếu khỏi phạm vi là che giấu tồn tại.

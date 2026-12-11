@@ -1,0 +1,292 @@
+% 1
+o Chương này đi từ câu hỏi “chất lượng là gì” tới cách **kiểm soát (QC)**, **bảo đảm (QA)** và **quản lý (QM/TQM)** chất lượng. Trục xuyên suốt là sự chuyển dịch tư duy: **phát hiện lỗi → phòng ngừa lỗi → cải tiến liên tục → văn hóa chất lượng**. Học chắc ba từ khóa của QC, QA, TQM là giải quyết được phần lớn câu hỏi của chương.
+k **QC phát hiện**, **QA phòng ngừa**, **TQM cải tiến liên tục** (S17)
+k QC gắn với **CHECK** và **ACT** của PDCA (S19)
+k Chu trình QC **6 khâu**; QC có **5 phương pháp**, **5 cấp độ**, **6 phương diện** (S20, S24, S27, S28)
+k Deming – PDCA; Juran – bộ ba; Crosby – Zero Defects; Shewhart – SPC (S25, S35)
+k ISO 9001: **2000 = quá trình**, **2015 = rủi ro**; TQM có **8 đặc trưng** (S34–35)
+k Mô hình **8 tầng**: QC, QA, QM/TQM, CQI, OEM, EFQM, HE-QA, QA Frameworks (S54)
+# 1.1 | Quan niệm, cách tiếp cận và góc nhìn về chất lượng | 4–11, 15
+p **Chất lượng giáo dục** là khái niệm **đa chiều**, được định nghĩa và tiếp cận từ nhiều góc độ bởi các bên liên quan, gắn với **đầu vào – quá trình – đầu ra**.
+h Sáu quan niệm về chất lượng – Green (1994) {S5}
+* Đầu vào (input) :: Nguồn lực: người học, đội ngũ, cơ sở vật chất
+* Đầu ra (output) :: Kết quả cuối cùng đạt được
+* Giá trị gia tăng (value added) :: Mức **tiến bộ** giáo dục tạo ra, so đầu khóa với cuối khóa
+* Giá trị học thuật (academic value) :: Trình độ, uy tín chuyên môn
+* Văn hóa tổ chức riêng :: Bản sắc, cách vận hành của nhà trường
+* Kiểm toán (audit) :: Quy trình, thông tin được kiểm soát
+h Bốn cách tiếp cận {S6}
+- **Truyền thống**
+- **Theo bộ tiêu chuẩn**: đối chiếu với tập hợp yêu cầu đã xác lập
+- **Theo mục tiêu**: lấy mục tiêu đã đặt ra làm căn cứ
+- **Theo hiệu quả đạt mục tiêu**: xét thêm việc đạt mục tiêu có hiệu quả không
+h Thành tố chất lượng gắn với từng bên liên quan {S7}
+| Thành tố | Quan điểm của ai | Dấu hiệu nhận biết trong câu hỏi
+| **Xuất sắc** | Giới học thuật | vượt trội, đỉnh cao
+| **Sự hài lòng của khách hàng** | Người sử dụng lao động và sinh viên | thỏa mãn, đáp ứng
+| **Phù hợp với mục đích** | Người đánh giá ngoài để phát triển | đúng sứ mạng, mục đích
+| **Giá trị thành tiền** | Người đóng thuế và chính phủ | đồng tiền bỏ ra có xứng đáng
+| **Ngưỡng** | Người thẩm định | mức tối thiểu
+| **Giá trị gia tăng** | Sinh viên | tiến bộ, thêm được gì
+h Cơ sở GDĐH có chất lượng dưới ba góc nhìn {S9–11}
+* Cộng đồng học thuật :: Trung tâm là **uy tín học thuật**; xung quanh là người học, NCKH, đóng góp cộng đồng, vị thế quốc gia và quốc tế
+* Đơn vị quản lý và xã hội :: Chính phủ, gia đình người học, hiệp hội nghề nghiệp, xã hội
+* Người học và gia đình :: Việc làm/thu nhập, môi trường học tập, kết thúc đúng hạn, **cơ hội học tiếp**, danh tiếng trường, học phí
+h Quan điểm của Việt Nam {S15}
+- **Chất lượng cơ sở GDĐH**: đáp ứng mục tiêu do chính CSGD xác lập và yêu cầu của pháp luật (TT 20/2026)
+- **Chất lượng CTĐT**: đáp ứng mục tiêu, chuẩn đầu ra ở trình độ cụ thể và Khung trình độ quốc gia Việt Nam (TT 04/2025)
+? Ghép quan niệm với ví dụ: đo đầu khóa – cuối khóa → **giá trị gia tăng**
+? Ghép bên liên quan với thành tố: người thẩm định → **ngưỡng**; người đóng thuế → **giá trị thành tiền**
+! **Đầu ra** là kết quả cuối; **giá trị gia tăng** là phần tăng thêm
+! **Theo mục tiêu** chỉ hỏi “đạt chưa”; **theo hiệu quả** hỏi thêm “đạt có hiệu quả không”
+$ Nhớ câu: “**Học giả** khen xuất sắc, **khách** cần hài lòng, **dân thuế** tính tiền, **thẩm định** xét ngưỡng, **sinh viên** hỏi mình tiến bộ bao nhiêu”.
+# 1.2 | QC và QA: bản chất và điểm khác nhau | 13–19, 32–33, 36
+h Từ khóa của ba mô hình quản lý chất lượng {S17}
+| Mô hình | Từ khóa | Câu hỏi chính (S36)
+| **QC** – Kiểm soát chất lượng | **Phát hiện** | Có lỗi không?
+| **QA** – Đảm bảo chất lượng | **Phòng ngừa** | Có ngăn ngừa được lỗi?
+| **TQM** – Quản lý chất lượng tổng thể | **Cải tiến liên tục** | Toàn tổ chức có tạo và nâng cao chất lượng?
+h QC là gì {S13, S19}
+- Thiên về **phát hiện, đo lường, xử lý sai lệch** so với chuẩn
+- Không chỉ là kiểm tra: là **hệ thống ra quyết định dựa trên bằng chứng**
+- Liên kết chặt với **CHECK** và **ACT** của PDCA
+h QA là gì {S14, S32–33}
+- Xảy ra **trước và trong khi thực hiện**, phòng ngừa lỗi từ bước đầu
+- Triết lý **“làm đúng ngay từ đầu”**
+- SEAMEO (2002): hệ thống quan điểm, chính sách, mục tiêu, công cụ, quy trình… để bảo đảm sứ mạng, mục tiêu được thực hiện, chuẩn mực được duy trì và nâng cao
+- AUN-QA: quản trị hệ thống và các quy trình đánh giá nhằm giám sát hoạt động của tổ chức GDĐH
+h Năm bản chất của QA {S33}
+- Quá trình **liên tục**
+- Cơ chế pháp lý và **trách nhiệm giải trình**
+- Quy trình **nhất quán**, tiêu chí tốt
+- Hướng tới **văn hóa chất lượng**
+- Là **điều kiện cần**, không chỉ để phục vụ kiểm định
+h Vì sao QC kiểu công nghiệp ít phù hợp với đại học {S13}
+* Khó định nghĩa :: Bản chất chất lượng giáo dục khó xác định
+* Tương tác hai chiều :: Dạy – học là quá trình tương tác
+* Sản phẩm vô hình :: Không thể loại bỏ như phế phẩm
+* Đồng kiến tạo :: Người học cùng tạo ra chất lượng
+? Tình huống **tìm lỗi rồi sửa** → QC; **thiết kế quy trình để tránh lỗi** → QA
+? “Trước và trong khi thực hiện” → QA
+! QC **không đồng nhất** với kiểm tra đơn thuần
+! QA **không phải** là kiểm định và không chỉ làm khi sắp kiểm định
+$ QC = **C**heck lỗi đã có; QA = **A**n toàn từ trước.
+# 1.3 | Chu trình, phạm vi, phương pháp và cấp độ của QC | 20–28
+h Chu trình QC 6 khâu {S20}
++ Xác lập yêu cầu
++ Đo lường
++ Phát hiện sai lệch
++ Phân tích nguyên nhân
++ Khắc phục / Cải tiến
++ Kiểm soát lại
+h Sơ đồ kiểm soát chất lượng – Sallis (1993) {S21}
++ Chất lượng đề nghị
++ Cơ chế quản lý
++ Quá trình
++ Phương pháp + Nguồn lực thực hiện
++ Sản phẩm
++ Sự hài lòng của khách hàng
+h Phạm vi kiểm soát {S23}
+| Phạm vi | Nội dung
+| **Đầu vào** (Input) | Đội ngũ; tuyển sinh; CTĐT và học liệu; CSVC, tài chính; CNTT
+| **Quá trình** (Process) | Dạy – học, kiểm tra đánh giá; quản lý, hỗ trợ SV; NCKH, hợp tác; phục vụ cộng đồng
+| **Đầu ra** (Outcome) | PLO; tốt nghiệp, việc làm; công bố khoa học; sự hài lòng, đóng góp xã hội
+h Năm phương pháp QC {S24}
+| Nhóm | Công cụ điển hình
+| 1. **Tuân thủ và chuẩn mực** | Thanh tra, audit, báo cáo TĐG, checklist
+| 2. **Kiểm soát quá trình** | Quy trình ISO, lưu đồ, sơ đồ tiến trình, KPI trọng yếu
+| 3. **Đo lường và bằng chứng** | KPIs, khảo sát hài lòng
+| 4. **So sánh và rủi ro** | Benchmarking, phân tích xu hướng, ma trận rủi ro
+| 5. **Khắc phục và cải tiến** | 5 Whys, DMAIC, Kaizen, Lean, PDCA
+h Năm cấp độ kiểm soát {S27}
+^ L1 – Tuân thủ :: “Có làm đúng quy định không?”
+^ L2 – Đầu ra :: Tốt nghiệp, việc làm, PLO, khảo sát
+^ L3 – Quá trình :: Quy trình ổn định, PDCA được phát huy
+^ L4 – Dữ liệu và rủi ro :: Nhận diện **trước khi** lỗi xảy ra
+^ L5 – Cải tiến và tối ưu hóa :: Quản trị chiến lược, học hỏi tổ chức
+h Sáu phương diện quản lý thực tế {S28}
+- Mục tiêu và chuẩn chất lượng
+- Kiểm soát quá trình
+- Đo lường và dữ liệu
+- Phân tích, đánh giá và quản trị rủi ro
+- Khắc phục và cải tiến
+- Quản trị và văn hóa chất lượng
+? Cho tình huống, hỏi **khâu tiếp theo** trong 6 khâu
+? Cho hoạt động, hỏi thuộc **phạm vi / phương pháp / cấp độ** nào
+! Xong **đo lường** là **phát hiện sai lệch**, chưa phải phân tích nguyên nhân
+! **Benchmarking** thuộc nhóm so sánh và rủi ro, không thuộc đo lường
+! **L3** giữ ổn định quy trình; **L4** dự báo trước nguy cơ
+$ 6 khâu: “**Yêu – Đo – Phát – Phân – Khắc – Kiểm**”. 5 cấp: “**Tuân – Ra – Trình – Rủi – Tối**”.
+# 1.4 | Deming, Juran, Crosby và SPC, Six Sigma, Lean | 25–26, 47–48, 55, 57
+h Ba nhà tư tưởng {S25–26, S48, S57}
+| | **Deming** | **Juran** | **Crosby**
+| Trọng tâm | Hệ thống tạo ra kết quả, giảm **biến thiên** | **Hoạch định – Kiểm soát – Cải tiến** (Trilogy) | **Zero Defects**, phù hợp yêu cầu
+| Từ khóa | PDCA/PDSA, 14 điểm, System of Profound Knowledge | Fitness for use, giảm chi phí chất lượng kém | Chuẩn hóa, phòng ngừa, đo chi phí chất lượng
+| Ví dụ ở đại học | Thử giải pháp nhỏ, đo, điều chỉnh | Đặt mục tiêu, theo dõi, nâng kết quả | In đề, cấp bằng, quản lý điểm không chấp nhận sai sót
+h Ba phương pháp, công cụ {S55, S57}
+| | **SPC** | **Six Sigma** | **Lean**
+| Mục tiêu | Giám sát quá trình **ổn định** | Giảm **lỗi và biến thiên** | Loại **lãng phí**
+| Công cụ | Biểu đồ kiểm soát | DMAIC | Value stream, Kaizen, JIT, Jidoka, 5S
+| Tính chất | Theo dõi và kiểm soát | Dự án giải quyết vấn đề | Tinh gọn dòng giá trị
+h DMAIC của Six Sigma
++ Define
++ Measure
++ Analyze
++ Improve
++ Control
+h Logic của Lean {S57}
++ Value
++ Flow
++ Pull
++ Perfection
+? Tình huống: biến động theo tuần → **SPC**; lỗi kéo dài cần dự án → **Six Sigma**; thao tác thừa → **Lean**
+? Ghép tên tác giả với triết lý
+! Deming/Juran/Crosby là **tư tưởng**; SPC/Six Sigma/Lean là **công cụ, phương pháp**
+! “Hoạch định – **thực hiện** – kiểm tra” là PDCA, không phải bộ ba Juran
+$ **C**rosby = **C**hấp nhận **0** lỗi; **J**uran = **3** việc; **D**eming = vòng **D**CA.
+n Bài giảng xếp Lean khác nhau: công cụ (S25, S47), “phương pháp cải tiến quá trình” (S48), và cùng nhóm QM/TQM (S57). Câu hỏi trong ngân hàng dùng cách hiểu ở S25 và S48.
+# 1.5 | ISO 9001 và TQM | 34–36, 49–50, 56
+h Tiến hóa của ISO 9001 {S34, S50}
+~ BS 5750 :: Tiêu chuẩn của Anh, tiền thân dòng ISO 9000; chuẩn hóa hệ thống, kiểm soát quy trình
+~ 1987 :: Hệ thống ĐBCL; chuẩn hóa thủ tục, tuân thủ và hồ sơ
+~ 1994 :: Tăng cường **phòng ngừa**, kiểm soát không phù hợp
+~ 2000 :: **Quản lý theo quá trình**, hướng khách hàng, cải tiến
+~ 2008 :: Củng cố tiếp cận quá trình, làm rõ yêu cầu
+~ 2015 :: **Tư duy dựa trên rủi ro**; bối cảnh, lãnh đạo, hiệu lực, bằng chứng
+~ 2024 :: Bản sửa đổi: xem xét biến đổi khí hậu trong bối cảnh tổ chức
+~ 2026 :: Phiên bản thứ 6 (dự thảo) theo bài giảng
+p Logic chung: **tuân thủ → phòng ngừa → quá trình → hiệu lực → rủi ro và cải tiến**.
+h Cấu trúc ISO 9001:2015 {S50}
++ Context
++ Leadership
++ Planning / Risk
++ Support
++ Operation
++ Performance Evaluation
++ Improvement
+h Lịch sử TQM {S35}
+~ 1920s–30s :: **Shewhart** – kiểm soát quá trình bằng thống kê (SPC)
+~ 1950s–60s :: **Deming, Juran** – cải tiến, biến thiên, hoạch định – kiểm soát – cải tiến
+~ 1960s–70s :: **Feigenbaum** – Total Quality Control
+~ 1980s–90s :: **Ishikawa, Crosby** – chất lượng toàn tổ chức, Kaizen, Quality Circles
+~ 2000s → :: TQM hiện đại – tích hợp chiến lược, khách hàng và các bên liên quan
+h Tám đặc trưng cốt lõi của TQM {S35}
+- **Lãnh đạo cam kết**: chất lượng là trách nhiệm quản trị
+- **Hướng khách hàng**: tạo giá trị, thỏa mãn bên liên quan
+- **Toàn bộ tổ chức**: mọi người, mọi đơn vị chịu trách nhiệm
+- **Quản lý theo quá trình**
+- **Phòng ngừa**: giải quyết nguyên nhân
+- **Cải tiến liên tục**: PDCA, Kaizen
+- **Dựa trên dữ liệu**: quyết định bằng bằng chứng
+- **Tư duy hệ thống**: liên kết mục tiêu – quá trình – kết quả
+h So sánh bốn cách tiếp cận {S36}
+| | QC | QA | ISO 9001 | TQM
+| Bản chất | Kiểm soát | Đảm bảo | **Tiêu chuẩn QMS** | **Triết lý quản trị**
+| Trọng tâm | Sản phẩm/quá trình | Phòng ngừa và niềm tin | Hệ thống quản lý | Toàn tổ chức và văn hóa
+| Công cụ | Inspection, SPC | Audit, CAPA, standards | Process, risk, audit, PDCA | Kaizen, QCC, dữ liệu, PDCA
+| Con người | Chủ yếu người kiểm soát | Tham gia thực hiện và đánh giá | Trách nhiệm theo hệ thống | Mọi người là chủ thể
+| Kết quả | Phát hiện, giảm lỗi | Niềm tin về chất lượng | Ổn định, phù hợp | Hiệu quả, giá trị, cải tiến liên tục
+? **2000 – quá trình**, **2015 – rủi ro** là cặp hay hỏi nhất
+? Nhận ra đặc trưng TQM qua tình huống (giao cho toàn trường → toàn bộ tổ chức; phân tích số liệu → dựa trên dữ liệu)
+! Có **QMS (ISO)** chưa có nghĩa là đã có **TQM**
+! “Hướng khách hàng” không có nghĩa là chiều mọi yêu cầu của người học
+$ ISO: “**87 tuân thủ, 94 phòng ngừa, 00 quá trình, 08 củng cố, 15 rủi ro**”.
+# 1.6 | Quản lý chất lượng, CQI và PDCA/PDSA | 40–43, 46, 48, 58
+h Tiến trình quản lý chất lượng {S40}
++ Quality Assurance – thiết kế hệ thống, chuẩn
++ Quality Control – đo lường, phát hiện sai lệch
++ Evaluation – phán đoán mức đạt chuẩn
++ Quality Improvement – xử lý nguyên nhân
++ Quality Assurance – cập nhật hệ thống
+h Quản lý chất lượng là chu trình khép kín {S41}
++ Thiết lập chuẩn
++ Đối chiếu thực trạng
++ Xây dựng biện pháp
++ Tự đánh giá và cải tiến
+p Công cụ của quản lý chất lượng là **bộ chuẩn**; tác động tới **toàn hệ thống**, không nhằm từng sản phẩm đơn lẻ.
+h Tám nguyên tắc quản lý chất lượng {S42}
+- Hướng vào khách hàng
+- Vai trò của lãnh đạo
+- Sự tham gia của mọi người
+- Quản lý theo quá trình
+- Tiếp cận hệ thống
+- Cải tiến liên tục
+- Quyết định dựa trên dữ liệu
+- Hợp tác cùng có lợi với người cung ứng
+n S42: tiêu đề ô số 7 trên slide ghi “Hợp tác cùng có lợi với người cung ứng” (trùng ô 8), nhưng phần mô tả nói về quyết định dựa trên dữ liệu. Danh sách trên ghi theo phần mô tả.
+h PDCA trong nhà trường {S43}
+| Bước | Ý nghĩa | Ví dụ
+| **Plan** | Viết ra, thiết lập chính sách | Lập kế hoạch thí điểm
+| **Do** | Làm đúng những gì đã viết | Triển khai thí điểm
+| **Check** | Giám sát, đo lường | So kết quả với mục tiêu
+| **Act** | Cải tiến | Chuẩn hóa thành quy trình mới
+h Phân nhóm khái niệm {S48, S58}
+- **CQI**: triết lý/định hướng cải tiến liên tục, phủ toàn bộ quá trình
+- **PDCA/PDSA**: chu trình vận hành CQI. **PDSA** thay Check bằng **Study** (nghiên cứu, học hỏi)
+- **TQM**: triết lý quản trị toàn tổ chức
+? Xác định bước PDCA từ tình huống: đang thí điểm → **Do**; so với mục tiêu → **Check**; chuẩn hóa → **Act**
+? Evaluation (phán đoán) khác Quality Improvement (xử lý nguyên nhân)
+! CQI là **định hướng**, PDCA là **chu trình**, không phải hai tên của một thứ
+! Đánh giá xong mà không cải tiến thì tiến trình bị đứt ở khâu **QI**
+$ “**A-C-E-I-A**”: Assurance → Control → Evaluation → Improvement → Assurance.
+# 1.7 | Mô hình tích hợp: 8 tầng, OEM, EFQM | 47, 52–54, 59–60
+h Mô hình 8 tầng {S54}
+^ Tầng 1 – QC :: Phát hiện sai lỗi
+^ Tầng 2 – QA :: Phòng ngừa
+^ Tầng 3 – QM/TQM :: Quản lý toàn tổ chức
+^ Tầng 4 – CQI :: Cải tiến liên tục
+^ Tầng 5 – OEM :: Phân tích yếu tố tổ chức
+^ Tầng 6 – Excellence (EFQM) :: Sự xuất sắc
+^ Tầng 7 – Higher Education QA :: IQA → EQA → Accreditation → Improvement
+^ Tầng 8 – QA Frameworks :: INQAAHE/ISG, APQN, AUN-QA, Khung Việt Nam
+p Logic: **kiểm soát sai lỗi → tạo ra chất lượng → tạo giá trị**.
+h Kim tự tháp 3 tầng {S47}
+^ Tầng 1 – QC :: SPC, Six Sigma, Lean
+^ Tầng 2 – QA :: BS 5750, ISO 9001; Deming, Juran, Crosby
+^ Tầng 3 – TQM :: Triết lý toàn tổ chức; trục xuyên suốt CQI với cơ chế PDCA
+h OEM – Roger Kaufman {S59}
++ Inputs
++ Processes
++ Products
++ Outputs
++ Outcomes
+p **Inputs, Processes** = nỗ lực tổ chức; **Products, Outputs** = kết quả tổ chức; **Outcomes** = **tác động xã hội**. OEM là khung phân tích, không phải phương pháp cải tiến hay QMS.
+h EFQM {S60}
+* Direction – Why? :: Vì sao tổ chức tồn tại, định hướng nào
+* Execution – How? :: Thực hiện thế nào
+* Results – What? :: Đạt được gì
+p Đi kèm logic **RADAR**: Results – Approach – Deployment – Assessment – Refinement.
+h Các khung tham chiếu trong GDĐH {S52}
+- **EFQM**: xuất sắc của tổ chức; **AUN-QA**: ASEAN; **ESG**: châu Âu, nối IQA và EQA; **Khung quốc gia**: TĐG → ĐGN → công nhận
+? CQI ở **tầng 4**; HE-QA ở **tầng 7**; EFQM ở **tầng 6**
+? Phân tích tới **tác động xã hội** → OEM; hướng tới **xuất sắc** → EFQM
+! **Products/Outputs** (số khóa, số chứng chỉ) không chứng minh được **Outcomes**
+! EFQM là mô hình **xuất sắc**, ISO 9001 là **tiêu chuẩn hệ thống**
+$ 8 tầng: “**C – A – M – I – O – E – H – F**” (Control, Assurance, Management, Improvement, OEM, Excellence, Higher-ed, Framework).
+M Chương 1: QC – QA – QM
+M1 Chất lượng
+M2 Đa chiều: vào – quá trình – ra
+M2 6 quan niệm (Green 1994)
+M2 4 cách tiếp cận
+M2 6 thành tố ↔ bên liên quan
+M1 QC – phát hiện
+M2 6 khâu, Check & Act
+M2 5 phương pháp
+M2 5 cấp độ L1 → L5
+M1 QA – phòng ngừa
+M2 Trước và trong khi làm
+M2 Làm đúng ngay từ đầu
+M2 5 bản chất
+M1 Tư tưởng & công cụ
+M2 Deming, Juran, Crosby
+M2 SPC, Six Sigma, Lean
+M1 ISO 9001 & TQM
+M2 2000 quá trình, 2015 rủi ro
+M2 8 đặc trưng TQM
+M1 QM – CQI – PDCA
+M2 QA → QC → Đánh giá → QI
+M2 PDSA: Study thay Check
+M1 Mô hình tích hợp
+M2 8 tầng
+M2 OEM: tới tác động xã hội
+M2 EFQM: Why – How – What

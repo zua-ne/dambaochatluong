@@ -1,0 +1,320 @@
+@1 3.1 | INQAAHE → EQAA; đánh giá tầng hai
+= INQAAHE rà soát chính các cơ quan đảm bảo chất lượng bên ngoài (EQAA), không trực tiếp đánh giá trường hay chương trình.
+A Sinh viên tốt nghiệp là đầu ra của trường, không phải đối tượng rà soát của INQAAHE.
+B Chương trình đào tạo do EQAA/tổ chức kiểm định đánh giá.
+C Bộ môn thuộc phạm vi IQA của nhà trường.
+@2 3.1 | ISG ↔ INQAAHE
+= ISG là bộ chuẩn mực tham chiếu toàn cầu của INQAAHE, ra mắt năm 2022, kế thừa GGP.
+A ESG là bộ tiêu chuẩn của châu Âu.
+B AQF là khung trình độ của Úc.
+D AQAF là khung ĐBCL của ASEAN.
+@3 3.1 | ISG 2025 = 18 chuẩn mực
+= Slide 10 nêu ISG phiên bản 2025 có 18 chuẩn mực tổng quát.
+A Số 10 là số tiêu chuẩn ESG phần 1, số bậc AQF, hoặc số nguyên tắc IQA của AQAF.
+B Số 15 là số tiêu chuẩn của AUN-QA cấp cơ sở v3.0 và TT 20/2026.
+C Số 24 là tổng tiêu chuẩn ESG 2015 (10 + 7 + 7).
+@4 3.2 | ESG 2015: 10 – 7 – 7
+= Phần 1 (ĐBCL bên trong) 10 tiêu chuẩn, phần 2 (bên ngoài) 7, phần 3 (cơ quan ĐBCL) 7, tổng 24.
+A Tổng cũng là 24 nhưng chia sai; phần 1 có tới 10 tiêu chuẩn.
+B Đặt số 10 vào phần 3 là sai vị trí.
+D Đặt số 10 vào phần 2 là sai vị trí.
+@5 3.2 | ESG 3.3 Tính độc lập
+= Tính độc lập là tiêu chuẩn 3.3, thuộc phần 3 về các cơ quan ĐBCL.
+B Phần 1 nói về ĐBCL bên trong của trường.
+C Phần 2 nói về cách tổ chức ĐBCL bên ngoài (phương pháp, chuyên gia, báo cáo, khiếu nại).
+D Mỗi phần có danh sách tiêu chuẩn riêng.
+@6 3.2 | ENQA 2005 = 7 tiêu chí IQA
+= Slide 17 liệt kê bảy tiêu chí IQA của ENQA 2005, từ chính sách đến công bố thông tin.
+A Số 8 không ứng với danh sách này; AUN-QA cấp CTĐT v4.0 mới có 8 tiêu chí.
+B Số 10 là phần 1 của ESG 2015.
+C Số 24 là tổng tiêu chuẩn ESG 2015.
+@7 3.3 | APQN ↔ châu Á – Thái Bình Dương
+= APQN là Asia-Pacific Quality Network.
+B Đông Nam Á là phạm vi của AUN-QA, AQAN.
+C Phạm vi toàn cầu là INQAAHE.
+D Châu Âu là ENQA.
+@8 3.3 | APQN 2008 = 7 nguyên tắc IQA
+= Slide 23 nêu “Bảy nguyên tắc IQA (APQN, 2008)”.
+A Số 10 là số nguyên tắc IQA của AQAF.
+B Số 18 là số chuẩn mực của ISG 2025.
+C Số 8 là số tiêu chí AUN-QA cấp CTĐT v4.0.
+@9 3.4 | AQF = 10 bậc
+= AQF có 10 bậc, từ Certificate I (bậc 1) đến Doctoral Degree (bậc 10).
+B Con số 12 không có trong sơ đồ AQF.
+C Bậc 8 chỉ là Bachelor Honours/Graduate Certificate/Graduate Diploma, chưa phải bậc cuối.
+D Bậc 7 là cử nhân, chưa phải bậc cuối.
+@10 3.4 | TEQSA 2011; cơ quan độc lập của Úc
+= TEQSA (Tertiary Education Quality Standards Agency) là tổ chức độc lập, lập năm 2011, quản lý và ĐBCL GDĐH Úc.
+A HESP là nhóm tiêu chuẩn mà cơ quan này áp dụng, không phải tên cơ quan.
+B APQN là mạng lưới khu vực châu Á – Thái Bình Dương.
+D AQF là khung trình độ.
+@11 3.4 | AQF: cử nhân 7 – thạc sĩ 9 – tiến sĩ 10
+= Tiến sĩ (Doctoral) là bậc 10, bậc cao nhất của AQF.
+B Bậc 8 là Bachelor Honours, Graduate Certificate, Graduate Diploma.
+C Bậc 7 là cử nhân.
+D Bậc 9 là thạc sĩ.
+@12 3.5 | AQAF = Framework; AQAN = Network
+= AQAF là ASEAN Quality Assurance Framework – khung ĐBCL ASEAN.
+A AQAN có chữ N là Network, tức mạng lưới.
+C AUN là mạng lưới trường đại học ASEAN.
+D AQF là khung trình độ của Úc.
+@13 3.5 | AQAF 4 trụ: EQAA – EQA – IQA – NQF
+= Sơ đồ slide 37: cơ quan ĐBCL bên ngoài (EQAA), tiêu chuẩn và quy trình EQA, nguyên tắc IQA, khung trình độ quốc gia (NQF).
+A Số 10 là số nguyên tắc bên trong nhóm IQA.
+C Slide 32 nhắc “3 mục tiêu cốt lõi”, khác với số trụ cột ở slide 37.
+D Số 8 ứng với tiêu chí AUN-QA cấp CTĐT v4.0.
+@14 3.5 | AQAF Principle 3 (IQA) = 10 nội dung
+= Slide 38 đánh số 10 nội dung của nguyên tắc 3 – ĐBCL bên trong, từ “CSGD chịu trách nhiệm chính” đến “xã hội tiếp cận thông tin”.
+B Số 8 ứng với tiêu chí AUN-QA cấp CTĐT v4.0.
+C Số 4 là số trụ cột của AQAF.
+D Số 7 là nguyên tắc IQA của APQN 2008.
+@15 3.6 | 3 cấp AUN-QA: chiến lược – hệ thống – triển khai
+= Cấp chiến lược (ĐBCL cấp trường), cấp hệ thống (IQA), cấp triển khai (ĐBCL cấp chương trình).
+B Đây là phạm vi địa lý của các khung, không phải ba cấp của AUN-QA.
+C Đây là chuỗi quá trình, gặp ở mô hình APQN.
+D Đây là các bước của kiểm định.
+@16 3.6 | SWOT ∈ công cụ đặc thù
+= Công cụ ĐBCL đặc thù gồm SWOT, thẩm định giữa các trường, hệ thống thông tin, sổ tay chất lượng.
+A Công cụ đánh giá gồm đánh giá người học, học phần/CTĐT, nghiên cứu, dịch vụ.
+B Công cụ giám sát gồm tiến bộ NH, tốt nghiệp/thôi học, phản hồi, nghiên cứu.
+D Quy trình đặc thù gồm ĐBCL thi cử, đội ngũ, thiết bị, hỗ trợ SV.
+@17 3.7 | v4.0: TC8 Output & Outcomes
+= Sơ đồ slide 53: 1 ELOs, 2 Cấu trúc & nội dung, 3 Dạy – học, 4 Đánh giá NH, 5 Giảng viên, 6 Hỗ trợ NH, 7 Cơ sở vật chất, 8 Đầu ra và kết quả.
+A Student Assessment là tiêu chí 4.
+C Student Support Services là tiêu chí 6.
+D Facilities and Infrastructure là tiêu chí 7.
+@18 3.7 | cấp CTĐT = OBE + PDCA
+= Ma trận slide 40 ghi cấp CTĐT v4.0 vận hành theo OBE (giáo dục dựa trên chuẩn đầu ra) và PDCA, với 8 tiêu chí.
+A SWOT là công cụ phân tích, TEQSA là cơ quan của Úc.
+B AQF, HESP thuộc hệ thống của Úc.
+D ISG của INQAAHE, ESG của châu Âu, không phải định hướng cấp CTĐT.
+@19 3.1 | meta-evaluation; đánh giá cơ quan đánh giá
+= “Tầng hai” nghĩa là đánh giá chính cơ quan ĐBCL: INQAAHE → EQAA → cơ sở giáo dục.
+A INQAAHE không kiểm định trường.
+B Tầng hai không phải trình độ sau đại học.
+D Điểm thi của người học là việc nội bộ của trường.
+@20 3.1 | ISG linh hoạt, thích ứng nhiều bối cảnh
+= ISG áp dụng xuyên quốc gia vì thích ứng được với nhiều bối cảnh và loại hình giáo dục.
+A ISG không quy định chương trình đào tạo chung.
+B Tính quốc tế và đánh giá đồng cấp trái với việc chỉ nhận cơ quan trong nước.
+D Khung trình độ quốc gia có chức năng khác, không bị ISG thay thế.
+@21 3.2 | ESG: P1 nền tảng – P2 bên ngoài – P3 cơ quan
+= Phần 1 (IQA) là nền tảng; phần 2 tổ chức đánh giá ngoài; phần 3 buộc cơ quan ĐBCL cũng phải giải trình.
+A Đảo đối tượng: phần 1 dành cho trường, phần 3 dành cho cơ quan.
+B Ba phần bổ sung nhau, không thay thế.
+C Ba phần chia theo chủ thể ĐBCL, không theo đầu vào – quá trình – đầu ra.
+@22 3.2 | 1.10 = trường; 3.7 = cơ quan ĐBCL
+= 1.10 yêu cầu cơ sở giáo dục được đánh giá ngoài theo chu kỳ; 3.7 yêu cầu chính cơ quan ĐBCL được đánh giá ngoài theo chu kỳ.
+A Không tiêu chuẩn nào trong hai tiêu chuẩn này chỉ xét sinh viên tốt nghiệp.
+B 1.10 là đánh giá bên ngoài; 3.7 không công nhận văn bằng.
+D Đảo đối tượng của hai tiêu chuẩn.
+@23 3.2 | 7 tiêu chí (2005) → 10 tiêu chuẩn (2015)
+= ENQA 2005 có 7 tiêu chí IQA; ESG 2015 phần 1 có 10 tiêu chuẩn.
+A Số 24 là tổng ESG 2015, không phải ENQA 2005.
+C Con số 7 chỉ đúng với danh sách năm 2005.
+D ESG 2015 có 3 phần, phần 1 có 10 tiêu chuẩn, không phải 3.
+@24 3.3 | APQN: công nhận lẫn nhau, di chuyển xuyên biên giới
+= APQN hỗ trợ công nhận quyết định của nhau và chuyển đổi tín chỉ để thúc đẩy di chuyển học tập xuyên biên giới.
+A Học phí không phải mục tiêu của APQN.
+C APQN là mạng lưới, không cấp văn bằng.
+D Trách nhiệm chất lượng vẫn thuộc từng trường.
+@25 3.3 | IQA: giám sát – đánh giá – quy trình – công cụ – tiếp theo
+= Cả hai mô hình có giám sát, đánh giá, quá trình đặc thù, công cụ đặc thù và hoạt động tiếp theo.
+A Đây là mô hình bên trong, không chỉ dựa vào đánh giá ngoài.
+B Khung trình độ không thay được IQA.
+D Nghiên cứu chỉ là một chỉ số giám sát.
+@26 3.3 | nguyên tắc 2 APQN: phù hợp mục tiêu tổ chức
+= Nguyên tắc 2 (APQN 2008): hệ thống ĐBCL phải gắn với mục đích, mục tiêu của chính cơ sở.
+A Có mục tiêu riêng vẫn phải có chính sách, thủ tục và giám sát.
+B Hài lòng của lãnh đạo không đại diện cho mục tiêu tổ chức.
+C Mục tiêu ở đây là của cơ sở giáo dục, không phải của cơ quan ngoài.
+@27 3.3 | APQN: đầu vào → quá trình → đầu ra → sứ mạng
+= Mô hình APQN: đầu ra gồm SV tốt nghiệp, sản phẩm khoa học, dịch vụ; kết quả hướng tới là thực hiện sứ mạng, đạt mục đích, hài lòng bên liên quan.
+A Ngân quỹ là đầu vào; dịch vụ cộng đồng không phải đầu vào.
+B Đội ngũ là đầu vào; hài lòng là kết quả.
+C Sứ mạng định hướng toàn mô hình; SV tốt nghiệp là đầu ra.
+@28 3.4 | AQF = khung; TEQSA = cơ quan
+= AQF phân bậc trình độ văn bằng; TEQSA quản lý và đảm bảo chất lượng GDĐH.
+A Cả hai thuộc Úc, không phải bộ tiêu chí ASEAN.
+B Đảo bản chất hai khái niệm.
+D Đảo chức năng: phân bậc văn bằng là AQF.
+@29 3.4 | Threshold = tối thiểu, bắt buộc
+= Threshold Standards là mức chuẩn tối thiểu bắt buộc để gia nhập và duy trì trong hệ thống.
+B Đây là ngưỡng bắt buộc, không phải mức xuất sắc tự nguyện.
+C Chuẩn áp cho cơ sở đào tạo, không phải điểm tốt nghiệp.
+D Chuẩn không dùng để xếp hạng; nghiên cứu chỉ là một trong năm nhóm HESP.
+@30 3.5 | AQAN = Network; AQAF = Framework
+= AQAN là mạng lưới các cơ quan ĐBCL ASEAN; AQAF là khung ĐBCL khu vực.
+A AQAN không phải khung trình độ; AQAF không phải trường.
+C Cơ quan quản lý của Úc là TEQSA.
+D Một bên là tổ chức mạng lưới, một bên là khung chuẩn.
+@31 3.5 | NQF: tham chiếu kết quả học tập, công nhận trình độ
+= NQF giúp chuẩn hóa, tham chiếu kết quả học tập giữa các nước để công nhận trình độ xuyên biên giới.
+A IQA tại trường là một trụ cột khác, không bị thay thế.
+B NQF mô tả trình độ, không áp đặt phương pháp dạy.
+D NQF là khung trình độ, không kiểm định cơ quan EQA.
+@32 3.5 | cân bằng tự chủ – giải trình
+= Nội dung 2 của nguyên tắc IQA: ĐBCL thể hiện sự cân bằng giữa quyền tự chủ và trách nhiệm giải trình của cơ sở.
+A Công khai thông tin là một trong 10 nội dung IQA của AQAF.
+C Trường vẫn tự quyết và tự chịu trách nhiệm chính.
+D Tự chủ song hành với đánh giá, không đợi bỏ đánh giá ngoài.
+@33 3.5 | AQAF = Zone of Trust; AUN-QA CTĐT = chương trình
+= AQAF hướng tới EQAA và cơ sở giáo dục để tạo vùng tín nhiệm; AUN-QA cấp CTĐT đánh giá chất lượng chương trình theo OBE, PDCA.
+A Hai khung bổ sung, không thay thế nhau.
+C Gán sai đối tượng của cả hai khung.
+D Phân bậc văn bằng là khung trình độ.
+@34 3.6 | ĐGN nội bộ = đơn vị khác trong trường; ĐGN = tổ chức độc lập
+= Mô hình phối hợp: đánh giá ngoài nội bộ do đơn vị khác trong trường làm; đánh giá ngoài do tổ chức độc lập làm.
+A Đánh giá ngoài nội bộ do người trong trường thực hiện.
+B Mọi đánh giá đều cần minh chứng.
+C Chính đơn vị tự làm là tự đánh giá, không phải đánh giá ngoài nội bộ.
+@35 3.1 | rà soát tổ chức kiểm định → ISG
+= ISG dành cho việc rà soát cơ quan ĐBCL qua đánh giá đồng cấp quốc tế, đúng nhu cầu của tổ chức kiểm định.
+B ESG phần 1 áp dụng cho cơ sở giáo dục.
+C AUN-QA cấp CTĐT đánh giá chương trình.
+D AQF bậc 7 chỉ là bậc cử nhân.
+@36 3.2 | ESG 1.8 Công khai thông tin
+= Công bố thông tin chương trình cho xã hội là tiêu chuẩn 1.8.
+A 3.4 là báo cáo phân tích theo chủ đề của cơ quan ĐBCL.
+C 1.7 là thu thập, quản lý thông tin để điều hành nội bộ.
+D 2.6 là công bố báo cáo đánh giá ngoài.
+@37 3.2 | ESG 1.9 Giám sát & rà soát định kỳ CTĐT
+= Rà soát định kỳ chương trình sau triển khai là tiêu chuẩn 1.9.
+A 1.10 là được đánh giá ngoài theo chu kỳ.
+B 2.3 là cách thực hiện quy trình đánh giá ngoài.
+C 1.2 là khâu thiết kế, phê duyệt trước khi triển khai.
+@38 3.2 | ESG 2.7 Khiếu nại và kháng cáo
+= Cơ chế xem xét lại kết luận đánh giá ngoài thuộc 2.7.
+A 1.8 là công khai thông tin của trường.
+C 3.3 là tính độc lập của cơ quan ĐBCL.
+D 2.5 là tiêu chí dùng để ra kết quả, không phải quy trình khiếu nại.
+@39 3.2 | ESG 3.3 Tính độc lập
+= Nghi ngờ bị trường chi phối là vấn đề độc lập của cơ quan, tiêu chuẩn 3.3.
+B 3.5 xét nguồn lực của cơ quan.
+C 1.1 là chính sách ĐBCL của trường.
+D 2.4 nói về chuyên gia đồng cấp, không phải sự độc lập của cả cơ quan.
+@40 3.3 | APQN: chuyển đổi tín chỉ
+= APQN hỗ trợ hệ thống chuyển đổi tín chỉ và công nhận lẫn nhau trong khu vực.
+A Tiêu chí 8 AUN-QA xét đầu ra và kết quả của chương trình.
+B TEQSA là cơ quan của Úc, APQN không thẩm định theo tình huống này.
+C Xếp bậc tiến sĩ là việc của khung trình độ AQF.
+@41 3.6 | thôi học = công cụ giám sát
+= Theo dõi tỷ lệ thôi học, tốt nghiệp thuộc công cụ giám sát.
+A Công cụ đặc thù là SWOT, HTTT, sổ tay, thẩm định liên trường.
+C Quy trình ĐBCL đội ngũ nói về giảng viên, nhân viên.
+D Công cụ đánh giá xét người học, học phần, nghiên cứu, dịch vụ.
+@42 3.6 | đánh giá học phần = công cụ đánh giá
+= Đánh giá học phần và CTĐT là một trong bốn công cụ đánh giá.
+B Công cụ đặc thù là SWOT, HTTT, sổ tay, thẩm định liên trường.
+C Giám sát là theo dõi chỉ số diễn biến, không phải đánh giá học phần.
+D Học phần không thuộc ĐBCL trang thiết bị.
+@43 3.6 | ĐBCL thi cử = quy trình đặc thù
+= “Đảm bảo việc kiểm tra, thi cử của SV” nằm trong nhóm quy trình ĐBCL đặc thù.
+A Thi cử không phải dịch vụ; ở đây là xây quy trình, không phải đánh giá.
+B Không có việc so trình độ với đơn vị khác.
+D Giám sát theo dõi chỉ số, không thiết lập quy trình công bằng.
+@44 3.3 | đầu vào APQN: đội ngũ, NH, ngân quỹ, CSVC
+= Đầu vào trong mô hình APQN: quản lý, chính sách, đội ngũ, người học, ngân quỹ, cơ sở vật chất.
+A Quá trình là CTĐT, nghiên cứu, dịch vụ cộng đồng.
+B Mức đạt sứ mạng là kết quả hướng tới.
+C Đầu ra là SV tốt nghiệp, sản phẩm khoa học, dịch vụ.
+@45 3.4 | thạc sĩ = AQF 9
+= Trong AQF, thạc sĩ (Master) là bậc 9.
+B Bậc 8 là Bachelor Honours, Graduate Certificate/Diploma.
+C Bậc 10 là tiến sĩ.
+D Bậc 7 là cử nhân.
+@46 3.4 | Threshold Standards
+= Mức chuẩn tối thiểu bắt buộc của Úc là Threshold Standards.
+B Constructive Alignment là sự tương thích giữa CĐR – dạy học – đánh giá.
+C Peer Review là đánh giá đồng cấp.
+D Zone of Trust là vùng tín nhiệm mà AQAF hướng tới.
+@47 3.5 | AQAF-IQA 1: CSGD chịu trách nhiệm chính
+= Nội dung đầu tiên: cơ sở giáo dục chịu trách nhiệm chính về chất lượng. Giao hết cho đoàn ngoài là trái trực tiếp.
+B Rà soát chương trình định kỳ là nội dung 8, không bị nhắc tới.
+C Nguồn lực là nội dung 7, không phải vấn đề của tình huống.
+D Tiếp cận thông tin là nội dung 10.
+@48 3.5 | AQAF-IQA 7: cung cấp đủ nguồn lực
+= Có hệ thống mà thiếu kinh phí, nhân sự là vi phạm nội dung 7 về đủ nguồn lực để xây dựng và duy trì hệ thống.
+A Công nhận lẫn nhau giữa các nước không nằm trong tình huống.
+B Không có thông tin nào về tuyển sinh.
+D Rà soát chương trình, bằng cấp là nội dung 8.
+@49 3.6 | nhu cầu BLQ → sứ mạng, mục tiêu = cấp chiến lược
+= Xác định nhu cầu bên liên quan và chuyển thành sứ mạng, mục tiêu là hoạch định ở cấp chiến lược.
+A Trường tự làm nên không phải đánh giá ngoài.
+C Cấp triển khai thực hiện chất lượng ở chương trình.
+D Cấp hệ thống là IQA: giám sát, đánh giá, cải tiến.
+@50 3.6 | giám sát – đánh giá – cải tiến = cấp hệ thống
+= IQA với giám sát, đánh giá, cải tiến áp dụng toàn trường là cấp hệ thống.
+B Cấp triển khai là ĐBCL cấp chương trình.
+C Cấp chiến lược đặt sứ mạng, mục tiêu, chính sách.
+D Khung trình độ quốc gia không phải một cấp của mô hình AUN-QA.
+@51 3.6 | khung NCKH: xuất bản, luận án, đạo đức, kinh phí
+= Khung ĐBCL nghiên cứu gồm chính sách, nhân lực, kinh phí, quy tắc đạo đức, số lượng xuất bản, luận án, giải thưởng.
+A Phòng học, bỏ học, tín chỉ nói về đào tạo.
+B Nhập học, học phí, điểm đầu vào nói về tuyển sinh.
+D Dịch vụ thư viện chỉ là hỗ trợ, không đo nghiên cứu.
+@52 3.6 | khung PVCĐ: chính sách – chương trình – tổ chức – nguồn lực – đầu ra
+= Khung slide 49: mục tiêu, quản lý dịch vụ, chính sách, chương trình dịch vụ, tổ chức, nguồn lực, trình độ nhân viên, đầu ra của dịch vụ.
+A Bậc văn bằng và chuẩn cơ quan kiểm định không đo phục vụ cộng đồng.
+C Học phần, đề thi, tuyển sinh thuộc đào tạo.
+D Công bố quốc tế, luận án thuộc nghiên cứu.
+@53 3.6 | BLQ ngoài: nhà SDLĐ, tổ chức nghề nghiệp, cựu NH
+= Nhà sử dụng lao động và cựu người học là bên ngoài và biết rõ năng lực làm việc sau tốt nghiệp.
+A Hội đồng khoa, bộ môn là bên trong.
+B Giảng viên và sinh viên đang học là bên trong.
+C Cán bộ quản lý, nhân viên là bên trong.
+@54 3.7 | v4.0 TC7 Facilities & Infrastructure
+= Thư viện, phòng thí nghiệm, hạ tầng CNTT thuộc tiêu chí 7 theo sơ đồ slide 53.
+A Tiêu chí 6 là dịch vụ hỗ trợ người học (tuyển sinh, tư vấn, hỗ trợ).
+C Tiêu chí 8 là đầu ra và kết quả.
+D Tiêu chí 5 là đội ngũ giảng viên.
+@55 3.5 | ISG cho cơ quan; AQAF cho khu vực
+= Hai mục tiêu, hai khung: ISG rà soát cơ quan kiểm định ở tầm quốc tế; AQAF kết nối hệ thống, công nhận trình độ trong ASEAN.
+A ESG phần 1 dành cho trường ở châu Âu.
+B AQF là khung trình độ riêng của Úc.
+D AUN-QA cấp CTĐT đánh giá chương trình, không đánh giá cơ quan kiểm định.
+@56 3.2 | ESG 2.6 Báo cáo + 3.3 Độc lập
+= Báo cáo thiếu minh bạch là vấn đề phần 2 (2.6); cơ quan thiếu độc lập là vấn đề phần 3 (3.3).
+A IQA của trường đã tốt nên không ưu tiên phần 1.
+B Bỏ qua báo cáo EQA là bỏ một nửa vấn đề; nguồn lực (3.5) không phải điều bị nghi.
+C Quản lý thông tin và phương pháp không trúng hai lỗi nêu ra.
+@57 3.3 | nhiều nguồn dữ liệu + cải tiến nối tiếp
+= Cần kết hợp giám sát, đánh giá CTĐT, rà soát quá trình rồi thực hiện “các việc tiếp theo”, thay vì chỉ nhìn một chỉ số.
+A Phản hồi nhà tuyển dụng thuộc giám sát, và không được dừng ở đó.
+B Tăng tuyển sinh không cải thiện chất lượng đầu ra.
+D Tốt nghiệp cao không bảo đảm hài lòng bên liên quan và đạt sứ mạng.
+@58 3.5 | tự chủ + giải trình + giám sát + công khai
+= Đơn giản hóa thủ tục vẫn phải giữ trách nhiệm, giám sát định kỳ và công khai, đúng các nội dung IQA của AQAF.
+A Cơ sở giáo dục phải chịu trách nhiệm chính về chất lượng.
+C Thiếu giám sát và cải tiến là trái nội dung 9.
+D Rà soát CTĐT định kỳ là nội dung 8, tự chủ không miễn trừ.
+@59 3.6 | liên kết 3 cấp chiến lược – hệ thống – triển khai
+= Chiến lược nghiên cứu (cấp chiến lược), giám sát (cấp hệ thống), giảng dạy (cấp triển khai) phải được nối với nhau.
+B Đổi sứ mạng mà không giám sát thì không biết kết quả.
+C Đánh giá CTĐT chỉ chạm cấp triển khai.
+D Đánh giá ngoài không thay được hệ thống IQA bên trong.
+@60 3.6 | follow-up; khép kín chu trình IQA
+= Mô hình IQA kết thúc bằng hoạt động tiếp theo (follow-up). Thiếu bước này thì chu trình chưa khép kín.
+A Lặp lại khảo sát không tạo ra cải tiến.
+B Đủ dữ liệu và báo cáo mới là một phần của chu trình.
+C Đánh giá ngoài không thay IQA.
+@61 3.6 | mỗi chức năng – bộ minh chứng riêng
+= Nghiên cứu và phục vụ cộng đồng có hai khung ĐBCL riêng (slide 48, 49), nên cần minh chứng riêng kèm phản hồi và đối sánh.
+A Cùng trường nhưng mục tiêu hai chức năng khác nhau.
+B Chỉ xét chi ngân sách là chỉ xét đầu vào.
+C Số SV tốt nghiệp là đầu ra của đào tạo.
+@62 3.6 | phối hợp IQA + ĐGN nội bộ + ĐGN độc lập
+= Mô hình phối hợp dùng cả ba nguồn để cải tiến liên tục, dưới sự chỉ đạo của lãnh đạo và văn hóa chất lượng.
+B Kết quả giống nhau không có nghĩa là hết chỗ cần cải tiến.
+C Loại dữ liệu IQA là bỏ mất nền tảng bên trong.
+D Chỉ nghe đơn vị tự đánh giá thì thiếu khách quan.
+@63 3.7 | tương thích CĐR – dạy học – đánh giá
+= Bài thi không đo được CĐR đã cam kết nên cần rà soát sự tương thích CĐR – dạy học – đánh giá rồi đo lại.
+A Thêm câu ghi nhớ vẫn không đo được năng lực ứng dụng.
+C Hạ CĐR cho vừa bài thi là làm ngược logic OBE.
+D Phòng học không phải nguyên nhân.
+@64 3.7 | OBE + PDCA: nhu cầu → CĐR → dạy học, đánh giá → đo → cải tiến
+= OBE bắt đầu từ nhu cầu và CĐR, sau đó chỉnh dạy học, đánh giá; PDCA yêu cầu đo kết quả rồi cải tiến tiếp.
+A Khảo sát lại mà không điều chỉnh là dừng ở Check.
+B Sửa giấy tờ không đổi được kỹ năng của sinh viên.
+C Hài lòng cao không bù được thiếu kỹ năng thực hành.

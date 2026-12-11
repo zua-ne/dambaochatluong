@@ -1,0 +1,320 @@
+@1 2.1 | Woodhouse 1999: đạt được – duy trì – giám sát – củng cố
+= Woodhouse (1999): ĐBCL là hệ thống, chính sách, thủ tục, quy trình, hành động và thái độ nhằm đạt được, duy trì, giám sát và củng cố chất lượng.
+A Xếp hạng và công nhận là hoạt động riêng, không phải mục đích trong định nghĩa này.
+C Đo lường, loại bỏ sản phẩm lỗi là cách làm của QC.
+D Xác nhận tại một thời điểm là đặc điểm của kiểm định.
+@2 2.1 | cơ chế pháp lý → giải trình + cải tiến
+= Bản chất thứ hai của ĐBCL: cơ chế pháp lý chú trọng trách nhiệm giải trình và cải tiến, không xếp hạng.
+A Bài giảng nói rõ ĐBCL không nhằm xếp hạng.
+B Công nhận là việc của kiểm định; phân loại gần với QC.
+C Thanh tra, xử phạt là quản lý nhà nước, không phải tinh thần của ĐBCL.
+@3 2.1 | 5 trụ cột (Wilger 1997) → văn hóa chất lượng
+= Năm thành phần (quy trình, giải trình, cải tiến liên tục, trách nhiệm rộng rãi, giao tiếp rõ ràng) cùng hướng tới mục tiêu cao nhất là văn hóa chất lượng.
+B Kiểm định là phương tiện, không phải mục tiêu cao nhất.
+C Trách nhiệm giải trình là một trong năm thành phần.
+D Quy trình cũng chỉ là một thành phần (“tập trung quy trình”).
+@4 2.2 | Accreditation = EQA chính thức + công nhận
+= Accreditation (kiểm định) là hình thức EQA chính thức, có quyết định công nhận mức đáp ứng tiêu chuẩn.
+A Continuous improvement là định hướng cải tiến, không phải hình thức đánh giá.
+C Self-assessment là tự đánh giá, thuộc IQA.
+D Benchmarking là đối sánh, không có quyết định công nhận.
+@5 2.1 | 8 tầng; Higher Education QA = tầng 7
+= Thứ tự 8 tầng: QC, QA, QM/TQM, CQI, OEM, EFQM, Higher Education QA (7), QA Frameworks (8).
+A Tầng 2 là QA nói chung.
+B Tầng 8 là các khung QA (INQAAHE, APQN, AUN-QA, Khung VN).
+D Tầng 6 là Excellence – EFQM.
+@6 2.1 | CQI + PDCA xuyên suốt
+= Trong mô hình tổng thể, CQI cùng PDCA là trục cải tiến chạy xuyên qua QC, QA, QM/TQM tới ĐBCL giáo dục đại học.
+A SPC, Six Sigma là công cụ ở tầng kiểm soát.
+C AUN-QA, ESG là khung tiêu chuẩn tham chiếu.
+D IQA, EQA là hai cấu phần của hệ thống ĐBCL, không phải cơ chế cải tiến xuyên suốt.
+@7 2.3 | 3P: Purpose – People – Process (Krooi 2024)
+= Mô hình 3P (Krooi 2024) tích hợp Purpose (mục đích) – People (con người) – Process (quá trình).
+A Chỉ đúng Purpose; Policy, Procedure không thuộc 3P.
+B Chỉ đúng People; Product, Performance không thuộc 3P.
+C Không có chữ nào trùng bộ ba của mô hình.
+@8 2.3 | 6 lớp; lớp 6 = giá trị & tác động
+= Sáu lớp: Chiến lược → Chính sách & quy định → Quy trình & cơ cấu → Dữ liệu & HTTT → Ra quyết định & cải tiến → Giá trị & tác động.
+A Dữ liệu và hệ thống thông tin là lớp 4.
+B Quy trình và cơ cấu là lớp 3.
+C Ra quyết định và cải tiến là lớp 5.
+@9 2.3 | QA chiến lược – chức năng – học thuật
+= Kiến trúc IQA liên kết ba cấp: QA Chiến lược, QA Chức năng, QA Học thuật.
+A Đó là các dạng ĐBCL theo chủ thể (IQA, EQA, kiểm định).
+C Cá nhân, tập thể gặp trong cấu trúc văn hóa chất lượng.
+D Đó là chuỗi phạm vi kiểm soát chất lượng.
+@10 2.3 | 7 bước: thiết kế → … → thiết kế mới
+= Bảy bước: Thiết kế hệ thống → Triển khai → Theo dõi & thu thập → Đánh giá → Điều chỉnh → Chuẩn hóa → Thiết kế mới.
+A Đánh giá là bước 4.
+B Chuẩn hóa là bước 6.
+C Triển khai là bước 2.
+@11 2.4 | Feedback → Outputs → Outcomes → Impacts
+= Bốn mức kết quả đi từ ngắn hạn đến dài hạn: Feedback (hài lòng) → Outputs (sản phẩm trực tiếp) → Outcomes (thay đổi, 1–5 năm) → Impacts (từ 5 năm).
+A Feedback phải đứng trước Outputs, và Outcomes trước Impacts.
+C Impacts là mức dài hạn nhất nên không thể đứng thứ hai.
+D Outputs (sản phẩm trực tiếp) phải có trước Outcomes (thay đổi thực tế).
+@12 2.4 | giám sát: tiến bộ NH, tốt nghiệp/thôi học, phản hồi, nghiên cứu
+= Nhóm công cụ giám sát gồm: tiến bộ người học, tỷ lệ tốt nghiệp/thôi học, phản hồi TTLĐ và cựu SV, hiệu quả nghiên cứu.
+A Quá trình đặc thù gồm ĐBCL đánh giá người học, đội ngũ, trang thiết bị, hỗ trợ người học.
+C Công cụ đánh giá gồm đánh giá người học, học phần và CTĐT, NCKH, dịch vụ.
+D Công cụ đặc thù gồm SWOT, kiểm toán/đồng cấp, HTTT, sổ tay chất lượng.
+@13 2.4 | công cụ đặc thù: SWOT, đồng cấp, HTTT, sổ tay
+= SWOT nằm trong nhóm công cụ ĐBCL đặc thù, cùng kiểm toán/đánh giá đồng cấp, hệ thống thông tin, sổ tay chất lượng.
+A Công cụ đánh giá xét người học, học phần/CTĐT, NCKH, dịch vụ.
+B Công cụ giám sát theo dõi các chỉ số như tốt nghiệp, thôi học.
+D Quá trình đặc thù là việc bảo đảm từng mảng (đội ngũ, thiết bị…), không phải kỹ thuật phân tích.
+@14 2.5 | Toolkit V1.3; trung tâm = cam kết lãnh đạo
+= Sơ đồ Toolkit đặt “Cam kết của lãnh đạo” ở giữa, các trụ cột bao quanh.
+B Đo lường kết quả hoạt động là một trụ cột bao quanh.
+C Kiểm soát nguồn lực là một trụ cột bao quanh.
+D Quản lý CTĐT cũng là một trụ cột bao quanh.
+@15 2.5 | 8 bước triển khai; cuối = chuẩn hóa & nhân rộng
+= Tám bước: Chính sách → Xây dựng khung hướng dẫn → Triển khai → Theo dõi → Đánh giá → Điều chỉnh → Đổi mới sáng tạo → Chuẩn hóa & nhân rộng.
+B Đánh giá kết quả là bước 5.
+C Đổi mới sáng tạo là bước 7, ngay trước bước cuối.
+D Điều chỉnh và cải tiến là bước 6.
+@16 2.6 | tuyển chọn – đào tạo – bồi dưỡng – năng lực lãnh đạo
+= Bốn trụ cột đội ngũ QA: tuyển chọn phù hợp, đào tạo bài bản, bồi dưỡng chuyên môn, phát triển năng lực lãnh đạo.
+A Giám sát, chuẩn hóa, kiểm toán là hoạt động chất lượng, không phải trụ cột phát triển con người.
+B Kiểm định, xếp hạng không phải cách xây dựng đội ngũ.
+C Công nhận, đối sánh không thuộc bốn trụ cột này.
+@17 2.7 | EUA 2006; tâm lý + cấu trúc
+= EUA (2006): yếu tố văn hóa/tâm lý (giá trị, niềm tin, cam kết chung) và yếu tố cấu trúc/quản lý (quy trình xác định).
+A Giám sát và kiểm định là hoạt động, không phải yếu tố của văn hóa.
+B Chiến lược và học thuật là hai cấp của QA trong kiến trúc IQA.
+C Đầu vào, đầu ra là phạm vi kiểm soát chất lượng.
+@18 2.7 | 5 đặc điểm: lãnh đạo, hệ thống, gắn kết, thấu hiểu, tự giác
+= Năm đặc điểm của văn hóa chất lượng: Lãnh đạo – Hệ thống – Gắn kết – Thấu hiểu – Tự giác.
+A Thay “hệ thống” bằng “đối sánh” là sai.
+B Thay “thấu hiểu” bằng “xếp hạng” là sai.
+D Thay “gắn kết” bằng “kiểm định” là sai.
+@19 2.2 | ĐBCL liên tục ≠ kiểm định xác nhận
+= ĐBCL là quá trình liên tục và là điều kiện cần của kiểm định; kiểm định chỉ xác nhận chính thức mức đạt chuẩn.
+A Cả hai đều xem xét nhiều mặt, không chia theo đầu vào/đầu ra.
+B ĐBCL gồm cả bên trong (IQA) và bên ngoài (EQA).
+C ĐBCL cũng cần tiêu chí tốt và quy trình nhất quán.
+@20 2.2 | IQA ⇄ EQA: minh chứng và phản hồi
+= IQA cung cấp minh chứng, báo cáo tự đánh giá cho EQA; EQA đưa phản hồi độc lập giúp IQA cải tiến.
+A IQA là nền tảng, luôn cần dù có EQA hay không.
+C Tự đánh giá là bước nền, đánh giá ngoài không thay được.
+D Dùng chung dữ liệu không bỏ được yêu cầu độc lập, khách quan.
+@21 2.1 | trách nhiệm rộng rãi = mọi người; giải trình = rõ ai chịu trách nhiệm
+= Trách nhiệm rộng rãi: mọi người đều có vai trò. Trách nhiệm giải trình: trách nhiệm được xác định rõ ở nhiều cấp.
+B Đảo nội dung hai khái niệm.
+C Trách nhiệm rộng rãi thuộc mọi người, không riêng lãnh đạo.
+D Không khái niệm nào khoán chất lượng cho phòng QA.
+@22 2.3 | 3P liên kết mục đích – con người – quá trình
+= 3P không chỉ nhìn thủ tục mà nối mục đích, con người và quá trình trong một hệ thống hướng cải tiến liên tục.
+A Kiểm định không phải mục đích duy nhất của IQA.
+B 3P gắn mục tiêu với thực hiện, không tách rời.
+D 3P không bỏ chính sách, cũng không quy về đánh giá cá nhân.
+@23 2.3 | 6 lớp = logic; 8 thành phần = cấu phần vận hành
+= Sáu lớp trả lời “đi từ chiến lược đến tác động thế nào”; tám thành phần trả lời “hệ thống gồm những gì để vận hành”.
+B Cả hai mô tả hệ thống IQA, không phải tiêu chuẩn kiểm định hay tiêu chí xếp hạng.
+C Sáu lớp bắt đầu từ chiến lược, không chỉ đo kết quả.
+D Cả hai đều thuộc IQA.
+@24 2.3 | linh hoạt = thích ứng, vẫn giữ mục tiêu
+= Linh hoạt là khả năng thích ứng với thay đổi, bối cảnh trong khi vẫn giữ mục tiêu chất lượng.
+A Trách nhiệm giải trình vẫn phải giữ; “minh bạch” cũng là một đặc tính của IQA.
+C Đổi mục tiêu cho vừa kết quả là né tránh cải tiến.
+D Bỏ chuẩn chung làm mất tính đồng bộ, liên kết.
+@25 2.3 | chuẩn hóa = duy trì giải pháp hiệu quả
+= Chuẩn hóa đưa giải pháp đã có hiệu quả vào quy trình ổn định để giữ kết quả, rồi làm nền cho thiết kế mới.
+A Đánh giá vẫn cần ở vòng sau, chuẩn hóa không thay thế.
+B Chu trình lặp lại nên đo lường vẫn tiếp tục.
+C Công nhận đạt chuẩn là quyết định của tổ chức kiểm định.
+@26 2.4 | Outputs = sản phẩm trực tiếp; Outcomes = thay đổi thực tế
+= Outputs là sản phẩm trực tiếp (tỷ lệ tốt nghiệp, mức đạt CĐR); Outcomes là thay đổi, tiến bộ thực tế (việc làm, năng lực, 1–5 năm).
+A Tác động dài hạn là Impacts.
+B Khác nhau ở bản chất kết quả và thời gian, không chỉ ở đối tượng khảo sát.
+C Cảm nhận là Feedback.
+@27 2.4 | đánh giá học phần ≠ giám sát tiến bộ
+= Theo mô hình AUN-QA, đánh giá học phần và CTĐT thuộc công cụ đánh giá; theo dõi tiến bộ người học thuộc công cụ giám sát.
+A Quá trình đặc thù là ĐBCL đội ngũ, thiết bị, hỗ trợ, đánh giá người học.
+B Cả hai là công cụ nội bộ của IQA.
+D Đảo nhóm của hai hoạt động.
+@28 2.5 | Toolkit = công cụ quản trị, không phải kiểm định
+= Bài giảng nhấn mạnh Toolkit không phải công cụ kiểm định mà là công cụ quản trị, giúp phát triển IQA liên tục.
+A Cấp chứng nhận là việc của tổ chức kiểm định/đánh giá ngoài.
+B Điểm chuẩn đánh giá nằm trong bộ tiêu chuẩn, không phải Toolkit.
+C Toolkit không dùng để xếp hạng trường.
+@29 2.5 | tập trung = thống nhất; phân quyền = linh hoạt
+= Tập trung ở cấp trường để thống nhất, kiểm soát; phân quyền cho khoa, bộ môn để linh hoạt, đổi mới: đó là triển khai cân bằng.
+A Vẫn cần quy trình chung, sáng kiến cá nhân không thay thế được.
+B Trao quyền càng cần giám sát kết quả.
+D Mục tiêu đơn vị phải gắn với mục tiêu của trường.
+@30 2.6 | đội ngũ QA = chuyên trách + GV + NV + đơn vị liên quan
+= Đội ngũ QA gồm chuyên trách, giảng viên, nhân viên hỗ trợ, đơn vị liên quan; chất lượng sinh ra từ hoạt động của tất cả.
+A Đào tạo không thay được chính sách và cơ chế.
+B Chuyên viên QA còn vận hành IQA hằng ngày.
+C Mỗi người có vai trò khác nhau, không cùng làm một việc.
+@31 2.6 | 7 bước dữ liệu: thu thập → làm sạch → phân tích → … → hành động
+= Dữ liệu thô phải qua làm sạch, tổng hợp, phân tích, trực quan hóa, phát hiện vấn đề rồi mới đến ra quyết định.
+A Xếp hạng chỉ là một nguồn dữ liệu đối sánh.
+C Dữ liệu phục vụ quản trị hằng ngày, không riêng kiểm định.
+D Dashboard chỉ là cách trình bày; minh chứng có nhiều dạng.
+@32 2.7 | giá trị → tự giác; cấu trúc → phối hợp
+= Giá trị, niềm tin tạo động lực tự giác; cơ cấu, quy trình phối hợp nỗ lực cá nhân. Thiếu một bên, văn hóa không bền.
+A Hai yếu tố không tương ứng với kiểm định hay xếp hạng.
+B Cả sinh viên, giảng viên, lãnh đạo đều cần cả hai yếu tố.
+C Quy định chặt mà thiếu giá trị thì chỉ làm khi bị kiểm tra.
+@33 2.7 | khung chung → chuyển tiếp, trao đổi học thuật
+= Áp dụng chung một khung ĐBCL giúp các trường gần nhau hơn, sinh viên chuyển tiếp và trao đổi học thuật thuận lợi.
+A Bỏ chuẩn chung sẽ làm khó công nhận lẫn nhau.
+C Hội nhập cần tăng hợp tác, không giảm.
+D Số lượng quy trình nội bộ không tạo ra sự công nhận giữa các trường.
+@34 2.7 | thấu hiểu = biết; tự giác = chủ động làm
+= Thấu hiểu là nắm được yêu cầu chất lượng; tự giác là chủ động hành động theo yêu cầu đó, không cần nhắc.
+B Đảo ngược hai khái niệm.
+C Cả hai cần có ở mọi thành viên.
+D Chúng là đặc điểm của văn hóa, không chỉ xuất hiện nhờ kiểm định.
+@35 2.2 | tự rà soát trong khoa = IQA
+= Khoa tự rà soát và điều chỉnh thường xuyên là đảm bảo chất lượng bên trong.
+B EQA phải do bên ngoài thực hiện.
+C Accreditation phải có quyết định công nhận.
+D Khung quốc gia là căn cứ pháp lý, không phải hoạt động tự rà soát.
+@36 2.2 | chuyên gia độc lập + không công nhận = EQA
+= Chủ thể bên ngoài, độc lập, chỉ đưa khuyến nghị: đây là EQA nói chung.
+B IQA do chính nhà trường thực hiện.
+C Thiếu quyết định công nhận nên chưa phải Accreditation.
+D QA học thuật nội bộ là hoạt động trong trường.
+@37 2.2 | quyết định công nhận = Accreditation
+= Dấu hiệu quyết định là “tổ chức có thẩm quyền ra quyết định công nhận”, tức kiểm định.
+A Internal audit là kiểm toán nội bộ, thuộc IQA.
+C Self-assessment do trường tự làm.
+D Benchmarking là đối sánh để học hỏi, không công nhận.
+@38 2.1 | không rõ ai chịu trách nhiệm → giải trình
+= Không biết ai chịu trách nhiệm là thiếu trách nhiệm giải trình (trách nhiệm rõ ràng ở nhiều cấp).
+B Quy trình nói về cách làm, không trực tiếp chỉ ra người chịu trách nhiệm.
+C Giao tiếp giúp truyền thông tin, nhưng ở đây trách nhiệm chưa được xác định.
+D Muốn cải tiến thì trước hết phải có người chịu trách nhiệm.
+@39 2.1 | không được thông tin → giao tiếp rõ ràng
+= Người thực hiện không được báo về thay đổi chuẩn là lỗi giao tiếp.
+A Quy trình có thể vẫn đúng, chỉ là chưa được truyền đạt.
+B Cải tiến là bước sau khi mọi người nắm được chuẩn.
+D Tham gia rộng rãi cần thông tin trước đã.
+@40 2.3 | chưa được đào tạo → People
+= Mục tiêu (Purpose) rõ, quy trình (Process) đủ, người làm chưa được đào tạo nên yếu ở People.
+A Cả hai chiều này đều đã có theo tình huống.
+B Quy trình đã đầy đủ.
+D Mục tiêu đã rõ.
+@41 2.3 | lớp 1 chiến lược → lớp 2 chính sách & quy định
+= Sau lớp chiến lược là lớp 2 “Chính sách và quy định”, đúng phần đang thiếu.
+A Ra quyết định và cải tiến là lớp 5.
+B Giá trị và tác động là lớp 6.
+C Dữ liệu và HTTT là lớp 4.
+@42 2.3 | chồng chéo, không rõ đầu mối → cơ cấu tổ chức
+= Chồng chéo nhiệm vụ và thiếu đầu mối là vấn đề phân công trong cơ cấu tổ chức.
+B Cải tiến liên tục là kết quả của hệ thống vận hành tốt, không sửa trực tiếp sự chồng chéo.
+C Tình huống không nói về thiếu dữ liệu.
+D Phần mềm không xác định ai là đầu mối.
+@43 2.3 | dữ liệu phân tán → công nghệ & công cụ
+= Trách nhiệm đã rõ, vấn đề là lưu phân tán và khó truy xuất nên cần công nghệ, công cụ kết nối dữ liệu.
+A Đầu mối đã rõ nên không phải lỗi cơ cấu.
+B Thêm chính sách không làm dữ liệu kết nối được.
+D Tình huống không cho thấy thiếu năng lực con người.
+@44 2.3 | bước 2 triển khai → bước 3 theo dõi & thu thập
+= Vừa triển khai (bước 2) thì bước kế tiếp là theo dõi và thu thập thông tin (bước 3).
+A Điều chỉnh là bước 5, cần có đánh giá trước.
+B Chuẩn hóa là bước 6.
+D Thiết kế mới là bước 7, mở vòng tiếp theo.
+@45 2.4 | hài lòng = Feedback
+= Mức hài lòng thu qua khảo sát, ngắn hạn, là Feedback.
+A Outputs là sản phẩm trực tiếp như tỷ lệ tốt nghiệp.
+B Outcomes là thay đổi thực tế như việc làm, năng lực.
+D Impacts là tác động dài hạn tới cộng đồng, uy tín.
+@46 2.4 | việc làm, năng lực sau tốt nghiệp = Outcomes
+= Việc làm và năng lực nghề nghiệp thực tế sau tốt nghiệp là Outcomes (1–5 năm).
+B Impacts là tác động rộng, từ 5 năm, tới cộng đồng, xã hội.
+C Outputs dừng ở kết quả trực tiếp như tỷ lệ tốt nghiệp, đạt CĐR.
+D Dù thu bằng khảo sát, nội dung đo là kết quả nghề nghiệp, không phải cảm nhận hài lòng.
+@47 2.4 | tác động cộng đồng nhiều năm = Impacts
+= Cải thiện năng lực giáo dục của địa phương trong nhiều năm là tác động xã hội dài hạn (Impacts).
+B Outputs là sản phẩm trực tiếp của trường.
+C Outcomes xét thay đổi ở người học, chương trình trong 1–5 năm.
+D Feedback là phản hồi, mức hài lòng.
+@48 2.4 | đánh giá dịch vụ = công cụ đánh giá
+= Nhóm công cụ đánh giá gồm đánh giá người học, học phần/CTĐT, NCKH và dịch vụ.
+B “ĐBCL hỗ trợ người học” là quá trình đặc thù; còn câu hỏi xét hoạt động đánh giá dịch vụ.
+C Công cụ đặc thù là SWOT, đồng cấp, HTTT, sổ tay.
+D Giám sát theo dõi chỉ số như thôi học, tốt nghiệp.
+@49 2.5 | cam kết lãnh đạo: tích hợp chiến lược, phân bổ nguồn lực
+= Đưa chất lượng vào chiến lược và ngân sách là biểu hiện cam kết của lãnh đạo.
+A Đánh giá ngoài do bên ngoài thực hiện.
+B Tình huống nói về chiến lược và nguồn lực, không về kết quả học tập.
+C Không có việc so sánh hay xếp hạng.
+@50 2.5 | chuẩn chung + cách làm riêng = cân bằng
+= Giữ chuẩn chung (tập trung) nhưng khoa tự chọn cách làm (phân quyền) là triển khai cân bằng.
+B Tập trung tuyệt đối sẽ ấn định luôn cách khảo sát.
+C Phân quyền hoàn toàn sẽ không có chuẩn chung.
+D Không có hoạt động đánh giá đồng cấp trong tình huống.
+@51 2.6 | làm sạch & tổng hợp = bước 2
+= Bản ghi trùng, mã không thống nhất phải được làm sạch và tổng hợp trước khi phân tích.
+A Trực quan hóa là bước sau phân tích.
+B Khuyến nghị dựa trên dữ liệu bẩn sẽ sai lệch.
+D Ra quyết định là bước 6.
+@52 2.7 | bỏ thủ tục hình thức → hiệu quả công việc
+= Vai trò 1: tập trung cải tiến quy trình, loại bỏ thủ tục hình thức gây lãng phí thời gian và sức lao động.
+A Công nhận đạt chuẩn không phải vai trò được nêu của văn hóa chất lượng.
+B Lợi thế cạnh tranh nói về sự phát triển bền vững của trường trước thay đổi xã hội.
+D Hội nhập gắn với khung chung, trao đổi học thuật.
+@53 2.7 | tự phát hiện, tự sửa = tự giác
+= Chủ động sửa sai không chờ nhắc là tự giác.
+A Thấu hiểu mới dừng ở hiểu yêu cầu.
+C Hệ thống nói về quy trình, cơ chế.
+D Lãnh đạo nói về vai trò dẫn dắt của người đứng đầu.
+@54 2.7 | diễn đàn góp ý = phản hồi & đối thoại
+= Diễn đàn để góp ý và nhận phản hồi là công cụ “phản hồi và đối thoại”.
+A Đo lường và cải tiến gắn với chỉ số, theo dõi kết quả.
+C Phát triển năng lực gắn với đào tạo, bồi dưỡng.
+D Công nhận và khen thưởng gắn với vinh danh.
+@55 2.2 | sau kiểm định vẫn phải duy trì IQA
+= ĐBCL là quá trình liên tục; khuyến nghị của EQA là đầu vào để IQA cải tiến và theo dõi hiệu quả.
+A Giữ hồ sơ không giúp chất lượng được cải tiến.
+C Trách nhiệm chất lượng thuộc nhà trường, đoàn ngoài chỉ đánh giá.
+D Kiểm định định kỳ không thay được hoạt động nội bộ hằng ngày.
+@56 2.3 | 3P; làm rõ mục tiêu, vai trò, cách dùng dữ liệu
+= Vấn đề nằm ở Purpose và People: mục tiêu, vai trò chưa tới các khoa. Cần liên kết 3P và làm rõ trách nhiệm, cách dùng dữ liệu.
+A Tập trung về phòng QA khiến các khoa càng đứng ngoài.
+B Dashboard đã hiện đại, thêm phần mềm không giải quyết gốc.
+D Thêm biểu mẫu mà giữ phân công cũ chỉ tăng việc hình thức.
+@57 2.4 | Feedback tăng ≠ Outputs/Outcomes tăng
+= Hài lòng là Feedback, hoàn thành học phần là Outputs. Mới cải thiện mức đầu tiên nên cần phân tích và điều chỉnh tiếp.
+A Feedback vẫn có giá trị, không nên bỏ.
+C Feedback đã cải thiện nên không thể nói thất bại hoàn toàn.
+D Chưa có bằng chứng nào về tác động xã hội (Impacts).
+@58 2.4 | giám sát + đánh giá + quá trình đặc thù + theo dõi lại
+= Cấu trúc IQA cần phối hợp: giám sát (thôi học, phản hồi cựu SV), đánh giá CTĐT và dịch vụ, cải tiến hỗ trợ người học rồi theo dõi tiếp.
+A Sửa sổ tay mà không đổi hoạt động thì không có tác dụng.
+B Khảo sát hài lòng không đủ để tìm nguyên nhân.
+D Đánh giá đồng cấp không thay được việc theo dõi chỉ số thôi học.
+@59 2.5 | khung chung cứng, cách làm mềm
+= Giữ mục tiêu, chuẩn và giải trình chung; trao quyền cách triển khai rồi giám sát kết quả: cân bằng tập trung và phân quyền.
+A Quy trình duy nhất chính là điều các khoa đang phản ánh quá cứng.
+C Bỏ chuẩn và báo cáo chung thì trường mất kiểm soát.
+D Phòng QA làm thay khiến khoa mất vai trò chủ thể.
+@60 2.5 | đánh giá → điều chỉnh → chuẩn hóa → nhân rộng
+= Theo chu trình 8 bước, phải đánh giá minh chứng, điều chỉnh rồi mới chuẩn hóa và nhân rộng, kèm giám sát.
+B Giữ vĩnh viễn tại một khoa làm mất cơ hội cải tiến toàn trường.
+C Kết quả ban đầu chưa chứng minh phù hợp ngành khác.
+D Ban hành mà không đánh giá là bỏ khâu theo dõi, giám sát.
+@61 2.6 | cùng định nghĩa mới so sánh được
+= Cách tính khác nhau nên số liệu chưa so sánh được; phải chuẩn hóa định nghĩa, làm sạch dữ liệu rồi mới phân tích.
+A Kết luận vội từ dữ liệu không tương đương.
+B Số liệu của khoa B không tự nhiên là chuẩn cho khoa A.
+C Chỉ số vẫn có ích nếu chuẩn hóa cách tính.
+@62 2.6 | tính đại diện; kết hợp nhiều nguồn
+= Tỷ lệ phản hồi thấp khiến kết quả thiếu đại diện; cần kiểm tra dữ liệu và đối chiếu nguồn khác trước khi quyết định.
+A Điểm cao từ mẫu ít người có thể lệch.
+B Chỉ dựa ngân sách là bỏ qua bằng chứng về nhu cầu người học.
+D Ít phản hồi không chứng minh dịch vụ tốt.
+@63 2.7 | có cấu trúc, thiếu giá trị/tâm lý
+= Quy định, hồ sơ đầy đủ là yếu tố cấu trúc; chỉ làm khi bị kiểm tra cho thấy yếu tố giá trị/tâm lý (cam kết, tự giác) chưa trưởng thành.
+A Đánh giá ngoài không tạo ra hành vi tự giác.
+B Ngược với thực tế: tiêu chuẩn đã có, tâm lý mới yếu.
+C Quy trình đầy đủ chưa phải là văn hóa.
+@64 2.7 | cam kết + tích hợp + trao quyền + phản hồi + cải tiến
+= Phương án này có đủ lãnh đạo, nguồn lực, sự tham gia, phản hồi và cải tiến liên tục, đúng cách xây dựng văn hóa chất lượng.
+B Một khóa đào tạo không đổi được hệ thống vận hành.
+C Tăng thanh tra và dồn việc cho phòng QA làm nặng thêm kiểu đối phó.
+D Chứng nhận và truyền thông chỉ là bề nổi.

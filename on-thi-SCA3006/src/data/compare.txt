@@ -1,0 +1,174 @@
+@ qc-qa-tqm | 1 | QC – QA – TQM | 1.2, 1.5 | C1 S17, S19, S32–36
+d Ba mô hình quản lý chất lượng, đi từ phát hiện lỗi tới cải tiến toàn tổ chức.
+| Tiêu chí | QC | QA | TQM
+| Khái niệm | Kiểm soát chất lượng | Đảm bảo chất lượng | Quản lý chất lượng tổng thể
+| Từ khóa | **Phát hiện** | **Phòng ngừa** | **Cải tiến liên tục**
+| Thời điểm | Kiểm soát trong và sau khi có kết quả, xử lý sai lệch | **Trước và trong** khi thực hiện | Liên tục, mọi hoạt động
+| Trọng tâm | Sản phẩm, quá trình | Hệ thống, niềm tin | Toàn tổ chức và văn hóa
+| Con người | Chủ yếu người kiểm soát | Người thực hiện và người đánh giá | **Mọi người** là chủ thể
+| Công cụ | Inspection, SPC | Audit, CAPA, standards | Kaizen, QCC, dữ liệu, PDCA
+s Đều nhằm nâng chất lượng và cần dữ liệu, chuẩn để đối chiếu; QC nằm trong QA, QA nằm trong quản lý chất lượng.
+t “Phát hiện” → QC; “trước và trong” → QA; “toàn tổ chức” → TQM. QC không phải chỉ là kiểm tra đơn thuần.
+v Kỳ thi: soát lỗi đề sau khi in → QC; quy trình ra đề hai vòng → QA; cả trường định kỳ cải tiến khảo thí → TQM.
+@ iqa-eqa-kd | 2 | IQA – EQA – Kiểm định | 2.2, 4.1 | C2 S6–8; C4 S6–7
+d Ba khái niệm dễ lẫn nhất của Chương 2. Phân biệt bằng hai câu hỏi: ai làm, và có công nhận không.
+| Tiêu chí | IQA | EQA | Kiểm định
+| Chủ thể | Nhà trường | Bên ngoài, độc lập | Tổ chức kiểm định có thẩm quyền
+| Tính chất | Nội bộ, **liên tục** | Khách quan, **định kỳ** | EQA chính thức, theo **chu kỳ**
+| Mục đích | Cải tiến từ bên trong | Niềm tin, trách nhiệm giải trình | **Công nhận** mức đạt chuẩn
+| Công cụ | TĐG, khảo sát, chỉ số, CQI | ĐGN, audit, peer review | Self-study → review → decision → follow-up
+| Kết quả | Kế hoạch cải tiến | Nhận xét, khuyến nghị | Quyết định, giấy chứng nhận
+s Đều dựa trên tiêu chuẩn và minh chứng, cùng phục vụ cải tiến và giải trình.
+t Có đoàn ngoài nhưng **không có quyết định công nhận** → EQA, không phải kiểm định.
+v Khoa tự khảo sát sinh viên → IQA; đoàn chuyên gia đến góp ý → EQA; trung tâm kiểm định cấp chứng nhận → kiểm định.
+@ pdca-pdsa | 1 | PDCA – PDSA | 1.6, 5.1 | C1 S43, S57–58; C5 S5
+d Hai biến thể của cùng một chu trình cải tiến gắn với Deming.
+| Tiêu chí | PDCA | PDSA
+| Bốn bước | Plan – Do – **Check** – Act | Plan – Do – **Study** – Act
+| Bước thứ ba | Kiểm tra, so với mục tiêu | Nghiên cứu, **học hỏi** từ kết quả
+| Dùng khi | Kiểm soát, duy trì và cải tiến quy trình | Thử nghiệm thay đổi để rút kinh nghiệm
+s Đều lặp lại, đều là cơ chế vận hành CQI, bắt đầu bằng kế hoạch, kết thúc bằng điều chỉnh.
+t CQI là **định hướng**, PDCA/PDSA là **chu trình**. Đang thí điểm là Do, chưa phải Check.
+v Thí điểm rubric mới ở hai lớp: Do; so điểm với mục tiêu: Check; phân tích vì sao lớp A tốt hơn để học hỏi: Study.
+@ spc-sixsigma-lean | 1 | SPC – Six Sigma – Lean | 1.4 | C1 S25, S48, S55, S57
+d Ba công cụ, phương pháp khác nhau về vấn đề cần giải quyết.
+| Tiêu chí | SPC | Six Sigma | Lean
+| Vấn đề | Quá trình **biến động** | **Lỗi** lặp lại, biến thiên | **Lãng phí**, chờ đợi
+| Cách làm | Biểu đồ kiểm soát, theo dõi thống kê | Dự án **DMAIC** | Value stream, Kaizen, JIT, Jidoka, 5S
+| Mục tiêu | Giữ ổn định | Giảm lỗi | Tinh gọn dòng giá trị
+| Từ khóa | ổn định, giới hạn | DMAIC, dự án, biến thiên | lãng phí, thao tác thừa
+s Đều dựa trên dữ liệu và hướng vào quá trình.
+t SPC **cảnh báo** bất thường; muốn giải quyết tận gốc theo dự án thì dùng Six Sigma.
+v Thời gian trả kết quả phúc khảo: dao động theo tuần → SPC; sai điểm lặp lại → Six Sigma; hồ sơ phải ký năm chữ ký → Lean.
+@ feedback-impacts | 2 | Feedback – Outputs – Outcomes – Impacts | 2.4 | C2 S17
+d Bốn mức kết quả của hệ thống IQA, xếp theo độ sâu và thời gian.
+| Tiêu chí | Feedback | Outputs | Outcomes | Impacts
+| Bản chất | Phản hồi, hài lòng | Sản phẩm **trực tiếp** | **Thay đổi**, tiến bộ | **Tác động** rộng
+| Thời gian | Ngắn hạn, hằng kỳ | Ngắn – trung hạn | 1–5 năm | Từ 5 năm
+| Ví dụ | Khảo sát, focus group | Tỷ lệ tốt nghiệp, bỏ học, đạt CĐR | Việc làm, năng lực, công bố | Uy tín, xếp hạng, đóng góp cộng đồng
+s Cùng là bằng chứng về hiệu quả IQA, mức sau thường cần thời gian dài hơn mức trước.
+t Nhìn **nội dung** đo, không nhìn cách thu thập: khảo sát để biết việc làm vẫn là Outcomes.
+v Sinh viên khen môn học → Feedback; 92% tốt nghiệp đúng hạn → Outputs; có việc đúng ngành sau 1 năm → Outcomes; tỉnh đổi cách dạy nhờ cựu sinh viên → Impacts.
+@ mang-luoi | 3 | INQAAHE – ENQA – APQN – AUN-QA | 3.1, 3.2, 3.3, 3.5 | C3 S6–10, S13–17, S20–24, S31–36
+d Bốn mạng lưới khác nhau trước hết ở phạm vi địa lý và đối tượng.
+| Tiêu chí | INQAAHE | ENQA | APQN | AUN-QA
+| Phạm vi | **Toàn cầu** | **Châu Âu** | **Châu Á – Thái Bình Dương** | **ASEAN**
+| Mốc | 1991 | Tiêu chí IQA 2005; ESG 2015 | 2003; nguyên tắc 2008 | 1998
+| Thành phần | Cơ quan ĐBCL | Cơ quan ĐBCL châu Âu | Tổ chức ĐBCL khu vực | Các **trường đại học**
+| Khung tiêu biểu | ISG (18 chuẩn mực), GGP | ESG 10–7–7 | 7 nguyên tắc IQA | Tiêu chuẩn cấp trường, cấp CTĐT
+| Trọng tâm | Rà soát cơ quan ĐBCL | Chuẩn chung châu Âu | Hợp tác, chia sẻ, năng lực | Đánh giá trường, chương trình
+s Đều thúc đẩy ĐBCL, chuẩn tham chiếu và công nhận lẫn nhau.
+t Muốn **đánh giá chính cơ quan ĐBCL** → INQAAHE; muốn **đánh giá chương trình** → AUN-QA.
+v Trung tâm kiểm định Việt Nam muốn được rà soát theo chuẩn quốc tế → ISG của INQAAHE.
+@ aqan-aqaf-aqf | 3 | AQAN – AQAF – AQF | 3.4, 3.5 | C3 S26, S32, S37–38
+d Ba từ viết tắt chỉ khác nhau một chữ cái.
+| Tiêu chí | AQAN | AQAF | AQF
+| Bản chất | **Mạng lưới** (Network) | **Khung ĐBCL** (Framework) | **Khung trình độ** (Qualifications Framework)
+| Khu vực | ASEAN | ASEAN | **Úc**
+| Nội dung | Kết nối các cơ quan ĐBCL | 4 trụ: EQAA, EQA, IQA, NQF | 10 bậc: cử nhân 7, thạc sĩ 9, tiến sĩ 10
+| Mốc | 08/7/2008, Tuyên bố Kuala Lumpur | 2013 | –
+s AQAN xây dựng AQAF; AQAF có trụ cột NQF, còn AQF là một ví dụ về khung trình độ quốc gia.
+t Không có chữ “A” thứ hai (AQF) là **Úc**. Chữ cuối N = Network, F = Framework.
+v “Bậc 9 là thạc sĩ” → AQF; “vùng tín nhiệm chung” → AQAF; “các cơ quan ĐBCL họp mặt” → AQAN.
+@ esg | 3 | ENQA 2005 và ESG 2015 | 3.2 | C3 S13–17
+d Hai mốc của khung châu Âu hay bị lẫn số lượng.
+| Tiêu chí | ENQA (2005) | ESG (2015)
+| Phạm vi nêu trong bài | Tiêu chí IQA | IQA, EQA và cơ quan ĐBCL
+| Số lượng | **7** tiêu chí | **10 – 7 – 7** (3 phần)
+| Nội dung IQA | Chính sách; phê duyệt CTĐT; đánh giá SV; giảng viên; tài nguyên; HTTT; công bố thông tin | 1.1–1.10, thêm: thiết kế CTĐT tách riêng, **người học là trung tâm**, tuyển sinh – công nhận, ĐBCL bên ngoài theo chu kỳ
+| Mã hay hỏi | – | 1.7 quản lý thông tin; 1.8 công khai; 1.9 rà soát CTĐT; 2.7 kháng cáo; 3.3 độc lập
+s Cùng dành cho khu vực GDĐH châu Âu, cùng coi IQA là nền tảng.
+t Hỏi “7 tiêu chí IQA” → ENQA 2005; “10 tiêu chuẩn bên trong” → ESG 2015.
+v Trường không công bố thông tin cập nhật cho xã hội → ESG 1.8.
+@ aunqa-bo | 3 | Các bộ tiêu chuẩn AUN-QA | 3.6, 3.7 | C3 S40, S44, S53
+d AUN-QA có bộ cho cơ sở giáo dục và bộ cho chương trình đào tạo.
+| Tiêu chí | CSGD v2.0 | CSGD v3.0 | CTĐT v4.0
+| Đối tượng | Toàn trường | Toàn trường | **Chương trình**
+| Số lượng | **25** tiêu chuẩn | **15** tiêu chuẩn | **8** tiêu chí
+| Cấu trúc | 8 chiến lược; 4 hệ thống; 9 chức năng; 4 kết quả | 5 quản lý; 3 chức năng; 3 hệ thống; 4 kết quả | CĐR, cấu trúc, dạy học, đánh giá, đội ngũ, hỗ trợ, CSVC, đầu ra
+| Trọng tâm | Hệ thống IQA | Hệ thống IQA tinh gọn | **OBE, PDCA**
+| Tương ứng ở VN | TT 12/2017 (25 tiêu chuẩn) | TT 20/2026 (15 tiêu chuẩn) | TT 04/2025 (8 tiêu chuẩn)
+s Cùng dựa trên PDCA, cùng hướng tới cải tiến và nhu cầu các bên liên quan.
+t Số tiêu chí CTĐT v4.0 tính theo **slide 53**: 7 là CSVC, 8 là Output and Outcomes.
+v Thiếu phòng thí nghiệm → tiêu chí 7; tỷ lệ việc làm thấp → tiêu chí 8.
+n Dòng “Tương ứng ở VN” chỉ so sánh số lượng tiêu chuẩn nêu trong bài giảng, không có nghĩa hai bộ giống hệt nhau về nội dung.
+@ csgd-ctdt | 4 | Kiểm định cơ sở giáo dục – Kiểm định chương trình đào tạo | 4.4, 4.6, 4.7, 5.1 | C4 S58–70, S73; C5 S7, S20
+d Hai cấp kiểm định với hai thông tư khác nhau.
+| Tiêu chí | Cơ sở GDĐH | Chương trình đào tạo
+| Văn bản | TT 12/2017 và **TT 20/2026** | **TT 04/2025**
+| Số tiêu chuẩn – tiêu chí | 25–111 và 15–60 | **8–52**
+| Chu kỳ, thời hạn | 5 năm; 2 năm nếu đạt có điều kiện (TT 20) | **2 – 5 – 7** năm
+| Tiêu chí điều kiện | Bài giảng chỉ trình bày khái niệm này ở TT 04 | **10** tiêu chí, từ 1.3 đến 8.2
+| Phạm vi xem xét | Quản trị, chức năng, hệ thống, kết quả toàn trường | CĐR, cấu trúc, dạy học, đánh giá, đội ngũ, hỗ trợ, CSVC, đầu ra
+| Hội đồng TĐG | Lẻ, ≥ 9; Chủ tịch là Hiệu trưởng | Lẻ, ≥ 9; Chủ tịch là Hiệu trưởng hoặc Phó Hiệu trưởng
+s Cùng 4 bước: TĐG → ĐGN → thẩm định → công nhận; TĐG 7 bước; đánh giá lại trong 24 tháng.
+t **7 năm** chỉ có ở CTĐT. Theo Luật 125/2025 (Điều 36), mọi CSGD đại học thuộc đối tượng bắt buộc, CTĐT chỉ một số ngành.
+v Trường đạt TT 20 nhưng CTĐT chưa đo CĐR lúc tốt nghiệp → vẫn vướng tiêu chí điều kiện 1.6 ở cấp CTĐT.
+@ thong-tu | 4 | Thông tư ↔ bộ tiêu chuẩn, đối tượng | 4.1, 4.5, 4.6, 4.7 | C4 S73, S75, S103, S122
+d Bảng tra nhanh khi đề cho số thông tư hoặc cho cặp số.
+| Văn bản | Đối tượng | Tiêu chuẩn – tiêu chí | Ghi nhớ
+| **TT 12/2017** | Cơ sở GDĐH | **25 – 111** | Hiệu lực đến 31/12/2026
+| **TT 20/2026** | Cơ sở GDĐH | **15 – 60** | Hiệu lực từ 15/5/2026
+| **TT 04/2025** | CTĐT các trình độ GDĐH | **8 – 52** | 10 tiêu chí điều kiện
+| **TT 02/2020** | CTĐT giáo viên CĐSP, TCSP | **10 – 43** | Chương trình giáo viên
+| **VBHN 08/2016** | Trường cao đẳng | **10 – 55** | –
+| **VBHN 07/2016** | Trường TCCN | **10 – 57** | –
+| **TT 83/2026** | Chuẩn CSGD đại học | **6 – 20** (31 chỉ số) | **Không phải** tiêu chuẩn kiểm định
+| **TT 62/2012** | Quy trình KĐ trường CĐ, TCSP | – | Chu kỳ 5 năm
+s Đều do Bộ trưởng Bộ GDĐT ban hành. Tình trạng hiệu lực ghi theo bài giảng.
+t TT 20 và TT 83 cùng năm 2026, cùng về cơ sở GDĐH nhưng một là **tiêu chuẩn kiểm định**, một là **chuẩn cơ sở**.
+v Đề cho “8 tiêu chuẩn, 52 tiêu chí” → TT 04/2025 → chương trình đào tạo.
+@ tt12-tt20 | 4 | TT 12/2017 – TT 20/2026 | 4.5, 4.6 | C4 S75–76, S103–105
+d Hai bộ tiêu chuẩn cho cơ sở GDĐH, cùng bốn mảng nhưng cấu trúc khác.
+| Mảng | TT 12/2017 (25–111) | TT 20/2026 (15–60)
+| Chiến lược / Lãnh đạo | TC 1–8: **8 – 37** | TC 1–5: **5 – 23**
+| Chức năng | TC 13–21: **9 – 39** | TC 6–8: **3 – 15**
+| Hệ thống BĐCL | TC 9–12: **4 – 19** | TC 9–11: **3 – 08**
+| Kết quả | TC 22–25: **4 – 16** | TC 12–15: **4 – 14**
+| Hội đồng TĐG | Lẻ, 11–29 | Lẻ, ≥ 9
+| Khảo sát chính thức | 5–7 ngày | 3–5 ngày
+s Giữ bốn mảng và quy trình bốn bước.
+t **4–19** (hệ thống TT 12), **4–16** (kết quả TT 12), **4–14** (kết quả TT 20) là ba cặp hay bị gài nhau.
+v Chuyển bộ tiêu chuẩn → lập **ma trận đối chiếu** tiêu chí – minh chứng.
+@ thongtin-minhchung | 5 | Thông tin – Minh chứng | 5.3 | C5 S9, S24
+d Không phải thông tin nào cũng là minh chứng.
+| Tiêu chí | Thông tin | Minh chứng
+| Bản chất | Tư liệu hỗ trợ, minh họa | Thông tin **gắn chặt với tiêu chí**
+| Vai trò | Làm rõ nhận định | **Căn cứ** xác định mức đạt
+| Yêu cầu | Liên quan chủ đề | Nguồn rõ ràng, chính xác, mã hóa, số hóa; đúng và đủ
+s Đều có thể là định tính hay định lượng, là văn bản, số liệu, phỏng vấn, quan sát.
+t Sai khi nghĩ “minh chứng phải là văn bản có chữ ký” hoặc “phải là số liệu”.
+v Bài báo về trường → thông tin; kết quả khảo sát nhà tuyển dụng theo yêu cầu tiêu chí → minh chứng.
+@ dung-du | 5 | Minh chứng đúng – Minh chứng đủ | 5.3 | C5 S23, S25
+d “Đúng” là chất, “đủ” là độ bao phủ.
+| Tiêu chí | ĐÚNG | ĐỦ
+| Trả lời câu hỏi | Có sát tiêu chí không? | Có bao quát hết không?
+| Thành tố | Sát nội hàm; **tin cậy**; **hiện hành** | **Toàn bộ chu kỳ**; có văn bản cấp trên; **trọn vòng đời**
+| Lỗi điển hình | Lấy dữ liệu tuyển sinh chứng minh nghiên cứu | Chỉ có số liệu **năm cuối**
+| Cách sửa | Phân tích lại nội hàm, tìm đúng dạng thức | Bổ sung các năm, các khâu còn thiếu
+s Phải đạt cả hai thì mới làm căn cứ kết luận.
+t Có đủ các năm mà sai nội dung là **chưa đúng**; đúng nội dung mà thiếu năm là **chưa đủ**.
+v Báo cáo khảo sát hợp lệ nhưng chỉ của năm thứ năm → đúng, chưa đủ.
+@ manh-ton-hanh | 5 | Điểm mạnh – Điểm tồn tại – Kế hoạch hành động | 5.4, 5.6 | C5 S12, S31, S34
+d Ba phần của phiếu TĐG hay bị viết lẫn vào nhau.
+| Tiêu chí | Điểm mạnh | Điểm tồn tại | Kế hoạch hành động
+| Nội dung | Nhận định **nổi bật** từ phân tích | Vấn đề chưa đạt và **nguyên nhân** | Cách khắc phục, phát huy
+| Phải có | Dữ liệu chứng minh | Nguyên nhân chủ quan, khách quan | **Mục tiêu, biện pháp, đơn vị, thời gian**
+| Lỗi hay gặp | Chép lại mô tả hiện trạng | Chỉ nêu hiện tượng | Ghi “nâng cao chất lượng” chung chung
+s Đều dựa trên phần mô tả hiện trạng và cùng dẫn tới mức đạt.
+t **Nguyên nhân** thuộc điểm tồn tại; **biện pháp, thời hạn** thuộc kế hoạch.
+v Tồn tại: chỉ 40% sinh viên dùng dịch vụ vì giờ mở cửa trùng giờ học → Kế hoạch: mở thêm ca tối, Phòng CTSV phụ trách, xong trong học kỳ I.
+@ chuky-qc-ql | 1 | Các chu trình hay nhầm thứ tự | 1.3, 1.6, 2.3, 2.5, 2.6, 5.1 | C1 S20, S40–41; C2 S16, S26, S28; C5 S19, S27
+d Nhiều chu trình giống tên, khác số bước. Học theo bước đầu và bước cuối.
+| Chu trình | Số bước | Bước đầu | Bước cuối
+| Chu trình QC | **6** | Xác lập yêu cầu | Kiểm soát lại
+| Quản lý chất lượng khép kín | **4** | Thiết lập chuẩn | Tự đánh giá, cải tiến
+| Chu trình cải tiến hệ thống IQA | **7** | Thiết kế hệ thống | **Thiết kế mới**
+| Chu trình triển khai IQA | **8** | Chính sách, định hướng | **Chuẩn hóa, nhân rộng**
+| Quyết định dựa trên dữ liệu | **7** | Thu thập | Hành động, cải tiến
+| Tự đánh giá | **7** | Lập Hội đồng | Hoạt động sau TĐG
+| Thu thập minh chứng | **5** | Phân tích nội hàm | Xử lý, kiểm tra
+| Kiểm định | **4** | Tự đánh giá | Công nhận
+s Đều khép kín: bước cuối mở ra vòng mới.
+t Sau **thu thập** dữ liệu là **làm sạch**, không phải phân tích ngay.
+v Vừa triển khai hệ thống IQA xong → bước tiếp theo là theo dõi và thu thập.

@@ -1,0 +1,285 @@
+@74 1.1 | đo đầu khóa – cuối khóa = value added
+= So năng lực đầu khóa với cuối khóa để biết mức tiến bộ chính là đo “giá trị gia tăng”.
+A Kiểm toán xem xét quy trình, thông tin và quản trị nội bộ, không đo tiến bộ của sinh viên.
+C Đầu vào chỉ xét nguồn lực và chất lượng khi vào học, thiếu phần so sánh với cuối khóa.
+D Giá trị học thuật dựa vào trình độ chuyên môn và uy tín của đội ngũ.
+@75 1.1 | mức tối thiểu = ngưỡng
+= “Đạt mức yêu cầu tối thiểu hay không” là câu hỏi về ngưỡng, thành tố gắn với người thẩm định.
+A Giá trị gia tăng xét mức tiến bộ, không xét mức tối thiểu.
+C Xuất sắc nói về mức vượt trội theo cách nhìn của giới học thuật.
+D Giá trị thành tiền xét hiệu quả của khoản chi.
+@76 1.1 | người SDLĐ & SV ↔ hài lòng khách hàng
+= Nhà tuyển dụng là người sử dụng lao động; mức thỏa mãn của họ thuộc thành tố “sự hài lòng của khách hàng”.
+A Ngưỡng là góc nhìn của người thẩm định.
+B Văn hóa tổ chức riêng là một quan niệm của Green về bản sắc nhà trường.
+C Kiểm toán là quan niệm chất lượng gắn với quy trình nội bộ.
+@77 1.2 | tìm lỗi rồi sửa = QC
+= Phát hiện điểm sai sau khi đã nhập rồi yêu cầu sửa là phát hiện và xử lý sai lệch, tức QC.
+A TQM là triết lý quản trị toàn tổ chức, không phải một lần rà soát lỗi.
+B QA sẽ thiết kế quy trình để lỗi không phát sinh ngay từ đầu.
+D EFQM đánh giá sự xuất sắc của tổ chức.
+@78 1.2 | thiết kế quy trình phòng lỗi = QA
+= Thiết kế bước xác nhận hai người để tránh sai sót là phòng ngừa bằng quy trình, đúng bản chất QA.
+A QC đầu ra kiểm tra sau khi đã có sản phẩm; ở đây lỗi chưa xảy ra.
+B EQA do bên ngoài thực hiện; đây là quy trình nội bộ.
+C Accreditation phải có đánh giá và quyết định công nhận.
+@79 1.3 | khâu 3: so với chuẩn để tìm sai lệch
+= Đã xong khâu 1 (xác lập yêu cầu) và khâu 2 (đo lường) thì đến khâu 3: đối chiếu để phát hiện sai lệch.
+A Khắc phục là khâu 5, chưa biết sai lệch và nguyên nhân thì chưa thể sửa.
+C Kiểm soát lại là khâu 6, sau khi khắc phục.
+D Phân tích nguyên nhân là khâu 4, phải có sai lệch rồi mới phân tích.
+@80 1.3 | khâu 4 → khâu 5
+= Đã biết nguyên nhân (khâu 4) thì bước tiếp là khắc phục/cải tiến (khâu 5), ví dụ sắp lại lịch học.
+A Đo lường là khâu 2, đã thực hiện.
+B Kết quả đang thấp hơn chuẩn nên không có cơ sở để công nhận đạt.
+D Hạ chuẩn cho vừa kết quả là né tránh sai lệch, không giải quyết nguyên nhân.
+@81 1.3 | giảng viên, học liệu = đầu vào
+= Đội ngũ và học liệu là nguồn lực chuẩn bị trước khi dạy học nên thuộc đầu vào.
+A Quá trình là hoạt động dạy – học đang diễn ra; ở đây học kỳ chưa bắt đầu.
+B Đầu ra là PLO, tốt nghiệp, việc làm.
+D Tác động xã hội là kết quả dài hạn sau đào tạo.
+@82 1.3 | dạy học, hỗ trợ SV = quá trình
+= Dạy – học và hỗ trợ sinh viên đang vận hành trong học kỳ là nội dung của kiểm soát quá trình.
+A Theo dõi nội bộ thường xuyên không phải kiểm định ngoài.
+B Đầu vào là nguồn lực có trước khi vận hành.
+D Đầu ra chỉ xét được khi đã có kết quả học tập, tốt nghiệp.
+@83 1.3 | việc làm sau tốt nghiệp = đầu ra
+= Tốt nghiệp và việc làm thuộc nhóm Outcome trong phạm vi kiểm soát, nên đây là kiểm soát đầu ra.
+A Chuẩn hóa thủ tục là làm cho quy trình thống nhất, không đo kết quả.
+B Quá trình xét hoạt động dạy – học, hỗ trợ.
+C Đầu vào xét nguồn lực, tuyển sinh.
+@84 1.3 | checklist, audit = tuân thủ & chuẩn mực
+= Checklist đối chiếu hồ sơ với quy định nằm trong nhóm “Tuân thủ và chuẩn mực” (thanh tra, audit, báo cáo TĐG, checklist).
+A SPC cần dữ liệu theo thời gian và biểu đồ kiểm soát.
+C So sánh và rủi ro dùng benchmarking, ma trận rủi ro.
+D Khắc phục và cải tiến dùng 5 Whys, DMAIC, Kaizen, sau khi đã biết lỗi.
+@85 1.3 | benchmarking = so với trường tương đồng
+= So chỉ số của mình với các trường tương đồng để thấy khoảng cách là đối sánh (benchmarking).
+A 5 Whys dùng để truy nguyên nhân gốc, không so với đơn vị khác.
+C Checklist chỉ đối chiếu với quy định.
+D Control chart theo dõi biến động của chính quá trình theo thời gian.
+@86 1.3 | 5 Whys; nguyên nhân gốc
+= Hỏi “vì sao” liên tiếp để đi tới nguyên nhân gốc là kỹ thuật 5 Whys.
+A Benchmarking so với đơn vị khác.
+B KPI là chỉ số đo, cho biết mức đạt chứ không chỉ ra nguyên nhân.
+D Control chart cho thấy biến động, không truy nguyên nhân bằng câu hỏi.
+@87 1.6 | thử nhỏ → kiểm tra → điều chỉnh = PDCA
+= Lập kế hoạch, thử, kiểm tra rồi điều chỉnh chính là Plan – Do – Check – Act.
+B OEM dùng để phân tích chuỗi yếu tố tổ chức, không phải chu trình thử nghiệm.
+C Accreditation là đánh giá và công nhận từ bên ngoài.
+D Bộ ba Juran là khung quản lý chất lượng, không nhấn vào vòng thử – kiểm tra – điều chỉnh.
+@88 1.4 | hoạch định – kiểm soát – cải tiến = Juran
+= Xác định mục tiêu (hoạch định), kiểm soát thực hiện, nâng cao kết quả (cải tiến) khớp với Juran Trilogy.
+B EFQM chia theo Direction – Execution – Results.
+C SPC chỉ giám sát ổn định bằng thống kê.
+D Zero Defects là mục tiêu không lỗi của Crosby, không phải cách chia ba nhóm việc.
+@89 1.4 | không chấp nhận sai sót + chuẩn hóa = Crosby
+= Không chấp nhận sai sót (Zero Defects), chuẩn hóa và phòng ngừa là triết lý của Crosby, hợp với quy trình cần tuân thủ cao.
+A OEM là khung phân tích tổ chức.
+C Juran nhấn mạnh bộ ba hoạch định – kiểm soát – cải tiến.
+D Deming nhấn mạnh PDCA và giảm biến thiên của hệ thống.
+@90 1.4 | biến động theo thời gian = SPC control chart
+= Theo dõi một chỉ số theo tuần để nhận ra biến động bất thường là công dụng của biểu đồ kiểm soát.
+B AUN-QA đánh giá chất lượng CTĐT/cơ sở, không theo dõi thời gian xử lý hồ sơ.
+C Tiêu chí kiểm định xét mức đạt chuẩn theo chu kỳ, không theo tuần.
+D OEM phân tích chuỗi đầu vào – kết quả – tác động.
+@91 1.4 | đo – phân tích – cải tiến – duy trì = DMAIC
+= Đo hiện trạng, phân tích nguyên nhân, sửa rồi kiểm soát để duy trì chính là lộ trình DMAIC của Six Sigma.
+A EQA là đánh giá từ bên ngoài, không phải dự án giảm lỗi.
+B EFQM đánh giá mức xuất sắc tổng thể.
+C BS 5750 là tiêu chuẩn chuẩn hóa hệ thống, không có lộ trình phân tích lỗi.
+@92 1.4 | thao tác thừa = lãng phí → Lean
+= Nhập cùng dữ liệu ba lần là lãng phí; Lean nhằm loại thao tác không tạo giá trị.
+B Juran Trilogy là khung quản lý chung, không chuyên loại lãng phí.
+C Accreditation công nhận mức đạt chuẩn.
+D SPC theo dõi biến động, không cắt bỏ bước thừa.
+@93 1.3 | L1: “Có làm đúng quy định không?”
+= Chỉ kiểm nộp đúng hạn theo quy định là trả lời câu hỏi của L1 – tuân thủ.
+A L3 đòi hỏi kiểm soát sự ổn định của quy trình.
+C L4 cần phân tích dữ liệu để dự báo nguy cơ.
+D L2 xét kết quả như PLO, tốt nghiệp.
+@94 1.3 | L2: PLO, tốt nghiệp, việc làm
+= Cấp L2 xét đầu ra: tốt nghiệp, việc làm, PLO, khảo sát.
+B L1 chỉ kiểm tra việc làm đúng quy định.
+C L3 xét quy trình có ổn định không.
+D L5 là cải tiến, tối ưu hóa ở tầm quản trị chiến lược.
+@95 1.3 | L4: cảnh báo trước khi xảy ra
+= Dùng dữ liệu để nhận diện nguy cơ trước khi sự việc xảy ra là đặc trưng của L4.
+B L1 chỉ hỏi có đúng quy định không.
+C L3 giữ ổn định quy trình, chưa dự báo rủi ro.
+D L2 chỉ biết tỷ lệ bỏ học sau khi đã xảy ra.
+@96 1.3 | phương diện 1: mục tiêu, chuẩn, phân định trách nhiệm
+= Phương diện 1 yêu cầu xác lập rõ chuẩn và phân định cụ thể trách nhiệm cho các bên, đúng với tình huống.
+A Quản trị rủi ro là nhận diện và ứng phó nguy cơ.
+B Đo lường và dữ liệu nói về hệ thống chỉ số tin cậy và khai thác dữ liệu, không phải phân công trách nhiệm đạt chuẩn.
+C Khắc phục và cải tiến là xử lý tồn tại sau khi phát hiện.
+@97 1.5 | ISO 9001:2015: bối cảnh – lãnh đạo – rủi ro
+= Bối cảnh, lãnh đạo và tư duy rủi ro ngay từ lập kế hoạch là điểm mới của ISO 9001:2015.
+A Bản 1987 tập trung chuẩn hóa thủ tục, tuân thủ và hồ sơ.
+B BS 5750 thiên về chuẩn hóa hệ thống.
+D Bản 1994 tăng phòng ngừa, kiểm soát không phù hợp, chưa có bối cảnh và rủi ro.
+@98 1.5 | đặc trưng 3: mọi người, mọi đơn vị cùng chịu trách nhiệm
+= “Toàn bộ tổ chức: mọi người, mọi đơn vị cùng chịu trách nhiệm” mô tả đúng việc giao chất lượng cho tất cả.
+A Quản lý theo quá trình nói chất lượng được tạo ra trong quá trình.
+B Dựa trên dữ liệu nói về đo lường, phân tích trước khi quyết định.
+C Phòng ngừa nói về giải quyết nguyên nhân thay vì chỉ xử lý lỗi.
+@99 1.5 | đặc trưng 7: quyết định bằng bằng chứng
+= Quyết định sau khi phân tích kết quả học tập và phản hồi là “đo lường, phân tích, quyết định bằng bằng chứng”.
+A Lãnh đạo cam kết nói về trách nhiệm quản trị của lãnh đạo.
+B Có phản hồi người học, nhưng điểm nổi bật là dữ liệu đã được phân tích làm căn cứ.
+D Tư duy hệ thống là liên kết mục tiêu – quá trình – kết quả.
+@100 1.6 | phán đoán mức đạt = Evaluation
+= Đưa ra phán đoán về mức đạt mục tiêu trên cơ sở bằng chứng là Evaluation.
+A QI là bước sau: xử lý nguyên nhân và nâng kết quả.
+B QA thiết kế hệ thống, chuẩn và cơ chế phòng ngừa.
+C Accreditation cần tổ chức có thẩm quyền ra quyết định công nhận.
+@101 1.6 | Do = thực hiện thí điểm
+= Đang triển khai điều đã lập kế hoạch là bước Do (làm đúng những gì đã viết).
+B Act là cải tiến, chuẩn hóa sau khi kiểm tra.
+C Check là giám sát, đo lường kết quả.
+D Plan đã xong vì kế hoạch có rồi.
+@102 1.6 | Check = đối chiếu với mục tiêu
+= So kết quả thí điểm với mục tiêu là giám sát, đo lường, tức Check.
+B Plan là đặt mục tiêu và kế hoạch ban đầu.
+C Do là thực hiện thí điểm.
+D Act là hành động điều chỉnh sau khi đã so sánh.
+@103 1.6 | Act = chuẩn hóa, cải tiến
+= Chuẩn hóa biện pháp hiệu quả thành quy trình mới là Act.
+A Check đã làm trước đó (sau kiểm tra).
+B Do là lúc thực hiện thí điểm.
+C Plan là lập kế hoạch cho vòng tiếp theo.
+@104 1.7 | chuỗi Inputs → … → Outcomes = OEM
+= Ngân sách (Inputs), hoạt động (Processes), sản phẩm (Products), kết quả tổ chức (Outputs), tác động xã hội (Outcomes) đúng năm yếu tố của OEM.
+A BS 5750 là tiêu chuẩn chuẩn hóa hệ thống.
+C SPC chỉ theo dõi sự ổn định của quá trình.
+D Six Sigma giảm lỗi theo dự án, không phân tích tới tác động xã hội.
+@105 1.7 | EFQM: Direction – Execution – Results
+= Chiến lược, lãnh đạo (Direction), thực thi (Execution), kết quả (Results) hướng tới xuất sắc là EFQM.
+A QC chỉ phát hiện sai lệch ở sản phẩm/quá trình.
+C BS 5750 chuẩn hóa hệ thống và kiểm soát quy trình.
+D SPC giám sát biến thiên bằng thống kê.
+@106 2.2 | nội bộ, định kỳ, cải tiến = IQA
+= Khoa tự đánh giá bằng dữ liệu nội bộ để cải tiến là đảm bảo chất lượng bên trong.
+A Kiểm định cần quyết định công nhận của tổ chức có thẩm quyền.
+B INQAAHE là mạng lưới quốc tế của các cơ quan ĐBCL.
+C EQA do bên ngoài, độc lập thực hiện.
+@109 3.5 | chuẩn chương trình trong ASEAN = AUN-QA
+= AUN-QA có bộ tiêu chuẩn đánh giá cấp chương trình cho khu vực ASEAN.
+A APQN là mạng lưới hợp tác châu Á – Thái Bình Dương, không phải bộ tiêu chuẩn CTĐT.
+B INQAAHE đưa ra ISG cho cơ quan ĐBCL, không cho CTĐT.
+D EFQM đánh giá sự xuất sắc của tổ chức nói chung.
+@110 3.3 | APQN: hợp tác, thực hành tốt, phát triển năng lực
+= APQN thúc đẩy hợp tác, chia sẻ thực hành tốt, phát triển năng lực trong châu Á – Thái Bình Dương.
+A EFQM là mô hình xuất sắc, không phải mạng lưới cơ quan QA khu vực này.
+B AUN-QA là mạng lưới trường ĐH trong ASEAN, phạm vi hẹp hơn.
+D ISO 9001 là tiêu chuẩn QMS.
+@111 3.1 | ISG + peer review quốc tế = INQAAHE
+= ISG và đánh giá đồng cấp cơ quan ĐBCL ở phạm vi quốc tế thuộc INQAAHE.
+B AUN-QA là khung khu vực ASEAN cho trường và chương trình.
+C Khung QA Việt Nam có phạm vi quốc gia.
+D APQN có phạm vi châu Á – Thái Bình Dương và không sở hữu ISG.
+@112 1.3 | lỗi tái diễn → nguyên nhân gốc → kiểm soát lại
+= Lỗi quay lại nghĩa là chưa xử lý nguyên nhân gốc; cần phân tích nguyên nhân, sửa quy trình rồi kiểm soát lại qua nhiều kỳ để khép vòng 6 khâu.
+A Hạ chuẩn che giấu sai lệch chứ không giảm lỗi.
+B Tăng kiểm tra cuối kỳ chỉ phát hiện lỗi; dừng sớm thì bỏ khâu kiểm soát lại.
+C Lặp tập huấn mà giữ quy trình cũ là xử lý triệu chứng, lỗi sẽ tái diễn.
+@113 1.2 | QA: xây chất lượng, không chỉ sàng lọc
+= QA chủ động tạo chất lượng trong quá trình. Loại sinh viên để đẹp tỷ lệ là sàng lọc kiểu QC; cần cải thiện dạy học và hỗ trợ.
+B Hài lòng không thay được chuẩn đầu ra.
+C Chỉ đo đầu vào thì không biết người học đạt được gì.
+D Loại sớm vẫn là sàng lọc, còn cực đoan hơn.
+@114 1.3 | Input–Process–Outcome; bổ sung minh chứng quá trình
+= Đầu vào tốt, đầu ra thấp, thiếu dữ liệu ở giữa: cần bổ sung minh chứng quá trình rồi phân tích liên hệ cả chuỗi.
+A Hồ sơ giảng viên vẫn là đầu vào, không cho biết dạy học diễn ra thế nào.
+B Việc làm là đầu ra, không giải thích vì sao PLO thấp.
+D Đầu vào đã tốt; tăng chuẩn tuyển sinh không chạm vào khâu chưa rõ là quá trình.
+@115 1.4 | Lean = lãng phí; Six Sigma = lỗi
+= Hai vấn đề, hai công cụ: chờ đợi, nhập lại là lãng phí (Lean); giấy sai tăng là lỗi (Six Sigma/DMAIC).
+B Benchmarking không thay đo lường nội bộ, kiểm định không thay cải tiến.
+C SPC chỉ giám sát; Lean không dùng để công nhận.
+D ISO 9001 là tiêu chuẩn hệ thống, EFQM là mô hình xuất sắc; cả hai không xử lý từng hồ sơ, từng thao tác.
+@116 1.4 | SPC: nhận diện biến động trước khi hành động
+= SPC giúp phân biệt biến động bất thường với dao động thường, từ đó tìm nguyên nhân rồi mới điều chỉnh.
+B Kết quả kiểm định không chỉ ra nguyên nhân của dao động theo tuần.
+C Một tuần bất thường không đủ căn cứ để thay cả quy trình.
+D Tuần nhanh nhất có thể chỉ là ngoại lệ, không phải chuẩn hợp lý.
+@117 1.3 | L1, L2 → L3: kiểm soát quá trình
+= Có hồ sơ tuân thủ (L1) và số liệu đầu ra (L2), bước kế là xác định quy trình, trách nhiệm, chỉ số để lên L3.
+B L5 cần cải tiến và tối ưu hóa dựa trên nền L3, L4, chưa thể tuyên bố.
+C Dừng ở L2 thì không biết quá trình nào tạo ra kết quả.
+D Thiếu quy trình rõ ràng thì dữ liệu rủi ro của L4 không có nền để phân tích.
+@118 1.3 | L3 → L4: cảnh báo sớm
+= Quy trình đã ổn định (L3) nhưng còn phản ứng chậm; nâng lên L4 bằng cảnh báo sớm dựa trên dữ liệu và quản trị rủi ro.
+A Báo cáo cuối năm vẫn là biết sau khi sinh viên đã bỏ học.
+B Khảo sát danh tiếng không giúp dự báo bỏ học.
+C Quay về kiểm tra hồ sơ là lùi xuống L1.
+@119 1.5 | TQM: lãnh đạo cam kết + toàn tổ chức + dữ liệu
+= Vấn đề là lãnh đạo và các khoa đứng ngoài; TQM đòi lãnh đạo cam kết, toàn trường chịu trách nhiệm và dùng dữ liệu để cải tiến.
+A Thêm dữ liệu mà không ai dùng thì tình trạng không đổi.
+C Để phòng QA tự làm đi ngược đặc trưng “toàn bộ tổ chức”.
+D Giao cho đoàn ngoài làm mất vai trò chủ thể của nhà trường.
+@120 1.5 | có QMS ≠ có TQM; văn hóa tham gia
+= QMS mới là hệ thống hóa; TQM đòi chất lượng thành văn hóa và trách nhiệm của mọi người.
+A Biểu đồ SPC là công cụ, không tạo ra văn hóa.
+B Nhân viên còn đứng ngoài thì chưa có đặc trưng “toàn bộ tổ chức”.
+C Quay về QC đầu ra là bước lùi từ phòng ngừa sang phát hiện.
+@121 1.5 | hướng khách hàng ≠ chiều mọi yêu cầu
+= Hướng khách hàng là tạo giá trị cho các bên liên quan mà vẫn giữ chuẩn đầu ra; cần phân tích dữ liệu và cải tiến quá trình.
+A Hài lòng vẫn là thông tin có ích, chỉ là không đủ một mình.
+B TQM còn có phòng ngừa, dữ liệu, tư duy hệ thống; giảm yêu cầu làm hại chuẩn đầu ra.
+D Một chỉ số hài lòng không chứng minh được chất lượng khi PLO đang giảm.
+@122 1.6 | Evaluation → QI → cập nhật QA
+= Đã có QC và Evaluation, còn thiếu QI xử lý nguyên nhân rồi cập nhật lại QA để khép kín tiến trình.
+A Đánh giá lại nhiều lần mà không hành động thì không cải tiến.
+B Tăng chuẩn không sửa được nguyên nhân bên trong hệ thống.
+D EQA chỉ đưa khuyến nghị; trách nhiệm cải tiến là của nhà trường.
+@123 1.6 | Study/Check → Act; thử tiếp rồi mới chuẩn hóa
+= PDSA coi trọng học từ kết quả: nghiên cứu, điều chỉnh theo bối cảnh, thử tiếp, đủ bằng chứng mới chuẩn hóa.
+B Bỏ kết quả thí điểm là bỏ khâu Study/Check.
+C Xong Do vẫn còn Check/Study và Act.
+D Thành công ở một khoa chưa chứng minh phù hợp với khoa khác.
+@124 1.6 | công cụ – tư tưởng – định hướng – chu trình
+= Cách phân nhóm của bài giảng: SPC/Six Sigma/Lean là phương pháp, công cụ; Deming/Juran/Crosby là tư tưởng; CQI là định hướng; PDCA/PDSA là chu trình vận hành.
+A Six Sigma là phương pháp, TQM là triết lý, PDCA là chu trình: gán sai cả ba.
+C Lean là phương pháp cải tiến, Juran là tư tưởng gia, CQI là định hướng.
+D SPC là công cụ, Deming là tư tưởng, CQI là cải tiến liên tục.
+@125 1.5 | ISO 2015: bối cảnh, lãnh đạo, rủi ro, cải tiến
+= Chỉ lập tài liệu và kiểm hồ sơ là cách làm của giai đoạn đầu; bản 2015 đòi bối cảnh, lãnh đạo, rủi ro, đánh giá và cải tiến.
+A Đánh giá (performance evaluation) là yêu cầu của ISO 2015, không được bỏ.
+B OEM là khung phân tích, không phải điều kiện của ISO và không dùng xếp hạng.
+D Kiểm định CTĐT theo AUN-QA là việc khác, không phải yêu cầu của ISO 9001.
+@126 1.7 | OEM nối nỗ lực – kết quả – tác động
+= OEM nối nỗ lực tổ chức (Inputs, Processes) với kết quả (Products, Outputs) và tác động xã hội (Outcomes), đúng phần đang thiếu.
+A EQA không thay được dữ liệu nội bộ.
+C SPC chỉ theo dõi ổn định quá trình, không đo tác động.
+D BS 5750 chuẩn hóa hệ thống, không xác định tác động xã hội.
+@127 1.7 | Outputs/Products ≠ Outcomes
+= Số khóa và chứng chỉ chỉ là sản phẩm/kết quả trực tiếp; muốn khẳng định tác động phải có minh chứng về thay đổi thực tế ở người học, xã hội.
+B Kiểm tra quy trình cấp chứng chỉ chỉ nói về Processes.
+C Đối chiếu với kế hoạch cho biết mức hoàn thành, không cho biết tác động.
+D Số giảng viên là Inputs.
+@128 1.7 | QMS → xuất sắc: EFQM
+= EFQM mở rộng đánh giá từ “phù hợp yêu cầu” sang định hướng – thực thi – kết quả và giá trị bền vững cho các bên liên quan.
+A SPC chỉ giám sát biến thiên.
+B QC chỉ tìm sai lệch.
+D BS 5750 còn hẹp hơn QMS hiện có.
+@130 2.2 | dùng phát hiện EQA để cải tiến IQA
+= Phát hiện của đoàn ngoài là phản hồi có ích: rà soát minh chứng, phân tích khoảng cách, cải tiến IQA và theo dõi khuyến nghị.
+A Khác nhận định là lúc cần đánh giá ngoài độc lập nhất.
+B Sửa câu chữ không bù được minh chứng thiếu.
+C Thêm tài liệu không phù hợp tiêu chí thì vẫn không chứng minh được.
+@131 3.5 | khung VN (bắt buộc) + AUN-QA (tham chiếu)
+= Khung Việt Nam bảo đảm yêu cầu pháp lý, AUN-QA giúp so sánh trong ASEAN; dùng phối hợp.
+A APQN là mạng lưới hợp tác, không cấp công nhận pháp lý cho trường Việt Nam.
+B Không thể bỏ yêu cầu pháp lý quốc gia để thay bằng khung khu vực.
+C ISG dành cho cơ quan ĐBCL, không phải tiêu chuẩn CTĐT.
+@132 3.3 | APQN (khu vực) + INQAAHE (quốc tế)
+= APQN phục vụ hợp tác, phát triển năng lực khu vực; INQAAHE với ISG cho tham chiếu quốc tế: đúng cả hai mục tiêu.
+A ISO 9001 là tiêu chuẩn QMS, SPC là công cụ thống kê.
+C Khung Việt Nam chỉ có giá trị quốc gia; Lean là phương pháp cải tiến.
+D AUN-QA là khung ASEAN, không phải toàn cầu; EFQM không công nhận quốc gia.
+@133 1.7 | QA → QC → Evaluation → CQI → IQA/EQA → Accreditation
+= Kiến trúc tích hợp của bài giảng: QA thiết kế, QC đo sai lệch, Evaluation phán đoán, CQI cải tiến, IQA/EQA làm nền cho kiểm định.
+A TQM là việc toàn trường; SPC là công cụ, không thay được EQA.
+C ISO 9001 không thay các khung giáo dục, và tự đánh giá vẫn bắt buộc.
+D QC, kiểm định không thay được QA và cải tiến; chỉ đo cuối là quay lại thanh tra.

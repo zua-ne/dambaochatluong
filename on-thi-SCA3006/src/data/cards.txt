@@ -1,0 +1,134 @@
+1.1|c|Chất lượng giáo dục là khái niệm như thế nào?|Khái niệm **đa chiều**, gắn với **đầu vào – quá trình – đầu ra**, được nhiều bên liên quan nhìn từ nhiều góc độ.|Nhớ “đa chiều” trước, rồi mới tới từng quan niệm.|4
+1.1|a|Green (1994) nêu mấy quan niệm về chất lượng?|**6**: đầu vào, đầu ra, giá trị gia tăng, giá trị học thuật, văn hóa tổ chức riêng, kiểm toán.|Dễ lẫn: đầu ra và giá trị gia tăng.|5
+1.1|p|“Giá trị gia tăng” khác “đầu ra” ở điểm nào?|Giá trị gia tăng là phần **tiến bộ** so đầu khóa với cuối khóa; đầu ra chỉ là **kết quả cuối**.|Ví dụ: điểm vào thấp nhưng tiến bộ nhiều → giá trị gia tăng cao.|5
+1.1|p|Thành tố “ngưỡng” và “giá trị thành tiền” là góc nhìn của ai?|**Ngưỡng**: người thẩm định. **Giá trị thành tiền**: người đóng thuế và chính phủ.|Xuất sắc: học giả; hài lòng: người sử dụng lao động, sinh viên.|7
+1.1|c|Bốn cách tiếp cận chất lượng|**Truyền thống – bộ tiêu chuẩn – mục tiêu – hiệu quả đạt mục tiêu**.|Mục tiêu hỏi “đạt chưa”; hiệu quả hỏi thêm “đạt có hiệu quả không”.|6
+1.1|c|Chất lượng cơ sở GDĐH dưới góc nhìn cộng đồng học thuật có trung tâm là gì?|**Uy tín học thuật**.|Người học và gia đình nhìn vào việc làm, thu nhập, cơ hội học tiếp.|9
+1.2|p|Từ khóa của QC, QA, TQM|QC – **phát hiện**; QA – **phòng ngừa**; TQM – **cải tiến liên tục**.|Câu hỏi chính: có lỗi không? / có ngăn được lỗi? / toàn tổ chức có nâng cao chất lượng?|17
+1.2|c|QC gắn với giai đoạn nào của PDCA?|**CHECK** và **ACT**.|QC không chỉ là kiểm tra mà là hệ thống ra quyết định dựa trên bằng chứng.|19
+1.2|c|QA diễn ra khi nào?|**Trước và trong khi thực hiện**, theo triết lý “làm đúng ngay từ đầu”.|Ví dụ: rà soát ma trận đề trước kỳ thi.|14
+1.2|c|Năm bản chất của QA|Liên tục; cơ chế pháp lý, giải trình; quy trình nhất quán; hướng tới văn hóa chất lượng; là **điều kiện cần**.|QA không chỉ để phục vụ kiểm định.|33
+1.2|p|Vì sao QC kiểu công nghiệp khó áp dụng ở đại học?|Chất lượng khó định nghĩa, dạy học tương tác hai chiều, sản phẩm vô hình, người học **đồng kiến tạo** chất lượng.|Không thể “loại bỏ” sinh viên như phế phẩm.|13
+1.3|b|Chu trình QC gồm 6 khâu nào?|Xác lập yêu cầu → đo lường → phát hiện sai lệch → phân tích nguyên nhân → khắc phục/cải tiến → kiểm soát lại.|“Yêu – Đo – Phát – Phân – Khắc – Kiểm”.|20
+1.3|s|QC có mấy phương pháp, mấy cấp độ, mấy phương diện?|**5** phương pháp, **5** cấp độ, **6** phương diện quản lý.|Chu trình QC cũng có 6 khâu.|24, 27, 28
+1.3|b|Năm cấp độ kiểm soát|L1 tuân thủ → L2 đầu ra → L3 quá trình → L4 dữ liệu và rủi ro → L5 cải tiến và tối ưu hóa.|L4 phát hiện nguy cơ **trước khi** lỗi xảy ra.|27
+1.3|c|Benchmarking thuộc nhóm phương pháp QC nào?|**So sánh và rủi ro** (cùng phân tích xu hướng, ma trận rủi ro).|KPIs, khảo sát thuộc đo lường và bằng chứng.|24
+1.3|c|5 Whys, DMAIC, Kaizen thuộc nhóm phương pháp nào?|**Khắc phục và cải tiến**.|Thanh tra, audit, checklist thuộc tuân thủ và chuẩn mực.|24
+1.3|p|Chuẩn đầu ra, việc làm thuộc phạm vi nào? Tuyển sinh thuộc phạm vi nào?|Chuẩn đầu ra, việc làm: **đầu ra**. Tuyển sinh: **đầu vào**.|Dạy học, kiểm tra đánh giá: **quá trình**.|23
+1.4|a|Juran nổi tiếng với điều gì?|Bộ ba **Hoạch định – Kiểm soát – Cải tiến** và quan niệm **fitness for use**.|Khác PDCA: không có bước “thực hiện”.|25, 57
+1.4|a|Crosby nổi tiếng với điều gì?|**Zero Defects** – phù hợp yêu cầu, không chấp nhận sai sót.|Ví dụ: in đề thi, cấp văn bằng, quản lý điểm.|25
+1.4|a|Deming nhấn mạnh điều gì?|**Hệ thống** tạo ra kết quả; giảm **biến thiên**; PDCA/PDSA; 14 điểm.|Thử giải pháp nhỏ, đo, rồi điều chỉnh.|25, 57
+1.4|a|Ai gắn với kiểm soát quá trình bằng thống kê (SPC)?|**Shewhart** (những năm 1920–1930).|Feigenbaum: Total Quality Control.|35
+1.4|p|SPC, Six Sigma, Lean khác nhau thế nào?|SPC: giữ quá trình **ổn định**. Six Sigma: giảm **lỗi, biến thiên**. Lean: loại **lãng phí**.|Biến động theo tuần → SPC; thao tác thừa → Lean.|55, 57
+1.4|v|DMAIC|**D**efine – **M**easure – **A**nalyze – **I**mprove – **C**ontrol, quy trình của **Six Sigma**.|Định nghĩa – Đo lường – Phân tích – Cải tiến – Kiểm soát.|24, 55
+1.5|s|ISO 9001:2000 và ISO 9001:2015 nhấn mạnh điều gì?|**2000: quản lý theo quá trình**. **2015: tư duy dựa trên rủi ro**.|1987 thủ tục; 1994 phòng ngừa; 2008 củng cố.|34, 50
+1.5|s|BS 5750 là gì?|Tiêu chuẩn của **Anh**, tiền thân của dòng ISO 9000.|Chuẩn hóa hệ thống, kiểm soát quy trình.|49, 56
+1.5|c|Tám đặc trưng của TQM|Lãnh đạo cam kết; hướng khách hàng; toàn bộ tổ chức; theo quá trình; phòng ngừa; cải tiến liên tục; dựa trên dữ liệu; tư duy hệ thống.|Giao chất lượng cho cả trường → “toàn bộ tổ chức”.|35
+1.5|p|ISO 9001 khác TQM ở bản chất nào?|ISO 9001 là **tiêu chuẩn hệ thống quản lý**; TQM là **triết lý quản trị** toàn tổ chức.|Có chứng chỉ ISO chưa chắc đã có TQM.|36
+1.6|b|Tiến trình quản lý chất lượng (S40)|QA → QC → **Evaluation** → **Quality Improvement** → QA.|Evaluation phán đoán mức đạt; QI xử lý nguyên nhân.|40
+1.6|b|Bốn bước quản lý chất lượng khép kín|Thiết lập chuẩn → đối chiếu thực trạng → xây dựng biện pháp → tự đánh giá, cải tiến.|Công cụ là **bộ chuẩn**.|41
+1.6|v|PDCA và PDSA|Plan – Do – **Check** – Act; PDSA thay Check bằng **Study** (nghiên cứu, học hỏi).|Đều là chu trình vận hành CQI.|43, 58
+1.6|v|CQI|Continuous Quality Improvement – **cải tiến chất lượng liên tục**; là triết lý/định hướng.|PDCA là **chu trình** để thực hiện CQI.|48, 58
+1.6|p|Thí điểm, so kết quả với mục tiêu, chuẩn hóa là bước nào của PDCA?|Thí điểm: **Do**. So với mục tiêu: **Check**. Chuẩn hóa thành quy trình: **Act**.|Lập kế hoạch thí điểm: Plan.|43
+1.7|b|Mô hình 8 tầng theo thứ tự|QC → QA → QM/TQM → CQI → OEM → EFQM → Higher Education QA → QA Frameworks.|CQI tầng 4; HE-QA tầng 7.|54
+1.7|v|OEM|Organizational Elements Model (Kaufman): Inputs – Processes – Products – Outputs – **Outcomes**.|Outcomes là **tác động xã hội**.|59
+1.7|v|EFQM và RADAR|Mô hình **xuất sắc**: Direction (Why) – Execution (How) – Results (What); RADAR = Results, Approach, Deployment, Assessment, Refinement.|Từ khóa: sự xuất sắc.|60
+2.1|a|Woodhouse (1999) nói ĐBCL nhằm làm gì với chất lượng?|**Đạt được, duy trì, giám sát và củng cố** chất lượng.|Định nghĩa gồm cả hệ thống, chính sách, quy trình, hành động, **thái độ**.|7
+2.1|a|Wilger (1997) nêu mấy thành phần cốt lõi của ĐBCL?|**5**: tập trung quy trình; trách nhiệm giải trình; cải tiến liên tục; trách nhiệm rộng rãi; giao tiếp rõ ràng.|Cùng hướng tới **văn hóa chất lượng**.|9
+2.1|p|Trách nhiệm giải trình khác trách nhiệm rộng rãi thế nào?|Giải trình: **rõ ai** chịu trách nhiệm ở từng cấp. Rộng rãi: **mọi người** đều tham gia.|Không rõ ai nộp báo cáo → thiếu giải trình.|9
+2.1|c|Cơ chế pháp lý của ĐBCL tập trung vào gì?|**Giải trình** và **cải tiến chất lượng**.|Không nhằm mục đích xếp hạng.|8
+2.2|v|IQA, EQA|IQA: Internal QA – bảo đảm **bên trong**, liên tục. EQA: External QA – bảo đảm **bên ngoài**, định kỳ.|Hỏi “ai làm?” để phân biệt.|6
+2.2|c|Kiểm định (Accreditation) là gì?|Hình thức **EQA chính thức**, theo chu kỳ, có **quyết định công nhận** mức đạt chuẩn.|Mọi kiểm định là EQA, không phải EQA nào cũng là kiểm định.|6
+2.2|b|Quy trình của kiểm định|Self-study → review → decision → **follow-up**.|Sau quyết định vẫn phải thực hiện khuyến nghị.|6
+2.3|a|Dill; Martin & Parikh; Sánchez-Puchol; Krooi ứng với năm nào?|Dill **2010**; Martin & Parikh **2017**; Sánchez-Puchol **2018**; Krooi **2024** (3P).|IQA: từ cơ chế đến mô hình tích hợp.|12
+2.3|v|3P trong mô hình IQA|**Purpose – People – Process** (mục đích – con người – quy trình), hướng tới CQI.|Cán bộ chưa được đào tạo → yếu ở People.|12
+2.3|b|Kiến trúc IQA 6 lớp|Chiến lược → Chính sách, quy định → Quy trình, cơ cấu → Dữ liệu, HTTT → Ra quyết định, cải tiến → Giá trị, tác động.|Lớp trên cùng là **chiến lược**.|14
+2.3|s|Hệ thống IQA có mấy thành phần? Kể tên.|**8**: chính sách; quy trình; cơ cấu tổ chức; dữ liệu, minh chứng; công nghệ, công cụ; con người; kiểm soát, giám sát; cải tiến liên tục.|Bốn tính chất: liên kết, đồng bộ, minh bạch, linh hoạt.|15
+2.3|b|Chu trình cải tiến 7 bước|Thiết kế hệ thống → Triển khai → Theo dõi, thu thập → Đánh giá → Điều chỉnh → Chuẩn hóa → **Thiết kế mới**.|Có thể quay về bước 1.|16
+2.4|b|Bốn mức kết quả của IQA|**Feedback → Outputs → Outcomes → Impacts**.|Cảm nhận → sản phẩm → thay đổi → tác động.|17
+2.4|s|Thời gian của Outcomes và Impacts|Outcomes: **1–5 năm**. Impacts: **từ 5 năm**.|Feedback ngắn hạn; Outputs ngắn – trung hạn.|17
+2.4|p|Tỷ lệ tốt nghiệp và tỷ lệ việc làm thuộc mức nào?|Tốt nghiệp: **Outputs**. Việc làm: **Outcomes**.|Uy tín, xếp hạng, đóng góp cộng đồng: Impacts.|17
+2.4|c|SWOT, sổ tay chất lượng thuộc nhóm nào theo AUN-QA?|**Công cụ ĐBCL đặc thù** (cùng kiểm toán/đánh giá đồng cấp, HTTT).|Đánh giá người học, đội ngũ, trang thiết bị: quá trình đặc thù.|18
+2.5|c|Trung tâm của AUN-QA IQA Management Toolkit là gì?|**Cam kết của lãnh đạo**.|Toolkit là công cụ quản trị, không phải công cụ kiểm định.|21, 23
+2.5|b|Chu trình triển khai IQA 8 bước|Chính sách → khung hướng dẫn → triển khai → theo dõi → đánh giá → điều chỉnh → đổi mới → **chuẩn hóa, nhân rộng**.|Chu trình 7 bước kết thúc bằng “thiết kế mới”.|26
+2.5|p|Triển khai cân bằng là gì?|Kết hợp **tập trung** (chuẩn chung, giải trình) và **phân quyền** (khoa linh hoạt chọn cách làm).|Thống nhất “cái gì”, trao quyền “làm thế nào”.|25
+2.6|b|7 bước quyết định dựa trên dữ liệu|Thu thập → **làm sạch, tổng hợp** → phân tích → trực quan hóa → phát hiện vấn đề → ra quyết định → hành động, cải tiến.|Dữ liệu trùng thì làm sạch trước khi phân tích.|28
+2.6|s|Đội ngũ QA: mấy trụ cột, mấy năng lực?|**4** trụ cột phát triển, **6** năng lực cốt lõi.|Có năng lực chính trực, khách quan.|27
+2.7|a|EUA (2006): văn hóa chất lượng gồm hai yếu tố nào?|**Văn hóa/tâm lý** (giá trị, niềm tin, cam kết) và **cấu trúc/quản lý** (quy trình, phối hợp).|Chỉ có hồ sơ là thiếu yếu tố tâm lý.|31, 32
+2.7|s|Năm đặc điểm của văn hóa chất lượng|**Lãnh đạo – Hệ thống – Gắn kết – Thấu hiểu – Tự giác**.|Hiểu yêu cầu: thấu hiểu. Tự làm: tự giác.|34
+2.7|s|Bốn vai trò của văn hóa chất lượng|Hiệu quả công việc; sự hài lòng; lợi thế cạnh tranh; hỗ trợ hội nhập.|Bỏ thủ tục hình thức → hiệu quả công việc.|32
+2.7|c|Quan hệ văn hóa chất lượng – ĐBCL – kiểm định|Văn hóa CL là **mục tiêu**; ĐBCL là **nền tảng**; ĐBCL và KĐCL là **phương tiện**.|Câu hỏi hay đảo vị trí ba vế này.|38
+3.1|v|INQAAHE|International Network for Quality Assurance Agencies in Higher Education – mạng lưới **quốc tế** các tổ chức ĐBCL GDĐH.|Đánh giá **cơ quan ĐBCL**, không kiểm định trường.|6, 8
+3.1|s|INQAAHE thành lập năm nào, bao nhiêu thành viên ban đầu?|Năm **1991**, với **8** thành viên.|GGP chính thức 2003; ISG 2022.|8
+3.1|s|ISG 2025 có bao nhiêu chuẩn mực?|**18** chuẩn mực tổng quát, áp dụng xuyên quốc gia.|Đối tượng trọng tâm: cơ quan ĐBCL.|10
+3.1|c|Meta-evaluation (đánh giá tầng hai) là gì?|Đánh giá **chính cơ quan ĐBCL**: INQAAHE → EQAA → cơ sở GDĐH.|“Người chấm giám khảo”.|9
+3.2|s|ESG 2015 có cấu trúc mấy phần, bao nhiêu tiêu chuẩn?|**3 phần: 10 – 7 – 7** (bên trong – bên ngoài – cơ quan ĐBCL).|Tổng 24 tiêu chuẩn.|14
+3.2|v|ENQA, ESG|ENQA: mạng lưới ĐBCL **châu Âu**. ESG: bộ **tiêu chuẩn và hướng dẫn** ĐBCL trong khu vực GDĐH châu Âu.|ENQA là tổ chức, ESG là khung.|13, 14
+3.2|p|ESG 1.7 khác 1.8 ở điểm nào?|1.7 **quản lý thông tin** (nội bộ); 1.8 **công khai thông tin** (ra xã hội).|1.9 rà soát CTĐT; 1.10 ĐBCL bên ngoài theo chu kỳ.|15
+3.2|p|ESG 2.7 và 3.3 nói về gì?|2.7: **khiếu nại và kháng cáo**. 3.3: **tính độc lập** của cơ quan ĐBCL.|Phần 2 là quy trình, phần 3 là cơ quan.|16
+3.2|s|ENQA (2005) có mấy tiêu chí IQA?|**7** tiêu chí.|Không nhầm với 10 tiêu chuẩn phần 1 của ESG 2015.|17
+3.2|v|E4 Group|**ENQA, EUA, EURASHE, ESU** – nhóm xây dựng ESG.|Gắn với tiến trình Bologna.|13
+3.3|v|APQN|Asia-Pacific Quality Network – mạng lưới chất lượng **châu Á – Thái Bình Dương**, thành lập **2003**.|Trọng tâm: hợp tác khu vực, chia sẻ, phát triển năng lực.|20
+3.3|s|APQN (2008) nêu mấy nguyên tắc IQA?|**7** nguyên tắc.|Nguyên tắc 2: ĐBCL phù hợp mục tiêu của tổ chức.|23
+3.3|p|Ngân quỹ, CSVC thuộc khối nào trong mô hình ĐBCL cơ sở?|**Đầu vào**.|Quá trình: CTĐT, nghiên cứu, dịch vụ cộng đồng.|24
+3.4|v|AQF|Australian Qualifications Framework – **khung trình độ** quốc gia Úc, **10 bậc**.|Cử nhân 7, thạc sĩ 9, tiến sĩ 10.|26
+3.4|v|TEQSA|Tertiary Education Quality and Standards Agency – **cơ quan** ĐBCL GDĐH Úc, thành lập **2011**.|Áp dụng Threshold Standards: mức **tối thiểu bắt buộc**.|27, 28
+3.5|v|AUN-QA|ASEAN University Network – Quality Assurance: mạng lưới ĐBCL của các **trường** đại học ASEAN.|Khởi đầu 1998; đợt đánh giá đầu tiên 2007.|31, 33
+3.5|v|AQAN và AQAF|AQA**N** – **Network** các cơ quan ĐBCL (2008). AQA**F** – **Framework** khung ĐBCL ASEAN (2013).|Nhìn chữ cái cuối.|32, 37
+3.5|s|Bốn trụ cột của AQAF|**EQAA – EQA – IQA – NQF**.|Cơ quan – bên ngoài – bên trong – khung trình độ.|37
+3.5|s|AQAF nêu mấy nội dung về IQA? Nội dung 1 là gì?|**10** nội dung. Nội dung 1: **cơ sở GDĐH chịu trách nhiệm chính** về chất lượng.|Nội dung 7: cung cấp đủ nguồn lực.|38
+3.5|c|Zone of Trust là gì?|**Vùng tín nhiệm chung** trong ASEAN để hiểu và công nhận kết quả của nhau.|Cốt lõi của AQAF.|37, 40
+3.6|b|Ba cấp của khung ĐBCL AUN-QA|**Chiến lược → hệ thống (IQA) → triển khai**.|Hệ thống: giám sát – đánh giá – cải tiến.|43, 45
+3.6|s|Bộ tiêu chuẩn AUN-QA cấp cơ sở v2.0 và v3.0|v2.0: **25** tiêu chuẩn. v3.0: **15** tiêu chuẩn.|Cấp CTĐT v4.0: 8 tiêu chí.|44
+3.6|p|“Đánh giá ngoài nội bộ” là gì?|Đánh giá chéo do **đơn vị khác trong trường** thực hiện.|Vẫn là trong trường, khác đánh giá ngoài độc lập.|51
+3.6|p|Bên liên quan bên ngoài và bên trong|Ngoài: nhà sử dụng lao động, tổ chức nghề nghiệp, **cựu người học**. Trong: giảng viên, **người học hiện tại**, cán bộ quản lý.|Cựu sinh viên là bên ngoài.|52
+3.7|b|8 tiêu chí AUN-QA CTĐT v4.0 (slide 53)|1 CĐR; 2 Cấu trúc, nội dung; 3 Dạy và học; 4 Đánh giá người học; 5 Đội ngũ; 6 Hỗ trợ; 7 CSVC; 8 Đầu ra và kết quả.|Slide 54–55 đánh số khác; câu hỏi dùng slide 53.|53
+3.7|v|OBE|Outcome-Based Education: giáo dục dựa trên **chuẩn đầu ra**; CĐR – dạy học – đánh giá phải **tương thích**.|Không hạ CĐR cho vừa đề thi.|40, 54
+4.1|s|Luật 125/2025, Điều 33: IQA có mấy cấu phần?|**6**: tổ chức, nhân sự; văn bản; bộ công cụ; cơ chế phản hồi; HTTT quản lý; CSVC, tài chính.|“Người – Văn – Cụ – Phản – Tin – Tiền”.|8
+4.1|p|Điều 36 và Điều 37 Luật 125/2025 nói về gì?|Điều 36: **kiểm định** (đối tượng bắt buộc). Điều 37: **xếp hạng** (chủ động lựa chọn).|CTĐT giáo viên, sức khỏe, pháp luật thuộc nhóm bắt buộc.|5
+4.1|p|Ai ban hành: luật, nghị định, quyết định 78, thông tư?|Quốc hội – Chính phủ – Thủ tướng – Bộ trưởng.|Công văn hướng dẫn do Cục QLCL ban hành, không phải VBQPPL.|21, 22
+4.1|s|Chuẩn cơ sở GDĐH theo TT 83/2026|**6** tiêu chuẩn – **20** tiêu chí – **31** chỉ số (32 bảng biểu).|Khác bộ tiêu chuẩn kiểm định TT 20/2026 (15–60).|122
+4.2|s|QĐ 78/QĐ-TTg ban hành khi nào, giai đoạn nào?|**14/1/2022**, giai đoạn **2022–2030**.|Có 5 nhóm nhiệm vụ, giải pháp.|11
+4.2|s|Chỉ tiêu kiểm định viên theo QĐ 78|**750** (2022–2025) → **1.500** (2026–2030).|Số sau gấp đôi số trước.|11, 12
+4.2|s|Chỉ tiêu CTĐT đạt chuẩn theo QĐ 78|**35%** CK1 (2022–2025) → **80%** CK1/CK2 (2026–2030).|95% và 70% là chỉ tiêu của **cơ sở đào tạo**.|11, 12
+4.2|b|5 nhóm giải pháp của QĐ 78|1 Văn bản; 2 IQA trong trường; 3 Tổ chức kiểm định; 4 Công chức, kiểm định viên; 5 QLNN, bên liên quan, HTQT.|Sát hạch KĐV → nhóm 4; thanh tra → nhóm 5.|13
+4.2|s|2003 – 2004 – 2013 – 2017: sự kiện gì?|2003 Cục KT&KĐCLGD; 2004 quy định tạm thời; **2013 tổ chức kiểm định đầu tiên**; 2017 Cục QLCL, TT 12.|2015: trường đại học đầu tiên được ĐGN.|28
+4.2|s|2.550 và 845 là số gì (slide 135–136)?|**2.550** CTĐT đạt chuẩn của Bộ; **845** lượt CTĐT đánh giá quốc tế.|Số lượt cộng dồn, không phải chứng nhận còn hiệu lực.|135, 136
+4.3|s|Có bao nhiêu tổ chức kiểm định GDĐH trong nước, nước ngoài?|**8** trong nước, **13** nước ngoài.|4 tổ chức Nhà nước: VNU-CEA, VNU-HCM CEA, CEA-UD, VU-CEA.|37, 39
+4.3|p|Nguyên tắc và mục tiêu của kiểm định|Nguyên tắc: độc lập, khách quan, trung thực, công khai, bình đẳng, bắt buộc, định kỳ. Mục tiêu: nâng cao CL, xác nhận mức đáp ứng, giải trình, cơ sở lựa chọn.|“Công khai” là nguyên tắc; “giải trình” là mục tiêu.|35
+4.3|v|VQA|Cục **Quản lý chất lượng**, Bộ GDĐT – cơ quan **quản lý nhà nước**.|Trung tâm kiểm định mới là đơn vị thực hiện kiểm định.|37, 40
+4.4|b|Quy trình kiểm định 4 bước|**Tự đánh giá → đánh giá ngoài → thẩm định → công nhận**.|ĐGN xác minh; thẩm định xem xét kết quả ĐGN.|52, 58, 65
+4.4|s|Chu kỳ kiểm định CTĐT theo TT 04/2025|**2** năm (đạt có điều kiện) – **5** năm (đạt) – **7** năm (đạt liên tiếp, tốt hơn chu kỳ trước).|Cơ sở GDĐH theo TT 20: 5 năm hoặc 2 năm.|65
+4.4|s|Đánh giá lại phải thực hiện trong bao lâu?|Không quá **24 tháng** từ ngày được công nhận đạt có điều kiện.|Áp dụng cả TT 20/2026 và TT 04/2025.|63, 70
+4.5|s|TT 12/2017: số tiêu chuẩn, tiêu chí và bốn nhóm|**25 – 111**: chiến lược 8–37; hệ thống 4–19; chức năng 9–39; kết quả 4–16.|Áp dụng cơ sở GDĐH.|73, 75
+4.5|s|TT 12: tiêu chuẩn 9, 10, 11, 12 là gì?|9 ĐBCL bên trong; 10 TĐG và ĐGN; 11 Hệ thống thông tin; 12 Nâng cao chất lượng.|Cả bốn thuộc nhóm hệ thống.|76
+4.6|s|TT 20/2026: số tiêu chuẩn, tiêu chí và bốn nhóm|**15 – 60**: lãnh đạo 5–23; chức năng 3–15; hệ thống 3–08; kết quả 4–14.|Hiệu lực 15/5/2026 theo bài giảng.|73, 103
+4.6|s|TT 20: TC 6, 7, 8 và 12, 13, 14, 15|6–7–8: **chính sách** đào tạo, NCKH, PVCĐ. 12–13–14–15: **kết quả** đào tạo, NCKH, PVCĐ, tài chính.|Chính sách + 6 = kết quả.|104
+4.6|s|TT 20: TC 9, 10, 11|9 Hệ thống BĐCL; 10 Hệ thống thông tin BĐCL bên trong; 11 Nâng cao chất lượng.|Có dữ liệu mà không cải tiến → vướng TC 11.|104
+4.7|s|TT 04/2025: số tiêu chuẩn, tiêu chí, đối tượng|**8 – 52**, áp dụng **chương trình đào tạo** các trình độ GDĐH.|Ban hành 17/02/2025.|73
+4.7|c|Tiêu chí điều kiện là gì?|Tiêu chí **bắt buộc phải “đạt”** để CTĐT được xem xét đáp ứng chuẩn; không bù trừ được.|Có 10 tiêu chí.|125
+4.7|p|Tiêu chí 1.3 và 1.6|1.3: CĐR phù hợp **Khung trình độ quốc gia**. 1.6: CĐR được **đo lúc tốt nghiệp**.|Cả hai là tiêu chí điều kiện.|125
+4.7|p|Tiêu chí 2.2 và 2.4|2.2: **cấu trúc, nội dung, khối lượng** học tập. 2.4: **đóng góp của từng học phần** vào CĐR.|Ma trận học phần – CĐR → 2.4.|125
+4.7|p|Tiêu chí 3.2 và 4.5|3.2: **dạy và học** tương thích CĐR. 4.5: **đánh giá** đo được mức đạt CĐR.|Đề thi chỉ hỏi ghi nhớ → 4.5.|125
+4.7|p|Tiêu chí 5.2, 6.1, 7.3, 8.2|5.2 đội ngũ, khối lượng công việc; 6.1 tuyển sinh; 7.3 thư viện, học liệu; 8.2 việc làm.|Việc làm cao (8.2) không thay được đo CĐR (1.6).|125
+4.5|s|Các bộ số tiêu chuẩn – tiêu chí còn lại|VBHN 08 (cao đẳng): 10–55. VBHN 07 (TCCN): 10–57. TT 02/2020 (CTĐT giáo viên CĐSP, TCSP): 10–43.|Không nhầm với TT 04: 8–52.|73
+5.1|c|Tự đánh giá là gì?|Cơ sở/chương trình **tự xem xét** thực trạng theo bộ tiêu chuẩn để điều chỉnh nguồn lực, quy trình và **cải tiến**.|Không chỉ là viết báo cáo.|4, 17
+5.1|p|TĐG cơ sở và TĐG chương trình theo thông tư nào?|Cơ sở: **TT 20/2026**. Chương trình: **TT 04/2025**.|20 – trường; 04 – chương trình.|2, 15
+5.1|b|Quy trình TĐG 7 bước|Hội đồng → Kế hoạch → Minh chứng → Mức đạt tiêu chí → Báo cáo → Lưu trữ, sử dụng → Hoạt động sau TĐG.|“Hội – Kế – Thu – Đánh – Viết – Lưu – Sau”.|6, 19
+5.2|s|Hội đồng TĐG có bao nhiêu thành viên?|Số **lẻ**, ít nhất **9**.|10 người thì sửa thành 9 hoặc 11.|7, 20
+5.2|s|Nhóm chuyên trách TĐG CTĐT|Ít nhất **3** người, phụ trách **1–2** tiêu chuẩn; trưởng nhóm **không phải người học**.|9 là số của Hội đồng.|22
+5.2|s|Kế hoạch TĐG có mấy nhóm nội dung?|Ít nhất **6**: mục đích, phạm vi; Hội đồng; phân công; công cụ; nguồn lực; tiến độ.|Ghi chung chung “các khoa phối hợp” là thiếu phân công.|8
+5.3|p|Thông tin khác minh chứng thế nào?|Thông tin **hỗ trợ, minh họa**; minh chứng **gắn chặt tiêu chí**, làm căn cứ xác định mức đạt.|Minh chứng cũng có thể là số liệu, phỏng vấn, quan sát.|24
+5.3|p|Minh chứng ĐÚNG và minh chứng ĐỦ|Đúng: **sát tiêu chí, tin cậy, hiện hành**. Đủ: **trọn chu kỳ, có văn bản cấp trên, trọn vòng đời**.|Chỉ có năm cuối → chưa đủ.|25
+5.3|b|Ba tầng bằng chứng|**Approach → Implementation & Results → Improvement**.|Có – Làm – Sửa.|10
+5.3|b|5 bước thu thập minh chứng|Phân tích nội hàm → xác định dạng thức → xét khả thi → thu thập → xử lý, kiểm tra.|Không khả thi → quay lại bước 2.|27
+5.3|c|Năm phương pháp thu thập minh chứng|Nghiên cứu hồ sơ, quan sát, phỏng vấn, khảo sát, thống kê.|Nguyên nhân sâu → phỏng vấn; số đông → khảo sát.|23
+5.4|b|Phiếu TĐG tiêu chí có mấy thành phần?|**5**: mô tả hiện trạng; điểm mạnh; điểm tồn tại; kế hoạch hành động; tự đánh giá mức đạt.|Mỗi tiêu chí một phiếu.|12, 31
+5.4|b|Chuỗi lập luận của mức “Đạt”|Approach – System – Implementation – Consistency – Evidence – Improvement.|Thiếu Improvement thì chưa đủ căn cứ kết luận đạt.|12
+5.4|c|Kế hoạch hành động cần có gì?|**Mục tiêu, biện pháp, đơn vị thực hiện, thời gian**.|Nguyên nhân thuộc phần điểm tồn tại.|31
+5.5|s|Công bố nội bộ dự thảo báo cáo TĐG CTĐT bao lâu?|Ít nhất **10 ngày** (slide 35).|Slide 13 (cơ sở GDĐH) ghi 10 ngày **làm việc**.|35
+5.5|v|5W1H|**Why, What, When, Where, Who, How**.|Không có Which, How much.|34
+5.5|b|Cấu trúc báo cáo TĐG|Khái quát → TĐG theo tiêu chuẩn, tiêu chí → Kết luận → Phụ lục.|Báo cáo cơ sở GDĐH ≤ 150 trang A4, không tính phụ lục.|13, 34
+5.5|p|Ai phê duyệt, ai ban hành báo cáo TĐG?|**Chủ tịch Hội đồng** phê duyệt; **Hiệu trưởng** ban hành.|Trước đó phải công bố nội bộ và tiếp thu.|35
+5.6|b|Close gaps gồm mấy tầng?|**3**: nhận diện tồn tại → phân tích **nguyên nhân gốc** → hành động khắc phục.|Không bỏ qua bước nguyên nhân.|31, 34
+5.6|c|Sau khi hoàn thành báo cáo TĐG phải làm gì?|Gửi báo cáo, **thực hiện kế hoạch cải tiến**, cập nhật website và phần mềm của Bộ.|Không dừng để chờ đánh giá ngoài.|37

@@ -1,0 +1,267 @@
+% 4
+o Chương nhiều số liệu nhất. Học theo bốn lớp: **văn bản** (luật, quyết định, thông tư) → **hệ thống và tổ chức kiểm định** → **quy trình, chu kỳ** → **các bộ tiêu chuẩn** (đếm số tiêu chuẩn, tiêu chí). Mọi quy định và con số dưới đây ghi **theo bài giảng**, không thay cho việc tra cứu pháp luật hiện hành.
+k Luật 125/2025, Điều 33: IQA có **6 cấu phần**; Điều 36: đối tượng bắt buộc kiểm định; Điều 37: xếp hạng (S5, S7–8)
+k QĐ 78 (14/1/2022): **5 nhóm giải pháp**, KĐV **750 → 1.500**, CTĐT **35% → 80%** (S11–13)
+k **8** tổ chức kiểm định trong nước, **13** tổ chức nước ngoài (S37–39)
+k Quy trình 4 bước: **TĐG → ĐGN → thẩm định → công nhận** (S52, S58, S65)
+k Bốn cặp số: TT 12 **25–111**; TT 20 **15–60**; TT 04 **8–52**; TT 02 **10–43** (S73)
+k TT 04/2025 có **10 tiêu chí điều kiện** (S125)
+# 4.1 | Khung pháp lý về bảo đảm chất lượng | 4–10, 20–22, 122
+h Hai luật cần phân biệt {S6–8}
+| | **Luật 34/2018** (Điều 49) | **Luật 125/2025** (Điều 33)
+| Nội dung | Hệ thống BĐCL gồm **bên trong** và **bên ngoài** thông qua kiểm định | Nêu rõ **chức năng** và **các cấu phần** của IQA
+| Từ khóa | IQA + EQA qua cơ chế KĐCL | Văn hóa CL – cải tiến – minh bạch – giải trình
+h Chức năng của IQA theo Điều 33 {S7}
+- Duy trì, phát triển **văn hóa chất lượng**
+- Bảo đảm **cải tiến chất lượng liên tục**
+- **Công khai, minh bạch** thông tin
+- Nâng cao **trách nhiệm giải trình**
+h Sáu cấu phần của IQA {S8}
+* Tổ chức, nhân sự :: Đơn vị hoặc bộ phận chuyên trách
+* Văn bản quản lý :: Chính sách chất lượng và các văn bản thực thi
+* Bộ công cụ BĐCL :: Quy trình, hệ thống thu thập và phân tích minh chứng
+* Cơ chế phản hồi :: Thông tin từ các bên liên quan
+* Hệ thống thông tin quản lý :: Lưu trữ, cung cấp dữ liệu
+* CSVC, tài chính :: Điều kiện để hệ thống vận hành
+h Kiểm định và xếp hạng {S5}
+| | Kiểm định (Điều 36) | Xếp hạng (Điều 37)
+| Tính chất | **Bắt buộc định kỳ** với đối tượng quy định | Cơ sở **chủ động lựa chọn**
+| Đối tượng | CSGD đại học; CTĐT đào tạo **giáo viên, sức khỏe, pháp luật** và ngành khác do Bộ trưởng quy định | Bảng xếp hạng phù hợp định hướng phát triển
+| Trách nhiệm | Tổ chức kiểm định độc lập về chuyên môn, tổ chức, tài chính | Cơ sở chịu trách nhiệm về tính chính xác của dữ liệu và công khai kết quả
+h Văn bản và cơ quan ban hành {S20–22}
+| Văn bản | Ai ban hành | Ví dụ trong bài
+| Luật, nghị quyết | **Quốc hội** | Luật 34/2018, Luật 125/2025
+| Nghị định | **Chính phủ** | NĐ 04/2021 và NĐ 127/2021 (xử phạt)
+| Quyết định | **Thủ tướng** | QĐ 78/QĐ-TTg
+| Thông tư | **Bộ trưởng** | TT 12/2017, TT 20/2026, TT 04/2025
+| Công văn hướng dẫn | Cục Quản lý chất lượng | CV 766, CV 767
+p Bốn nhóm văn bản: **chủ trương chính sách – quy phạm pháp luật – chỉ đạo điều hành – hướng dẫn chuyên môn**. Công văn không phải văn bản quy phạm pháp luật.
+h Chuẩn cơ sở GDĐH – TT 83/2026 {S122}
+- **6 tiêu chuẩn, 20 tiêu chí, 31 chỉ số**, 32 bảng biểu
+- Slide nhắc rõ: phải phân biệt với **tiêu chuẩn kiểm định** (TT 20/2026)
+? Cho tình huống thiếu một cấu phần IQA: không có kênh lấy ý kiến → **cơ chế phản hồi**; dữ liệu phân tán → **HTTT quản lý**
+? Ghép văn bản với cơ quan ban hành
+! **Bộ công cụ** (quy trình, phân tích minh chứng) khác **HTTT quản lý** (lưu trữ, dữ liệu)
+! CTĐT bắt buộc kiểm định **không phải mọi ngành**
+! Có đủ 6 cấu phần chưa chắc IQA đã **hiệu quả**
+$ 6 cấu phần: “**Người – Văn – Cụ – Phản – Tin – Tiền**”.
+# 4.2 | QĐ 78, lịch sử phát triển và thực trạng | 10–18, 24–25, 28, 135–136
+h Lịch sử hệ thống BĐCL và KĐCL {S28}
+~ 2002 :: Phòng Kiểm định chất lượng đào tạo thuộc Vụ ĐH và SĐH
+~ 2003 :: Thành lập **Cục Khảo thí và Kiểm định CLGD**
+~ 2004 :: **Quy định tạm thời** về KĐCL trường đại học (QĐ 38)
+~ 2006–08 :: Đánh giá ngoài thí điểm **40 trường** đại học
+~ 2007 :: Ban hành các bộ tiêu chuẩn (QĐ 65, 66, 67)
+~ 2013 :: **Tổ chức kiểm định đầu tiên** của Việt Nam
+~ 2015 :: Trường đại học đầu tiên được đánh giá ngoài (ĐHSP – ĐH Đà Nẵng)
+~ 2016 :: CTĐT đầu tiên được kiểm định; bộ tiêu chuẩn CTĐT
+~ 2017 :: Đổi tên thành **Cục Quản lý chất lượng**; TT 12/2017
+~ 2018 :: Luật GDĐH sửa đổi
+~ 2022 :: **QĐ 78/QĐ-TTg**
+~ 2025 :: Luật GDĐH mới; TT 04/2025
+~ 2026 :: **TT 20/2026**
+h QĐ 78/QĐ-TTg (14/1/2022) – chỉ tiêu chính {S11–12}
+| Chỉ tiêu | 2022–2025 | 2026–2030
+| Cơ sở đào tạo hoàn thành IQA, TĐG | 100% | 100% phát triển IQA
+| Cơ sở đào tạo đạt chuẩn | 95% CK1; 70% CK2 | 100%
+| CTĐT đạt chuẩn | **35%** CK1 (10% chuẩn quốc tế) | **80%** CK1/CK2 (≥ 20% chuẩn quốc tế)
+| CTĐT giáo viên đạt chuẩn | 100% | 100%
+| Kiểm định viên được cấp thẻ | ≥ **750** | ≥ **1.500**
+| Tổ chức kiểm định tham gia mạng lưới, thỏa thuận quốc tế | 50% | 100%
+h Năm nhóm nhiệm vụ, giải pháp {S13–18}
++ Hoàn thiện hệ thống **văn bản** (có Khung BĐCL)
++ Nâng năng lực **IQA trong cơ sở đào tạo**
++ Phát triển **tổ chức kiểm định** (mạng lưới, chuyển đổi số, hợp tác)
++ Tăng năng lực **công chức và kiểm định viên** (sát hạch, cấp thẻ)
++ Tăng vai trò **quản lý nhà nước, bên liên quan, hợp tác quốc tế** (thanh tra, truyền thông)
+h Thực trạng văn bản {S24}
+- **Điểm mạnh**: xây dựng từ 2003–2004, cơ bản đủ để triển khai; có tính hệ thống; tạo tác động tích cực; đổi mới quản trị đại học
+- **Khó khăn**: nhiều quy định mới cần thời gian; thiếu chiến lược tổng thể cấp quốc gia; chuyển đổi số, dữ liệu lớn còn chậm; truyền thông hạn chế…
+h Kết quả tính đến 30/6/2026 {S135–136}
+| Nội dung | Số liệu theo slide
+| CSGD đại học đạt chuẩn | CK1 **208** lượt; CK2 **137** lượt
+| Cao đẳng sư phạm | CK1 12; CK2 4
+| CTĐT theo tiêu chuẩn của Bộ | **2.550** (VNU-CEA nhiều nhất: 798)
+| CTĐT đánh giá quốc tế | **845** lượt (AUN-QA 492)
+p Số quốc tế là **cộng dồn từ 2009**, gần một nửa CTĐT đã hết hạn chứng nhận, một số đã đánh giá chu kỳ 2.
+? Tính toán: 80% × 200 CTĐT = **160**
+? Ghép hoạt động với nhóm giải pháp: sát hạch KĐV → **4**; thanh tra → **5**; Khung BĐCL → **1**
+! **95%/70%** là của **cơ sở đào tạo**; **35%/80%** là của **CTĐT**
+! **Chỉ tiêu** là cần đạt, không phải kết quả đã có
+! **Số lượt** cộng dồn không bằng số chứng nhận **còn hiệu lực**
+! Nhóm 2 nói về **trường**, nhóm 3 nói về **tổ chức kiểm định**
+$ 5 nhóm: “**Văn – Trường – Trung tâm – Người – Nhà nước**”. KĐV: 750 nhân đôi thành 1.500.
+# 4.3 | Hệ thống kiểm định và các tổ chức kiểm định | 31–40
+h Năm nhóm thành phần của hệ thống KĐCLGD {S32–33}
+* Quản lý nhà nước, văn bản :: Chính sách, quy định; hướng dẫn, giám sát
+* Tổ chức, nhân sự :: Tổ chức, con người
+* Nguồn lực :: Tài chính, cơ sở vật chất
+* Hoạt động kiểm định :: Cơ sở giáo dục, chương trình đào tạo
+* Hợp tác :: Trong nước, quốc tế
+h Mục tiêu và nguyên tắc – Điều 49 Luật 34/2018 {S35}
+| Mục tiêu (để làm gì) | Nguyên tắc (làm thế nào)
+| Bảo đảm, nâng cao chất lượng | **Độc lập, khách quan, đúng pháp luật**
+| Xác nhận mức đáp ứng mục tiêu từng giai đoạn | **Trung thực, công khai, minh bạch**
+| Làm căn cứ **giải trình** | **Bình đẳng, bắt buộc, định kỳ**
+| Cơ sở cho người học, nhà tuyển dụng lựa chọn |
+h Tám tổ chức trong nước {S37–38}
+| Do Nhà nước thành lập (4) | Do tổ chức, cá nhân thành lập (4)
+| **VNU-CEA** – ĐHQG Hà Nội | **CEA-AVU&C** – Hiệp hội các trường ĐH, CĐ Việt Nam
+| **VNU-HCM CEA** – ĐHQG TP.HCM | **CEA-THANGLONG**
+| **CEA-UD** – ĐH Đà Nẵng | **CEA-SAIGON**
+| **VU-CEA** – Trường ĐH Vinh | **CEA-DONGA**
+p Cùng với **13 tổ chức nước ngoài** được công nhận hoạt động (AUN-QA, ASIIN, AQAS, FIBAA, ABET, HCERES, QAA…).
+h Vị trí của Cục Quản lý chất lượng (VQA) {S37, S40}
+- Thuộc Bộ GDĐT, làm **quản lý nhà nước**; không trực tiếp thay trung tâm kiểm định
+- Thành viên chính thức INQAAHE, APQN; thành viên sáng lập AQAN
+? Nhận diện tổ chức do **Nhà nước** thành lập
+? Mục tiêu hay nguyên tắc?
+! **8** là tổ chức trong nước, **13** là nước ngoài
+! Công khai, định kỳ là **nguyên tắc**; giải trình là **mục tiêu**
+$ Bốn trung tâm Nhà nước nằm trong **đại học**: Hà Nội – TP.HCM – Đà Nẵng – Vinh.
+# 4.4 | Quy trình và chu kỳ kiểm định | 44–70
+h Quy trình chung bốn bước
++ Tự đánh giá
++ Đánh giá ngoài
++ Thẩm định kết quả đánh giá
++ Công nhận đạt tiêu chuẩn
+h So sánh chu kỳ {S44–70}
+| Đối tượng | Văn bản | Chu kỳ / thời hạn
+| Trường CĐ, TCSP | TT 62/2012 | 5 năm
+| CSGD đại học | TT 12/2017 | 5 năm
+| CSGD đại học | TT 20/2026 | **5 năm** (đạt); **2 năm** (đạt có điều kiện)
+| Chương trình đào tạo | TT 04/2025 | **2 năm** (có điều kiện); **5 năm** (đạt); **7 năm** (đạt liên tiếp, tỷ lệ cao hơn và cải tiến đáp ứng yêu cầu)
+h Tự đánh giá: 7 bước (TT 20/2026 và TT 04/2025) {S59, S66}
++ Lập Hội đồng (lẻ, ≥ 9)
++ Lập kế hoạch
++ Thu thập, phân tích, xử lý minh chứng
++ Tự đánh giá mức đạt tiêu chí
++ Viết báo cáo
++ Lưu trữ, sử dụng
++ Hoạt động sau TĐG
+h Đánh giá ngoài: 8 bước {S60, S67}
++ Nghiên cứu hồ sơ TĐG
++ Khảo sát sơ bộ (1 ngày)
++ Khảo sát chính thức (3–5 ngày)
++ Dự thảo báo cáo ĐGN
++ Cơ sở phản hồi (10 ngày làm việc)
++ Đoàn tiếp thu hoặc bảo lưu
++ Hoàn thiện, nộp báo cáo
++ Gửi báo cáo chính thức
+h Ai làm gì?
+* Đoàn đánh giá ngoài :: **Xác minh** minh chứng, khảo sát, viết báo cáo. **Không** cấp chứng nhận, không sửa hồ sơ thay trường
+* Hội đồng KĐCLGD :: **Thẩm định**, bỏ phiếu kín, ra **nghị quyết**
+* Tổ chức kiểm định :: Công khai kết quả, cấp giấy chứng nhận sau 15 ngày nếu không có khiếu nại, tố cáo
+h Đánh giá lại {S63, S70}
+- Áp dụng khi **đạt có điều kiện**; thực hiện **không quá 24 tháng**; đoàn khảo sát 1–2 ngày
+? Sắp xếp thứ tự; hỏi **bước tiếp theo**
+? Phân biệt đánh giá ngoài (xác minh) với thẩm định (xem xét kết quả)
+! Công nhận xong **không phải** là kết thúc: vẫn phải cải tiến
+! Minh chứng phải thu thập **trước** khi đánh giá mức đạt
+! **7 năm** chỉ dành cho CTĐT theo TT 04/2025, không dành cho cơ sở giáo dục
+$ “**Tự – Ngoài – Thẩm – Công**”. Chu kỳ CTĐT: **2 – 5 – 7**.
+# 4.5 | Bộ tiêu chuẩn cơ sở giáo dục – TT 12/2017 | 73–102
+p **25 tiêu chuẩn – 111 tiêu chí**, ban hành 19/5/2017, hiệu lực đến **31/12/2026** theo bài giảng.
+h Bốn nhóm {S75–76}
+| Nhóm | Tiêu chuẩn | Số TC – tiêu chí | Nội dung
+| **Chiến lược** | 1–8 | **8 – 37** | Tầm nhìn, quản trị, lãnh đạo, quản trị chiến lược, chính sách, nhân lực, tài chính, đối ngoại
+| **Hệ thống** | 9–12 | **4 – 19** | IQA; TĐG và ĐGN; hệ thống thông tin; nâng cao chất lượng
+| **Chức năng** | 13–21 | **9 – 39** | Đào tạo (13–17), NCKH (18–20), kết nối và PVCĐ (21)
+| **Kết quả** | 22–25 | **4 – 16** | Đào tạo, NCKH, PVCĐ, tài chính và thị trường
+h Nhóm hệ thống – hay hỏi
+* TC 9 :: Hệ thống ĐBCL bên trong
+* TC 10 :: Tự đánh giá và đánh giá ngoài
+* TC 11 :: Hệ thống thông tin ĐBCL bên trong
+* TC 12 :: Nâng cao chất lượng
+h Khuôn chung của nhiều tiêu chí {S77–102}
++ Thiết lập
++ Triển khai
++ Rà soát
++ Cải tiến
+n Slide 99 (TC 22 – Kết quả đào tạo) bị hỏng ảnh trong file PDF gốc: chỉ đọc được tên tiêu chuẩn và số lượng 4 tiêu chí, không đọc được nội dung từng tiêu chí. Slide 86 ghi lặp nhãn tiêu chí 9.1, 9.2.
+? Cho số, tìm nhóm: **4–19** là hệ thống, **4–16** là kết quả
+? **TC 19 Quản lý tài sản trí tuệ** thuộc nhóm **chức năng** (NCKH)
+! **4–16** (TT 12) và **4–14** (TT 20) đều là nhóm kết quả
+! Chức năng là **hoạt động**, kết quả là **thành quả**
+$ Dãy 8 – 4 – 9 – 4 cộng lại bằng **25**; 37 + 19 + 39 + 16 = **111**.
+# 4.6 | Bộ tiêu chuẩn cơ sở giáo dục – TT 20/2026 | 103–121
+p **15 tiêu chuẩn – 60 tiêu chí**, ban hành 31/3/2026, hiệu lực từ **15/5/2026** theo bài giảng.
+h Bốn nhóm {S103–105}
+| Nhóm | Tiêu chuẩn (số tiêu chí) | Tổng
+| **Lãnh đạo, quản lý chiến lược** | 1 Tầm nhìn, sứ mạng, văn hóa và quản trị (6); 2 Lãnh đạo và chiến lược (5); 3 Nguồn nhân lực (5); 4 Tài chính và vật chất (5); 5 Mạng lưới, đối ngoại (2) | **5 – 23**
+| **Các chức năng chính** | 6 Chính sách đào tạo (7); 7 Chính sách NCKH (5); 8 Chính sách kết nối và PVCĐ (3) | **3 – 15**
+| **Hệ thống BĐCL và hỗ trợ** | 9 Hệ thống BĐCL (4); 10 HTTT BĐCL bên trong (2); 11 Nâng cao chất lượng (2) | **3 – 08**
+| **Kết quả và tác động** | 12 Đào tạo (4); 13 NCKH (4); 14 Kết nối và PVCĐ (4); 15 Tài chính và thị trường (2) | **4 – 14**
+h Cặp chính sách – kết quả
+| Lĩnh vực | Chính sách | Kết quả
+| Đào tạo | TC **6** | TC **12**
+| NCKH | TC **7** | TC **13**
+| Kết nối và PVCĐ | TC **8** | TC **14**
+h Chuyển từ TT 12 sang TT 20
+- Số tiêu chuẩn 25 → **15**; tiêu chí 111 → **60**
+- Giữ bốn mảng nhưng **tổ chức lại**: cần **ma trận đối chiếu** tiêu chí – minh chứng, không chỉ đổi tên file
+n Một số slide chi tiết (S107, S115, S117, S119–121) in lặp hoặc lệch so với bảng tổng hợp S103–105: TC 9 chỉ hiện 2 tiêu chí, TC 13 in hai lần mã 13.3, TC 15 có thêm 15.3. Web ghi theo bảng tổng hợp, cũng là căn cứ của ngân hàng câu hỏi.
+? Cho tên tiêu chuẩn, tìm số: TC 4 tài chính và vật chất; TC 10 hệ thống thông tin
+? Có chính sách nhưng kết quả thấp → tách **TC 7** và **TC 13**
+! **TC 4** là nguồn lực đầu vào; **TC 15** là **kết quả** tài chính
+! Có dữ liệu (TC 10) mà không cải tiến thì vướng **TC 11**
+$ Chính sách **6–7–8** cộng **6** ra kết quả **12–13–14**.
+# 4.7 | Kiểm định chương trình đào tạo – TT 04/2025 | 73, 124–133
+p **8 tiêu chuẩn – 52 tiêu chí**, ban hành 17/02/2025; áp dụng CTĐT các trình độ GDĐH.
+h Tám tiêu chuẩn {S126–133}
+| TC | Nội dung | Số tiêu chí
+| 1 | Mục tiêu và chuẩn đầu ra | 6
+| 2 | Cấu trúc và nội dung CTĐT | 7
+| 3 | Hoạt động dạy và học | 5
+| 4 | Đánh giá kết quả học tập | 7
+| 5 | Đội ngũ giảng viên, nghiên cứu viên | 8
+| 6 | Các dịch vụ hỗ trợ người học | 6
+| 7 | Cơ sở hạ tầng và trang thiết bị | 8
+| 8 | Đầu ra và kết quả đầu ra | 5
+h Mười tiêu chí điều kiện (bắt buộc “đạt”) {S125}
+| Mã | Từ khóa nhận diện
+| **1.3** | CĐR phù hợp **Khung trình độ quốc gia** và chuẩn CTĐT nhóm ngành
+| **1.6** | CĐR được **đo lường tại thời điểm tốt nghiệp**
+| **2.2** | Cấu trúc, nội dung bảo đảm đạt CĐR; **khối lượng học tập** phù hợp
+| **2.4** | **Đóng góp của từng học phần** vào CĐR
+| **3.2** | **Dạy và học** tương thích CĐR
+| **4.5** | **Phương pháp đánh giá** đo được mức đạt CĐR
+| **5.2** | **Số lượng, chất lượng giảng viên**; giám sát khối lượng công việc
+| **6.1** | **Tuyển sinh** rõ ràng, công khai, cập nhật
+| **7.3** | **Thư viện**, thư viện số, học liệu
+| **8.2** | **Việc làm**, khởi nghiệp, học nâng cao
+p Tiêu chí điều kiện **không bù trừ** được bằng điểm mạnh ở tiêu chí khác.
+h Các bộ tiêu chuẩn còn lại trong bảng {S73}
+- VBHN 08/2016 (cao đẳng): **10 – 55**; VBHN 07/2016 (TCCN): **10 – 57**
+- TT 02/2020 (CTĐT giáo viên CĐSP, TCSP): **10 – 43**
+? Đọc tình huống, tìm mã tiêu chí điều kiện
+? Việc làm cao nhưng chưa đo CĐR → **8.2 không thay được 1.6**
+! **2.4** ma trận học phần; **3.2** dạy; **4.5** thi; **1.6** đo lúc tốt nghiệp
+! **2.2** nói về toàn bộ cấu trúc, **2.4** nói về từng học phần
+$ Dãy mã: **1.3 – 1.6 – 2.2 – 2.4 – 3.2 – 4.5 – 5.2 – 6.1 – 7.3 – 8.2**; TC 1 và TC 2 có hai mã, còn lại một mã.
+M Chương 4: ĐBCL & KĐCL Việt Nam
+M1 Khung pháp lý
+M2 Luật 34/2018: IQA + EQA
+M2 Luật 125/2025: 6 cấu phần IQA
+M2 TT 83/2026: 6–20–31
+M1 QĐ 78/2022
+M2 5 nhóm giải pháp
+M2 KĐV 750 → 1.500
+M2 CTĐT 35% → 80%
+M1 Tổ chức kiểm định
+M2 8 trong nước (4 Nhà nước)
+M2 13 nước ngoài
+M2 VQA: quản lý nhà nước
+M1 Quy trình 4 bước
+M2 TĐG → ĐGN → Thẩm định → Công nhận
+M2 CSGD: 2 hoặc 5 năm
+M2 CTĐT: 2 – 5 – 7 năm
+M1 TT 12/2017
+M2 25 – 111
+M2 8-37 / 4-19 / 9-39 / 4-16
+M1 TT 20/2026
+M2 15 – 60
+M2 5-23 / 3-15 / 3-08 / 4-14
+M1 TT 04/2025
+M2 8 – 52 cho CTĐT
+M2 10 tiêu chí điều kiện
